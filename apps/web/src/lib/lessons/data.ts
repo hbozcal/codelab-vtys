@@ -1,4 +1,4 @@
-import type { Lesson, TrackMeta } from "./types";
+import type { Lesson, LessonSectionGroup, TrackId, TrackMeta } from "./types";
 
 export const tracks: TrackMeta[] = [
   {
@@ -235,11 +235,13 @@ export const lessons: Lesson[] = [
     slug: "box-model",
     title: "CSS Box Model",
     order: 5,
-    summary: "content, padding, border, margin.",
+    section: "CSS Layout",
+    keywords: ["box", "padding", "margin", "flex", "flexbox", "layout"],
+    summary: "content, padding, border, margin — flex düzenine giriş.",
     body: [
       "Her öğe bir kutudur.",
       "box-sizing: border-box modern düzenlerde tercih edilir.",
-      "Margin dış boşluk, padding iç boşluktur.",
+      "Margin dış boşluk, padding iç boşluktur. Flexbox (display:flex) sonraki derslerde derinleşir.",
     ],
     tryIt: {
       lang: "html",
@@ -446,6 +448,8 @@ export const lessons: Lesson[] = [
     slug: "join",
     title: "SQL JOIN",
     order: 5,
+    section: "SQL Sorgular",
+    keywords: ["join", "inner join", "ilişki", "foreign key"],
     summary: "Tabloları birleştirme.",
     body: [
       "JOIN ilişkisel modelin gücüdür.",
@@ -500,3 +504,32 @@ export function getAdjacent(track: string, slug: string) {
     next: idx >= 0 && idx < list.length - 1 ? list[idx + 1] : undefined,
   };
 }
+
+function defaultSection(lesson: Lesson): string {
+  const t = lesson.track as TrackId;
+  if (lesson.section) return lesson.section;
+  if (t === "html") return lesson.order <= 2 ? "HTML Giriş" : "HTML Basic";
+  if (t === "css") return lesson.order <= 2 ? "CSS Giriş" : "CSS Temeller";
+  if (t === "javascript") return lesson.order <= 2 ? "JS Giriş" : "JS Temeller";
+  if (t === "sql") return lesson.order <= 1 ? "SQL Giriş" : "SQL Sorgular";
+  return "Genel";
+}
+
+export function getLessonGroups(track: string): LessonSectionGroup[] {
+  const list = getLessons(track);
+  const order: string[] = [];
+  const map = new Map<string, Lesson[]>();
+  for (const lesson of list) {
+    const section = defaultSection(lesson);
+    if (!map.has(section)) {
+      map.set(section, []);
+      order.push(section);
+    }
+    map.get(section)!.push(lesson);
+  }
+  return order.map((section) => ({
+    section,
+    lessons: map.get(section)!,
+  }));
+}
+

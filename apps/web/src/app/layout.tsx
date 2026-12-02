@@ -3,7 +3,9 @@ import { Source_Sans_3, JetBrains_Mono } from "next/font/google";
 import { SkipLink } from "@/components/layout/skip-link";
 import { TopNav } from "@/components/layout/top-nav";
 import { TopicBar } from "@/components/layout/topic-bar";
+import { SiteFooter } from "@/components/layout/site-footer";
 import { PageViewTracker } from "@/components/analytics/page-view";
+import { ThemeProvider } from "@/components/theme/theme-provider";
 import "./globals.css";
 
 const sans = Source_Sans_3({
@@ -31,13 +33,18 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="tr" className="dark">
-      <body className={`${sans.variable} ${mono.variable} min-h-screen bg-background text-foreground`}>
-        <SkipLink />
-        <TopNav />
-        <TopicBar />
-        <PageViewTracker />
-        {children}
+    <html lang="tr" className="dark" suppressHydrationWarning>
+      <body
+        className={`${sans.variable} ${mono.variable} flex min-h-screen flex-col bg-background text-foreground overflow-x-hidden`}
+      >
+        <ThemeProvider>
+          <SkipLink />
+          <TopNav />
+          <TopicBar />
+          <PageViewTracker />
+          <div className="flex-1">{children}</div>
+          <SiteFooter />
+        </ThemeProvider>
       </body>
     </html>
   );

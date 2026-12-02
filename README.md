@@ -48,7 +48,7 @@ Changelog: [`CHANGELOG.md`](./CHANGELOG.md)
 | Faz | Konu | Durum |
 |-----|------|--------|
 | 0 | Altyapı, CI, güvenlik, telemetri | **Tamam** |
-| 1 | Navigasyon / site kabuğu | Bekliyor |
+| 1 | Navigasyon / site kabuğu | **Tamam** |
 | 2 | MDX içerik pipeline | Bekliyor |
 | 6 | SQL/VTYS derinleştirme | Bekliyor |
 | 3–5, 7–10 | Tryit, Exercises, Auth, içerik, Spaces… | Bekliyor |

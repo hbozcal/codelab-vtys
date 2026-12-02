@@ -1,8 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getAdjacent, getLesson, getLessons, getTrack, lessons } from "@/lib/lessons/data";
+import {
+  getAdjacent,
+  getLesson,
+  getLessonGroups,
+  getTrack,
+  lessons,
+} from "@/lib/lessons/data";
 import { LessonSidebar } from "@/components/layout/lesson-sidebar";
+import { Breadcrumb } from "@/components/layout/breadcrumb";
+import { LessonToc } from "@/components/layout/lesson-toc";
+import { RightRail } from "@/components/layout/right-rail";
 import { TryIt } from "@/components/playground/try-it";
 import { Button } from "@/components/ui/button";
 import type { TrackId } from "@/lib/lessons/types";
@@ -25,20 +34,31 @@ export default async function LessonPage({ params }: Props) {
   const lesson = getLesson(track, slug);
   if (!meta || !lesson) notFound();
 
-  const list = getLessons(track);
+  const groups = getLessonGroups(track);
   const { prev, next } = getAdjacent(track, slug);
 
   return (
-    <div className="mx-auto grid min-h-[calc(100vh-7rem)] max-w-[1600px] lg:grid-cols-[260px_1fr_220px]">
+    <div className="mx-auto grid min-h-[calc(100vh-7rem)] max-w-[1600px] lg:grid-cols-[260px_1fr_240px]">
       <aside className="hidden lg:block">
         <LessonSidebar
           track={track as TrackId}
-          lessons={list}
+          groups={groups}
           currentSlug={slug}
         />
       </aside>
 
-      <main id="main-content" className="border-x border-[var(--md-sys-color-outline)] px-4 py-8 sm:px-8">
+      <main
+        id="main-content"
+        className="min-w-0 border-x border-[var(--md-sys-color-outline)] px-4 py-8 sm:px-8"
+      >
+        <Breadcrumb
+          items={[
+            { href: "/", label: "Home" },
+            { href: `/tutorials/${track}`, label: meta.label },
+            { label: lesson.title },
+          ]}
+        />
+
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
           <Button asChild variant="outline" size="sm">
             <Link
@@ -61,10 +81,16 @@ export default async function LessonPage({ params }: Props) {
           )}
         </div>
 
-        <h1 className="text-3xl font-bold tracking-tight">{lesson.title}</h1>
+        <div className="lg:hidden">
+          <LessonToc hasExample={!!lesson.example} hasTryIt={!!lesson.tryIt} />
+        </div>
+
+        <h1 id="lesson-intro" className="text-3xl font-bold tracking-tight">
+          {lesson.title}
+        </h1>
         <p className="mt-2 text-[var(--md-sys-color-on-surface-variant)]">{lesson.summary}</p>
 
-        <article className="prose-lesson mt-6">
+        <article id="lesson-body" className="prose-lesson mt-6">
           {lesson.body.map((p) => (
             <p key={p}>{p}</p>
           ))}
@@ -75,7 +101,7 @@ export default async function LessonPage({ params }: Props) {
             <h2 id="example-heading" className="text-lg font-bold">
               Örnek: {lesson.example.title}
             </h2>
-            <pre className="mt-3 overflow-x-auto rounded-lg bg-[#0f1720] p-4 text-sm">
+            <pre className="mt-3 overflow-x-auto rounded-lg bg-[var(--sidebar)] p-4 text-sm">
               <code>{lesson.example.code}</code>
             </pre>
           </section>
@@ -95,19 +121,12 @@ export default async function LessonPage({ params }: Props) {
         ) : null}
       </main>
 
-      <aside className="hidden p-4 lg:block" aria-label="İlgili">
-        <div className="space-y-3 rounded-xl border border-[var(--md-sys-color-outline)] bg-[var(--md-sys-color-surface-container)] p-4 text-sm">
-          <p className="font-semibold">{meta.label}</p>
-          <p className="text-[var(--md-sys-color-on-surface-variant)]">
-            Soldaki listeden diğer konulara geçin.
-          </p>
-          {track === "sql" ? (
-            <Button asChild size="sm" className="w-full">
-              <Link href="/db-lab">Auto-DB Lab</Link>
-            </Button>
-          ) : null}
+      <div className="hidden lg:block">
+        <div className="p-4">
+          <LessonToc hasExample={!!lesson.example} hasTryIt={!!lesson.tryIt} />
         </div>
-      </aside>
+        <RightRail trackLabel={meta.label} showDbLab={track === "sql"} />
+      </div>
     </div>
   );
 }

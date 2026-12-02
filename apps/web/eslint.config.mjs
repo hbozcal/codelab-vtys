@@ -17,6 +17,7 @@ const eslintConfig = [
       ".next/**",
       "out/**",
       "build/**",
+      "public/sql-wasm/**",
       "next-env.d.ts",
     ],
   },

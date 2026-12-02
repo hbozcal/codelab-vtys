@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getLessons, getTrack } from "@/lib/lessons/data";
+import { getLessonGroups, getLessons, getTrack } from "@/lib/lessons/data";
 import { LessonSidebar } from "@/components/layout/lesson-sidebar";
+import { RightRail } from "@/components/layout/right-rail";
+import { Breadcrumb } from "@/components/layout/breadcrumb";
 import { Button } from "@/components/ui/button";
 import type { TrackId } from "@/lib/lessons/types";
 
@@ -28,14 +30,25 @@ export default async function TrackHomePage({ params }: Props) {
   const meta = getTrack(track);
   if (!meta) notFound();
   const lessons = getLessons(track);
+  const groups = getLessonGroups(track);
   const first = lessons[0];
 
   return (
-    <div className="mx-auto grid min-h-[calc(100vh-7rem)] max-w-[1600px] lg:grid-cols-[260px_1fr_220px]">
+    <div className="mx-auto grid min-h-[calc(100vh-7rem)] max-w-[1600px] lg:grid-cols-[260px_1fr_240px]">
       <aside className="hidden lg:block">
-        <LessonSidebar track={track as TrackId} lessons={lessons} currentSlug="home" />
+        <LessonSidebar
+          track={track as TrackId}
+          groups={groups}
+          currentSlug="home"
+        />
       </aside>
-      <main id="main-content" className="border-x border-[var(--md-sys-color-outline)] px-4 py-8 sm:px-8">
+      <main id="main-content" className="min-w-0 border-x border-[var(--md-sys-color-outline)] px-4 py-8 sm:px-8">
+        <Breadcrumb
+          items={[
+            { href: "/", label: "Home" },
+            { label: meta.title },
+          ]}
+        />
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
           <Button asChild variant="outline" size="sm">
             <Link href="/">« Home</Link>
@@ -77,17 +90,7 @@ export default async function TrackHomePage({ params }: Props) {
           ))}
         </ol>
       </main>
-      <aside className="hidden p-4 lg:block" aria-label="İpuçları">
-        <div className="rounded-xl border border-[var(--md-sys-color-outline)] bg-[var(--md-sys-color-surface-container)] p-4 text-sm">
-          <p className="font-semibold">İpucu</p>
-          <p className="mt-2 text-[var(--md-sys-color-on-surface-variant)]">
-            Derslerdeki Try-it paneliyle kodu anında çalıştırın. SQL için DB Lab’i deneyin.
-          </p>
-          <Button asChild variant="outline" size="sm" className="mt-4 w-full">
-            <Link href="/db-lab">DB Lab</Link>
-          </Button>
-        </div>
-      </aside>
+      <RightRail trackLabel={meta.label} showDbLab={track === "sql"} />
     </div>
   );
 }

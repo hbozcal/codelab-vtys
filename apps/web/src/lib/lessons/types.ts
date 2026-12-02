@@ -15,6 +15,10 @@ export interface Lesson {
   order: number;
   summary: string;
   body: string[];
+  /** Sidebar bölüm grubu (ör. HTML Basic) */
+  section?: string;
+  /** Global arama anahtar kelimeleri */
+  keywords?: string[];
   example?: { title: string; code: string; lang: LessonLang };
   tryIt?: TryItConfig;
 }
@@ -25,4 +29,9 @@ export interface TrackMeta {
   title: string;
   description: string;
   accent: string;
+}
+
+export interface LessonSectionGroup {
+  section: string;
+  lessons: Lesson[];
 }

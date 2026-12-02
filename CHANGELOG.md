@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.3.0] — Faz 1 — Navigasyon ve site kabuğu
+
+### Added
+- Tutorials mega-menü (kategori → konu, veri odaklı)
+- Uzun topic bar + kaydırma okları + “Yakında” rozetleri
+- Mobil hamburger drawer
+- Global arama (Ctrl+K / `/`) — flex/join indeksi
+- Light/Dark tema anahtarı (localStorage + sistem tercihi)
+- Footer (sitemap, politikalar, sosyal, dil seçici TR)
+- Ders: breadcrumb, gruplu sidebar, sticky TOC, sağ rail (sertifika CTA)
+- Yer tutucu sayfalar: References, Certificates, Spaces, Upgrade, Sign In/Up, legal, coming-soon
+
+### Changed
+- Layout: overflow-x koruması, footer her sayfada
+
 ## [0.2.0] — Faz 0 — Temel altyapı ve kalite zemini
 
 ### Added

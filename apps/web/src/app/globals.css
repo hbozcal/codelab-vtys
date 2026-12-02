@@ -39,6 +39,54 @@
 }
 
 :root,
+.light {
+  --md-sys-color-surface: #f4f7f5;
+  --md-sys-color-surface-container: #ffffff;
+  --md-sys-color-surface-container-high: #e8eef0;
+  --md-sys-color-on-surface: #15202b;
+  --md-sys-color-on-surface-variant: #4a5c68;
+  --md-sys-color-primary: #048a5a;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #c8f5e0;
+  --md-sys-color-secondary: #b8860b;
+  --md-sys-color-outline: #c5d0d6;
+  --md-sys-color-error: #c62828;
+  --md-sys-color-focus-ring: #048a5a;
+
+  --background: #f4f7f5;
+  --foreground: #15202b;
+  --card: #ffffff;
+  --card-foreground: #15202b;
+  --popover: #ffffff;
+  --popover-foreground: #15202b;
+  --primary: #048a5a;
+  --primary-foreground: #ffffff;
+  --secondary: #e8eef0;
+  --secondary-foreground: #15202b;
+  --muted: #e8eef0;
+  --muted-foreground: #4a5c68;
+  --accent: #c8f5e0;
+  --accent-foreground: #003821;
+  --destructive: #c62828;
+  --border: #c5d0d6;
+  --input: #c5d0d6;
+  --ring: #048a5a;
+  --radius: 0.5rem;
+
+  --sidebar: #ffffff;
+  --sidebar-foreground: #15202b;
+  --sidebar-primary: #048a5a;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e8eef0;
+  --sidebar-accent-foreground: #15202b;
+  --sidebar-border: #c5d0d6;
+  --sidebar-ring: #048a5a;
+
+  --font-sans: "Source Sans 3", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Consolas", ui-monospace, monospace;
+  --focus-ring: 0 0 0 3px color-mix(in srgb, #048a5a 45%, transparent);
+}
+
 .dark {
   --md-sys-color-surface: #15202b;
   --md-sys-color-surface-container: #1b2836;
@@ -71,7 +119,6 @@
   --border: #3a4a5a;
   --input: #3a4a5a;
   --ring: #7cffcb;
-  --radius: 0.5rem;
 
   --sidebar: #0f1720;
   --sidebar-foreground: #ffffff;
@@ -82,8 +129,6 @@
   --sidebar-border: #3a4a5a;
   --sidebar-ring: #7cffcb;
 
-  --font-sans: "Source Sans 3", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", "Consolas", ui-monospace, monospace;
   --focus-ring: 0 0 0 3px color-mix(in srgb, #7cffcb 70%, transparent);
 }
 
@@ -93,7 +138,7 @@
   }
 
   html {
-    color-scheme: dark;
+    color-scheme: light dark;
   }
 
   body {
@@ -150,14 +195,15 @@
 .prose-lesson p {
   margin-top: 0.75rem;
   line-height: 1.7;
-  color: #e8eef2;
+  color: var(--md-sys-color-on-surface);
+  opacity: 0.92;
 }
 
 .prose-lesson pre {
   margin-top: 1rem;
   overflow-x: auto;
   border-radius: 0.5rem;
-  background: #0f1720;
+  background: var(--sidebar);
   padding: 1rem;
   font-family: var(--font-mono);
   font-size: 0.875rem;
