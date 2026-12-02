@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.6.0] — Faz 3 — Gelişmiş Try it Yourself editörü
+
+### Added
+- Tam sayfa `/tryit` — sekmeli HTML/CSS/JS (Monaco), sandbox önizleme, konsol ve hata panelleri
+- Bölme yönü, sürükle-bırak boyut, font/tema ve oto-çalıştır
+- Snippet paylaşımı: `.data/snippets/`, `POST/GET /api/snippets`, `/tryit?s=` ve `/tryit/[id]`
+- Ders embed playground ile aynı çekirdek; **Try it Yourself »** tam sayfaya link
+- `PlaygroundProject` çok dosya modeli (Spaces hazırlığı)
+- Vitest: parse/snippet-id; Playwright: `e2e/tryit.spec.ts`
+
+### Changed
+- `html-playground` — `CodePlaygroundCore` üzerine yükseltildi
+
 ## [0.5.0] — Faz 6 — SQL / VTYS derinleştirme
 
 ### Added

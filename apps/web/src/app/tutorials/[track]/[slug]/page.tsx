@@ -124,7 +124,7 @@ export default async function LessonPage({ params }: Props) {
               Kodu düzenleyip çalıştırın. SQL derslerinde Hızlı (SQLite) veya Gerçek (PostgreSQL)
               motorunu seçebilirsiniz.
             </p>
-            <TryIt config={record.tryIt} />
+            <TryIt config={record.tryIt} track={track} slug={slug} />
           </section>
         ) : null}
 
