@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: codelab-vtys-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: codelab
+      POSTGRES_PASSWORD: codelab
+      POSTGRES_DB: codelab_vtys
+    ports:
+      - "5432:5432"
+    volumes:
+      - codelab_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U codelab -d codelab_vtys"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  codelab_pg_data:

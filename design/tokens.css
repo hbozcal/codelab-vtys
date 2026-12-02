@@ -1,0 +1,55 @@
+/**
+ * CodeLab VTYS — Material Design 3 + WCAG 2.2 AA tokens
+ * Figma: https://www.figma.com/design/MVwpu3V6brwDuhYD6QN1Le
+ * Inspired by 21st.dev Slate Dark structure; primary remapped to W3Schools-green #04AA6D
+ */
+:root {
+  /* MD3 semantic */
+  --md-sys-color-surface: #15202b;
+  --md-sys-color-surface-container: #1b2836;
+  --md-sys-color-surface-container-high: #243447;
+  --md-sys-color-on-surface: #ffffff;
+  --md-sys-color-on-surface-variant: #b0bec5;
+  --md-sys-color-primary: #04aa6d;
+  --md-sys-color-on-primary: #003821;
+  --md-sys-color-primary-container: #026b45;
+  --md-sys-color-secondary: #ffc300;
+  --md-sys-color-outline: #3a4a5a;
+  --md-sys-color-error: #ef5350;
+  --md-sys-color-focus-ring: #7cffcb;
+
+  /* shadcn-compatible aliases (dark-first) */
+  --background: var(--md-sys-color-surface);
+  --foreground: var(--md-sys-color-on-surface);
+  --card: var(--md-sys-color-surface-container);
+  --card-foreground: var(--md-sys-color-on-surface);
+  --popover: var(--md-sys-color-surface-container-high);
+  --popover-foreground: var(--md-sys-color-on-surface);
+  --primary: var(--md-sys-color-primary);
+  --primary-foreground: var(--md-sys-color-on-primary);
+  --secondary: var(--md-sys-color-surface-container-high);
+  --secondary-foreground: var(--md-sys-color-on-surface);
+  --muted: var(--md-sys-color-surface-container);
+  --muted-foreground: var(--md-sys-color-on-surface-variant);
+  --accent: var(--md-sys-color-primary-container);
+  --accent-foreground: #e8fff4;
+  --destructive: var(--md-sys-color-error);
+  --destructive-foreground: #ffffff;
+  --border: var(--md-sys-color-outline);
+  --input: var(--md-sys-color-outline);
+  --ring: var(--md-sys-color-focus-ring);
+  --radius: 0.5rem;
+
+  --sidebar: #0f1720;
+  --sidebar-foreground: var(--md-sys-color-on-surface);
+  --sidebar-primary: var(--md-sys-color-primary);
+  --sidebar-primary-foreground: var(--md-sys-color-on-primary);
+  --sidebar-accent: var(--md-sys-color-surface-container-high);
+  --sidebar-accent-foreground: var(--md-sys-color-on-surface);
+  --sidebar-border: var(--md-sys-color-outline);
+  --sidebar-ring: var(--md-sys-color-focus-ring);
+
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Consolas", monospace;
+  --focus-ring: 0 0 0 3px color-mix(in srgb, var(--md-sys-color-focus-ring) 70%, transparent);
+}
