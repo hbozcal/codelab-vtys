@@ -7,8 +7,18 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { ResultGrid } from "./result-grid";
 import { cn } from "@/lib/utils";
+import { SAMPLE_DATABASES } from "@/lib/sql/sample-databases";
 
 type Engine = "sqlite" | "postgres";
+
+type HistoryItem = {
+  id: string;
+  sql: string;
+  at: string;
+  engine: Engine;
+};
+
+const HISTORY_KEY = "codelab_sql_history";
 
 function getSessionId(): string {
   if (typeof window === "undefined") return "";
@@ -17,9 +27,29 @@ function getSessionId(): string {
   if (!id) {
     id = crypto.randomUUID();
     localStorage.setItem(key, id);
+    document.cookie = `${key}=${id}; path=/; max-age=2592000; SameSite=Lax`;
   }
   document.cookie = `${key}=${id}; path=/; max-age=2592000; SameSite=Lax`;
   return id;
+}
+
+function readHistory(): HistoryItem[] {
+  try {
+    const raw = localStorage.getItem(HISTORY_KEY);
+    if (!raw) return [];
+    return JSON.parse(raw) as HistoryItem[];
+  } catch {
+    return [];
+  }
+}
+
+function pushHistory(item: HistoryItem) {
+  const next = [item, ...readHistory().filter((h) => h.sql !== item.sql)].slice(
+    0,
+    20
+  );
+  localStorage.setItem(HISTORY_KEY, JSON.stringify(next));
+  return next;
 }
 
 async function loadSqlJs() {
@@ -47,6 +77,7 @@ export function SqlPlayground({
     { columns: string[]; rows: Record<string, unknown>[] }[]
   >([]);
   const [ready, setReady] = useState(false);
+  const [history, setHistory] = useState<HistoryItem[]>([]);
   const dbRef = useRef<Database | null>(null);
 
   const bootSqlite = useCallback(async (seed: string) => {
@@ -57,6 +88,10 @@ export function SqlPlayground({
     }
     dbRef.current = db;
     setReady(true);
+  }, []);
+
+  useEffect(() => {
+    setHistory(readHistory());
   }, []);
 
   useEffect(() => {
@@ -73,7 +108,17 @@ export function SqlPlayground({
     };
   }, [initialCode, seedSql, bootSqlite]);
 
-  async function runSqlite() {
+  function remember(sql: string) {
+    const item: HistoryItem = {
+      id: crypto.randomUUID(),
+      sql,
+      at: new Date().toISOString(),
+      engine,
+    };
+    setHistory(pushHistory(item));
+  }
+
+  async function runSqlite(sql = code) {
     setError(null);
     if (!dbRef.current) {
       setError("SQLite henüz hazır değil.");
@@ -81,7 +126,8 @@ export function SqlPlayground({
     }
     try {
       const db = dbRef.current;
-      const exec = db.exec(code);
+      const exec = db.exec(sql);
+      remember(sql);
       if (!exec.length) {
         setResults([{ columns: [], rows: [] }]);
         setStatus("Komut çalıştı (dönen satır yok).");
@@ -106,7 +152,7 @@ export function SqlPlayground({
     }
   }
 
-  async function runPostgres() {
+  async function runPostgres(sql = code) {
     setError(null);
     setStatus("PostgreSQL çalışıyor…");
     try {
@@ -114,13 +160,14 @@ export function SqlPlayground({
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          sql: code,
+          sql,
           sessionId: getSessionId(),
           seedSql: seedSql || undefined,
         }),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "Sunucu hatası");
+      remember(sql);
       setResults(data.results ?? []);
       setStatus(data.message || "PostgreSQL tamam");
     } catch (e) {
@@ -144,6 +191,12 @@ export function SqlPlayground({
     } else {
       setStatus("Script editöre alındı. Run ile PostgreSQL’e uygulayın.");
     }
+  }
+
+  function loadSample(id: string) {
+    const sample = SAMPLE_DATABASES.find((s) => s.id === id);
+    if (!sample) return;
+    void applyScript(sample.script).then(() => setCode(sample.starterQuery));
   }
 
   return (
@@ -188,6 +241,19 @@ export function SqlPlayground({
               : "API sandbox"}
           </Badge>
         </span>
+        <div className="flex flex-wrap gap-2">
+          {SAMPLE_DATABASES.map((s) => (
+            <Button
+              key={s.id}
+              type="button"
+              size="sm"
+              variant="outline"
+              onClick={() => loadSample(s.id)}
+            >
+              {s.title}
+            </Button>
+          ))}
+        </div>
         <Button
           type="button"
           size="sm"
@@ -215,6 +281,48 @@ export function SqlPlayground({
         />
       </div>
 
+      {history.length ? (
+        <details className="rounded-lg border border-[var(--md-sys-color-outline)] p-3">
+          <summary className="cursor-pointer text-sm font-medium">
+            Sorgu geçmişi ({history.length})
+          </summary>
+          <ul className="mt-2 space-y-2">
+            {history.map((h) => (
+              <li key={h.id} className="flex flex-wrap items-center gap-2">
+                <code className="max-w-full flex-1 truncate text-xs opacity-80">
+                  {h.sql.replace(/\s+/g, " ").slice(0, 120)}
+                </code>
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="ghost"
+                  onClick={() => {
+                    setCode(h.sql);
+                    setEngine(h.engine);
+                  }}
+                >
+                  Yükle
+                </Button>
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="outline"
+                  onClick={() => {
+                    setCode(h.sql);
+                    setEngine(h.engine);
+                    void (h.engine === "sqlite"
+                      ? runSqlite(h.sql)
+                      : runPostgres(h.sql));
+                  }}
+                >
+                  Tekrar çalıştır
+                </Button>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ) : null}
+
       {error ? (
         <p
           data-testid="sql-error"
@@ -241,7 +349,6 @@ export function SqlPlayground({
         ))}
       </div>
 
-      {/* exposed for DB Lab via custom event */}
       <span className="hidden" data-sql-apply-bridge />
       <SqlApplyBridge onApply={(s) => void applyScript(s)} />
     </section>

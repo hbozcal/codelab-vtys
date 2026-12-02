@@ -1,0 +1,62 @@
+---
+title: "MongoDB Belge Modeli"
+track: mongodb
+slug: intro
+order: 1
+section: "MongoDB Giriş"
+summary: "Gömülü belge vs ilişkisel satır; find sözdizimine giriş."
+duration: 6
+tags: ["mongodb"]
+keywords: ["document model", "find", "embedding"]
+related: ["home"]
+quiz: null
+exercise: null
+tryIt:
+  lang: html
+  code: |
+    <pre>// MongoDB shell benzeri örnek (okuma amaçlı)
+    db.orders.find(
+      { "customer.city": "Ankara" },
+      { "customer.name": 1, "total": 1, "_id": 0 }
+    )</pre>
+---
+## Giriş
+
+Belge modelinde ilişkili veri tek dokümanda gömülebilir veya `customer_id` ile referanslanır.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: gömme vs normalizasyon, `find` filtresi ve projeksiyon.
+
+</GreenBox>
+
+## Anlatım
+
+Gömülü `customer` nesnesi JOIN’siz okumayı hızlandırır; müşteri adı her yerde tekrarlanırsa tutarsızlık riski artar.
+
+Referans modeli SQL’deki FOREIGN KEY fikrine yakındır; uygulama veya `$lookup` ile birleştirilir.
+
+`find` ilk argüman filtre, ikinci argüman gösterilecek alanları seçer (`1` dahil, `0` hariç).
+
+## How to
+
+<Note title="SQL karşılığı">
+
+SQL’de `WHERE city = 'Ankara'` olan sorgu, MongoDB’de `find` içinde eşdeğer bir JSON filtresi kullanır — CodeLab’de motor Mongo değilse bu örnek yalnızca sözdizimi gösterir.
+
+</Note>
+
+<Warning title="Yaygın hata">
+
+Derin iç içe gömülü dizilerde güncelleme konumu (`arrayFilters`) karmaşıklaşır; çok fazla ilişki için ilişkisel VTYS düşünün.
+
+</Warning>
+
+## Özet
+
+- Belge modeli esneklik sunar; şema tasarımı yine önemlidir.
+- SQL track’indeki customers/orders örneğini Mongo koleksiyonlarına zihinsel olarak map edin.
+
+<Quiz />
+
+<Exercise />

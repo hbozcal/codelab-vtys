@@ -1,4 +1,11 @@
-export type TrackId = "html" | "css" | "javascript" | "sql";
+export type TrackId =
+  | "html"
+  | "css"
+  | "javascript"
+  | "sql"
+  | "mysql"
+  | "postgresql"
+  | "mongodb";
 
 export type LessonLang = "html" | "css" | "javascript" | "sql";
 

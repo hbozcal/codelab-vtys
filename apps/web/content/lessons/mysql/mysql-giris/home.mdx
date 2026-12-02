@@ -1,0 +1,55 @@
+---
+title: "MySQL Home"
+track: mysql
+slug: home
+order: 0
+section: "MySQL Giriş"
+summary: "MySQL tutorial girişi — popüler açık kaynak VTYS."
+duration: 5
+tags: ["mysql"]
+keywords: ["mysql", "innodb"]
+related: ["intro"]
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT * FROM demo;
+  seedSql: |
+    CREATE TABLE demo (id INTEGER PRIMARY KEY, label TEXT);
+    INSERT INTO demo VALUES (1, 'MySQL CodeLab');
+---
+## Giriş
+
+MySQL, web uygulamalarında en çok tercih edilen ilişkisel veritabanlarından biridir.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: MySQL ekosistemine giriş ve CodeLab SQL pratiği ile ilişki.
+
+</GreenBox>
+
+## Anlatım
+
+MySQL standart SQL ile uyumludur; depolama motorları (InnoDB, MyISAM) davranışı etkiler.
+
+CodeLab’de önce taşınabilir SQLite sözdizimi, ardından Gerçek modda MySQL/PostgreSQL deneyebilirsiniz.
+
+Bu izlek, SQL tutorial’ı tamamladıktan sonra MySQL’e özgü konulara genişlemek içindir.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+MySQL’de identifier (tablo/ad) büyük/küçük harf duyarlılığı işletim sistemine bağlıdır; Linux’ta tablo adları küçük harfle tutulması yaygındır.
+
+</Warning>
+
+## Özet
+
+- MySQL track’i VTYS pratiğini üretim benzeri motora taşımaya hazırlar.
+- Sonraki derste MySQL ile genel SQL farklarına bakın.
+
+<Quiz />
+
+<Exercise />

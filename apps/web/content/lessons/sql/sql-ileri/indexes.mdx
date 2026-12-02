@@ -1,0 +1,61 @@
+---
+title: "SQL İndeksler"
+track: sql
+slug: indexes
+order: 13
+section: "SQL İleri"
+summary: "Sorgu hızı için indeks tasarımı."
+duration: 6
+tags: ["sql", "performance"]
+keywords: ["index", "create index", "primary key"]
+related: ["constraints", "select"]
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT name FROM employees WHERE dept = 'IT';
+  seedSql: |
+    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary INTEGER);
+    INSERT INTO employees VALUES (1,'Ali','IT',95000),(2,'Ayşe','HR',72000),(3,'Can','IT',88000);
+---
+## Giriş
+
+İndeks, sık aranan sütunlarda tam tablo taramasını azaltarak okuma hızını artırır.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **CREATE INDEX**, PRIMARY KEY indeksi ve sorgu planı okumaya giriş.
+
+</GreenBox>
+
+## Anlatım
+
+PRIMARY KEY otomatik olarak benzersiz bir indeks oluşturur.
+
+CREATE INDEX idx_emp_dept ON employees(dept) departman filtrelerini hızlandırabilir.
+
+Her ek indeks INSERT/UPDATE maliyetini biraz artırır; yalnızca ihtiyaç duyulan sütunlara ekleyin.
+
+## How to
+
+<Note title="SQLite">
+
+EXPLAIN QUERY PLAN indeks kullanılıp kullanılmadığına dair ipucu verir.
+
+</Note>
+
+<Warning title="Yaygın hata">
+
+Düşük seçicilikteki sütunlara (ör. cinsiyet bayrağı) gereksiz indeks açmak çoğu zaman fayda sağlamaz.
+
+</Warning>
+
+## Özet
+
+- İndeks okuma-hızı ile yazma maliyeti arasında denge kurar.
+- Kısıtlar ve şema tasarımı ile birlikte düşünün.
+
+<Quiz />
+
+<Exercise />

@@ -16,6 +16,9 @@ export async function generateStaticParams() {
     { track: "css" },
     { track: "javascript" },
     { track: "sql" },
+    { track: "mysql" },
+    { track: "postgresql" },
+    { track: "mongodb" },
   ];
 }
 

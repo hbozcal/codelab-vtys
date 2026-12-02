@@ -14,7 +14,15 @@ export const exampleSchema = z.object({
 
 export const lessonFrontmatterSchema = z.object({
   title: z.string().min(1),
-  track: z.enum(["html", "css", "javascript", "sql"]),
+  track: z.enum([
+    "html",
+    "css",
+    "javascript",
+    "sql",
+    "mysql",
+    "postgresql",
+    "mongodb",
+  ]),
   slug: z.string().min(1).regex(/^[a-z0-9-]+$/),
   order: z.number().int().nonnegative(),
   section: z.string().min(1),

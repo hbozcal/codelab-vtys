@@ -1,0 +1,64 @@
+---
+title: "SQL Alt Sorgular"
+track: sql
+slug: subqueries
+order: 12
+section: "SQL İleri"
+summary: "İç içe SELECT ile veri seçme."
+duration: 6
+tags: ["sql"]
+keywords: ["subquery", "in", "exists", "nested select"]
+related: ["join", "having"]
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT name, salary
+    FROM employees
+    WHERE salary > (SELECT AVG(salary) FROM employees);
+  seedSql: |
+    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary INTEGER);
+    INSERT INTO employees VALUES
+      (1,'Ali','IT',95000),(2,'Ayşe','IT',88000),(3,'Can','HR',72000),(4,'Deniz','Sales',65000);
+---
+## Giriş
+
+Alt sorgu (subquery), başka bir SELECT’in içinde çalışan SELECT ifadesidir.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: skaler, tablo döndüren ve `IN` / `EXISTS` alt sorguları.
+
+</GreenBox>
+
+## Anlatım
+
+Skaler alt sorgu tek değer döndürür; karşılaştırma operatörleriyle kullanılır.
+
+`WHERE id IN (SELECT ...)` üyelik testi yapar.
+
+JOIN birçok senaryoda alt sorgunun yerine geçebilir; okunabilirlik için hangisinin daha net olduğuna bakın.
+
+## How to
+
+<Note title="İpucu">
+
+Ortalamanın üstündeki maaşlar için dış sorgu employees, iç sorgu AVG(salary) hesaplar.
+
+</Note>
+
+<Warning title="Yaygın hata">
+
+Alt sorgunun tek satır döndürmesi beklenirken çok satır dönerse hata alırsınız; IN veya JOIN tercih edin.
+
+</Warning>
+
+## Özet
+
+- Alt sorgular karmaşık filtreleri modüler yazmanızı sağlar.
+- Performans için gerektiğinde JOIN ile yeniden yazmayı düşünün.
+
+<Quiz />
+
+<Exercise />

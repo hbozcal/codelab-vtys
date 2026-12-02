@@ -1,0 +1,59 @@
+---
+title: "SQL Transaction"
+track: sql
+slug: transactions
+order: 15
+section: "SQL İleri"
+summary: "BEGIN, COMMIT ve ROLLBACK ile atomik işlemler."
+duration: 6
+tags: ["sql", "acid"]
+keywords: ["transaction", "commit", "rollback", "begin"]
+related: ["update-delete", "constraints"]
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    BEGIN;
+    UPDATE accounts SET balance = balance - 100 WHERE id = 1;
+    UPDATE accounts SET balance = balance + 100 WHERE id = 2;
+    COMMIT;
+    SELECT * FROM accounts;
+  seedSql: |
+    CREATE TABLE accounts (id INTEGER PRIMARY KEY, owner TEXT, balance INTEGER);
+    INSERT INTO accounts VALUES (1,'Ali',500),(2,'Ayşe',300);
+---
+## Giriş
+
+Transaction, birden fazla SQL adımını tek birim olarak ya tamamen uygular ya da geri alır.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **BEGIN**, **COMMIT**, **ROLLBACK** ve ACID fikrine giriş.
+
+</GreenBox>
+
+## Anlatım
+
+BEGIN işlem bloğunu başlatır.
+
+COMMIT kalıcı yazar; ROLLBACK tüm değişiklikleri iptal eder.
+
+Havale örneğinde iki UPDATE birlikte başarılı olmalıdır; aksi halde ROLLBACK veri bütünlüğünü korur.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+COMMIT atmadan bağlantı koparsa (motor ayarına göre) işlem geri alınabilir; kritik akışlarda açıkça COMMIT veya ROLLBACK kullanın.
+
+</Warning>
+
+## Özet
+
+- Transaction çok adımlı güncellemelerde tutarlılık sağlar.
+- Kısıtlar ihlal edilirse motor ROLLBACK tetikleyebilir.
+
+<Quiz />
+
+<Exercise />

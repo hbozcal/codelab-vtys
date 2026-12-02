@@ -1,0 +1,65 @@
+---
+title: "MongoDB Home"
+track: mongodb
+slug: home
+order: 0
+section: "MongoDB Giriş"
+summary: "MongoDB tutorial — belge tabanlı NoSQL."
+duration: 5
+tags: ["mongodb", "nosql"]
+keywords: ["mongodb", "document", "collection"]
+related: ["intro"]
+quiz: null
+exercise: null
+tryIt:
+  lang: html
+  code: |
+    <pre>{
+      "koleksiyon": "customers",
+      "dokuman": {
+        "_id": "507f1f77bcf86cd799439011",
+        "name": "Ali",
+        "city": "Ankara"
+      }
+    }</pre>
+---
+## Giriş
+
+MongoDB ilişkisel tablo yerine JSON benzeri belgeleri koleksiyonlarda saklar.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: koleksiyon, doküman ve `_id` alanı kavramları.
+
+</GreenBox>
+
+## Anlatım
+
+Koleksiyon, tabloya benzer bir kapsayıcıdır; şema esnektir.
+
+Her doküman kendi alan setine sahip olabilir; aynı koleksiyonda farklı alanlar bulunması normaldir.
+
+`_id` benzersiz tanımlayıcıdır; MongoDB çoğu zaman ObjectId üretir.
+
+## How to
+
+<Note title="CodeLab">
+
+DB Lab ve SQL track ilişkisel model içindir; MongoDB track veri modelleme farkını öğretir.
+
+</Note>
+
+<Warning title="Yaygın hata">
+
+MongoDB’de her şeyi tek dev belgede toplamak güncelleme ve eşzamanlılık sorunları doğurur; ilişkileri referans veya gömülü belge ile bilinçli seçin.
+
+</Warning>
+
+## Özet
+
+- NoSQL demek SQL’siz demek değildir; sorgu dili farklıdır (`find`, aggregation).
+- Intro dersinde belge modeli ve örnek JSON göreceksiniz.
+
+<Quiz />
+
+<Exercise />

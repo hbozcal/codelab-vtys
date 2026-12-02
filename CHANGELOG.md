@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.5.0] — Faz 6 — SQL / VTYS derinleştirme
+
+### Added
+- Örnek DB setleri (Shop, HR) — tek tık yükle/sıfırla
+- SQL İleri dersleri: GROUP BY, HAVING, alt sorgu, indeks, view, transaction, kısıt, normalizasyon, pencere fonksiyonları
+- SQL Functions referansı (`/references/sql`) + motor farkları
+- ER diyagramı (DB Lab / örnek şemadan)
+- Sonuç CSV (UTF-8 BOM) / JSON dışa aktarma; sorgu geçmişi
+- DB Lab gelişmiş mod: kolon adı/tip, FK, çoklu tablo, tohumlu üretim
+- Paylaşılabilir şema ID (`/api/db/schemas`, `/db-lab?schema=`)
+- MySQL / PostgreSQL / MongoDB mini track giriş dersleri
+
+### Changed
+- `generateDatabase` çoklu tablo + ER çıktısı; generate API genişletildi
+
 ## [0.4.0] — Faz 2 — MDX içerik pipeline
 
 ### Added

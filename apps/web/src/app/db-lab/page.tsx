@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { DbWizard } from "@/components/db-lab/db-wizard";
 
 export const metadata: Metadata = {
   title: "DB Lab",
-  description: "Sayısal ve metinsel alan adedinden otomatik veritabanı üretimi",
+  description:
+    "Örnek veritabanları, FK’li şema üretimi, ER diyagramı ve paylaşılabilir şema linkleri",
 };
 
 export default function DbLabPage() {
@@ -12,11 +14,13 @@ export default function DbLabPage() {
       <header className="mb-8">
         <h1 className="text-3xl font-bold tracking-tight">DB Lab</h1>
         <p className="mt-2 text-[var(--md-sys-color-on-surface-variant)]">
-          Alan adetlerini girin — örnek verilerle şema üretilir. ISO 9241-210: net hedef,
-          geri bildirim, hata önleme.
+          Örnek DB yükleyin, kolon/tip/FK ile şema üretin, ER’yi inceleyin ve link ile
+          paylaşın.
         </p>
       </header>
-      <DbWizard />
+      <Suspense fallback={<p>Yükleniyor…</p>}>
+        <DbWizard />
+      </Suspense>
     </main>
   );
 }

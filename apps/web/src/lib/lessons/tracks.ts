@@ -33,4 +33,28 @@ export const tracks: TrackMeta[] = [
       "SQL ile veritabanı sorguları yazın. SELECT, INSERT, JOIN ve CodeLab DB Lab ile otomatik şema üretimi.",
     accent: "#04AA6D",
   },
+  {
+    id: "mysql",
+    label: "MySQL",
+    title: "MySQL Tutorial",
+    description:
+      "Dünyanın en yaygın açık kaynak ilişkisel VTYS’si. SQL sözdizimi, InnoDB ve CodeLab’de pratik.",
+    accent: "#4479A1",
+  },
+  {
+    id: "postgresql",
+    label: "PostgreSQL",
+    title: "PostgreSQL Tutorial",
+    description:
+      "Güçlü açık kaynak ilişkisel motor: JSON, indeksler ve standart SQL ile kurumsal özellikler.",
+    accent: "#336791",
+  },
+  {
+    id: "mongodb",
+    label: "MongoDB",
+    title: "MongoDB Tutorial",
+    description:
+      "Belge tabanlı NoSQL: esnek şema, JSON benzeri dokümanlar ve koleksiyonlarla veri modelleme.",
+    accent: "#47A248",
+  },
 ];

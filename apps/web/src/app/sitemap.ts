@@ -3,7 +3,13 @@ import { loadAllLessonRecords, tracks } from "@/lib/lessons/load-content";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000";
-  const staticRoutes = ["", "/exercises", "/db-lab", "/references"].map((p) => ({
+  const staticRoutes = [
+    "",
+    "/exercises",
+    "/db-lab",
+    "/references",
+    "/references/sql",
+  ].map((p) => ({
     url: `${base}${p || "/"}`,
     lastModified: new Date(),
   }));

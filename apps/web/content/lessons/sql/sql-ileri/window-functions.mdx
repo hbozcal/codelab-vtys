@@ -1,0 +1,64 @@
+---
+title: "SQL Pencere Fonksiyonları"
+track: sql
+slug: window-functions
+order: 18
+section: "SQL İleri"
+summary: "ROW_NUMBER ve OVER ile satır içi sıralama."
+duration: 7
+tags: ["sql", "analytics"]
+keywords: ["window", "row_number", "over", "partition by"]
+related: ["group-by", "select"]
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT name, dept, salary,
+      ROW_NUMBER() OVER (PARTITION BY dept ORDER BY salary DESC) AS dept_rank
+    FROM employees;
+  seedSql: |
+    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary INTEGER);
+    INSERT INTO employees VALUES
+      (1,'Ali','IT',95000),(2,'Ayşe','IT',88000),(3,'Can','HR',75000),(4,'Deniz','HR',72000);
+---
+## Giriş
+
+Pencere fonksiyonları satırları silmeden her satıra grup içi sıra veya toplam ekler.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **OVER**, **PARTITION BY**, **ORDER BY** ve **ROW_NUMBER()**.
+
+</GreenBox>
+
+## Anlatım
+
+ROW_NUMBER() OVER (PARTITION BY dept ORDER BY salary DESC) departman içi maaş sıralaması verir.
+
+GROUP BY satır sayısını azaltır; pencere fonksiyonları detay satırlarını korur.
+
+RANK ve DENSE_RANK benzer ihtiyaçlarda tie (beraberlik) davranışı farklıdır.
+
+## How to
+
+<Note title="Karşılaştırma">
+
+GROUP BY departman ortalaması üretir; OVER ile aynı sorguda hem satır hem grup metrikleri mümkündür.
+
+</Note>
+
+<Warning title="Yaygın hata">
+
+OVER olmadan ROW_NUMBER() çağırmak geçersizdir; her zaman `fonksiyon() OVER (...)` biçimini kullanın.
+
+</Warning>
+
+## Özet
+
+- Pencere fonksiyonları rapor ve analitik SQL’nin ileri katmanıdır.
+- SQLite ve PostgreSQL’de sözdizimi büyük ölçüde aynıdır.
+
+<Quiz />
+
+<Exercise />

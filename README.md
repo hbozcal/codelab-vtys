@@ -43,6 +43,7 @@ CI: [`.github/workflows/ci.yml`](./.github/workflows/ci.yml)
 Faz 0 kabul: [`docs/FAZ-0-ACCEPTANCE.md`](./docs/FAZ-0-ACCEPTANCE.md)  
 Faz 1 kabul: [`docs/FAZ-1-ACCEPTANCE.md`](./docs/FAZ-1-ACCEPTANCE.md)  
 Faz 2 kabul: [`docs/FAZ-2-ACCEPTANCE.md`](./docs/FAZ-2-ACCEPTANCE.md)  
+Faz 6 kabul: [`docs/FAZ-6-ACCEPTANCE.md`](./docs/FAZ-6-ACCEPTANCE.md)  
 Changelog: [`CHANGELOG.md`](./CHANGELOG.md)  
 İçerik katkısı: [`apps/web/CONTRIBUTING-CONTENT.md`](./apps/web/CONTRIBUTING-CONTENT.md)
 
@@ -53,8 +54,9 @@ Changelog: [`CHANGELOG.md`](./CHANGELOG.md)
 | 0 | Altyapı, CI, güvenlik, telemetri | **Tamam** |
 | 1 | Navigasyon / site kabuğu | **Tamam** |
 | 2 | MDX içerik pipeline | **Tamam** |
-| 6 | SQL/VTYS derinleştirme | Bekliyor |
-| 3–5, 7–10 | Tryit, Exercises, Auth, içerik, Spaces… | Bekliyor |
+| 6 | SQL/VTYS derinleştirme | **Tamam** |
+| 3 | Tryit editörü | Bekliyor |
+| 4–5, 7–10 | Exercises, Auth, içerik, Spaces… | Bekliyor |
 
 ## Rotalar
 

@@ -1,0 +1,59 @@
+---
+title: "SQL HAVING"
+track: sql
+slug: having
+order: 11
+section: "SQL İleri"
+summary: "Gruplanmış sonuçları filtreleme."
+duration: 6
+tags: ["sql", "aggregate"]
+keywords: ["having", "group by", "filter"]
+related: ["group-by", "subqueries"]
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT dept, SUM(salary) AS payroll
+    FROM employees
+    GROUP BY dept
+    HAVING SUM(salary) > 150000;
+  seedSql: |
+    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary INTEGER);
+    INSERT INTO employees VALUES
+      (1,'Ali','IT',95000),(2,'Ayşe','IT',88000),(3,'Can','HR',72000),(4,'Deniz','Sales',65000);
+---
+## Giriş
+
+HAVING, GROUP BY ile oluşan grupları özet değerlere göre süzer.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **HAVING** ile WHERE arasındaki fark ve kullanım sırası.
+
+</GreenBox>
+
+## Anlatım
+
+WHERE satır düzeyinde filtre uygular; HAVING grup düzeyinde uygular.
+
+Sıra tipik olarak: FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.
+
+HAVING içinde toplu fonksiyon veya GROUP BY sütunları kullanılabilir.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+`HAVING dept = 'IT'` yazabilirsiniz; fakat `HAVING salary > 50000` yazmak için SUM(salary) gibi bir özet gerekir — tek satır maaşı grupta yoktur.
+
+</Warning>
+
+## Özet
+
+- HAVING özetleri eleyen WHERE’ün gruplu karşılığıdır.
+- GROUP BY ile birlikte rapor sorgularının vazgeçilmezidir.
+
+<Quiz />
+
+<Exercise />

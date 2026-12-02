@@ -36,9 +36,15 @@ export const megaMenuCategories: MegaCategory[] = [
     topics: [
       { id: "sql", label: "SQL", href: "/tutorials/sql", available: true, accent: "#04AA6D" },
       { id: "db-lab", label: "DB Lab", href: "/db-lab", available: true, accent: "#04AA6D" },
-      { id: "mysql", label: "MySQL", href: "/coming-soon/mysql", available: false },
-      { id: "postgresql", label: "PostgreSQL", href: "/coming-soon/postgresql", available: false },
-      { id: "mongodb", label: "MongoDB", href: "/coming-soon/mongodb", available: false },
+      { id: "mysql", label: "MySQL", href: "/tutorials/mysql", available: true, accent: "#4479A1" },
+      {
+        id: "postgresql",
+        label: "PostgreSQL",
+        href: "/tutorials/postgresql",
+        available: true,
+        accent: "#336791",
+      },
+      { id: "mongodb", label: "MongoDB", href: "/tutorials/mongodb", available: true, accent: "#47A248" },
     ],
   },
   {
@@ -71,6 +77,9 @@ export const topicBarItems: NavTopic[] = [
   { id: "css", label: "CSS", href: "/tutorials/css", available: true },
   { id: "javascript", label: "JAVASCRIPT", href: "/tutorials/javascript", available: true },
   { id: "sql", label: "SQL", href: "/tutorials/sql", available: true },
+  { id: "mysql", label: "MYSQL", href: "/tutorials/mysql", available: true },
+  { id: "postgresql", label: "POSTGRESQL", href: "/tutorials/postgresql", available: true },
+  { id: "mongodb", label: "MONGODB", href: "/tutorials/mongodb", available: true },
   { id: "python", label: "PYTHON", href: "/coming-soon/python", available: false },
   { id: "java", label: "JAVA", href: "/coming-soon/java", available: false },
   { id: "php", label: "PHP", href: "/coming-soon/php", available: false },

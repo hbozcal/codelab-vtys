@@ -1,0 +1,64 @@
+---
+title: "SQL GROUP BY"
+track: sql
+slug: group-by
+order: 10
+section: "SQL İleri"
+summary: "Satırları gruplara ayırıp özet hesaplar."
+duration: 6
+tags: ["sql", "aggregate"]
+keywords: ["group by", "count", "sum", "avg"]
+related: ["having"]
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT dept, COUNT(*) AS headcount, AVG(salary) AS avg_salary
+    FROM employees
+    GROUP BY dept;
+  seedSql: |
+    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary INTEGER);
+    INSERT INTO employees VALUES
+      (1,'Ali','IT',95000),(2,'Ayşe','IT',88000),(3,'Can','HR',72000),(4,'Deniz','HR',75000);
+---
+## Giriş
+
+GROUP BY ile tabloyu sütun değerine göre gruplayıp COUNT, SUM, AVG gibi özetler üretirsiniz.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **GROUP BY**, toplu fonksiyonlar ve SELECT listesindeki kurallar.
+
+</GreenBox>
+
+## Anlatım
+
+GROUP BY dept her departman için tek satır döndürür.
+
+SELECT’teki her sütun ya GROUP BY’da olmalı ya da bir toplu fonksiyon içinde olmalıdır.
+
+WHERE gruplamadan önce satırları filtreler; gruplu sonuçlar için HAVING kullanılır.
+
+## How to
+
+<Note title="Örnek">
+
+Departman başına çalışan sayısı ve ortalama maaş.
+
+</Note>
+
+<Warning title="Yaygın hata">
+
+Gruplamadan sonra WHERE yerine HAVING kullanın; aksi halde sözdizimi hatası alırsınız.
+
+</Warning>
+
+## Özet
+
+- GROUP BY özet raporlar için temel araçtır.
+- Sonraki derste HAVING ile gruplu filtrelemeyi göreceksiniz.
+
+<Quiz />
+
+<Exercise />

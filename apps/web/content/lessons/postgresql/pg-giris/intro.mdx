@@ -1,0 +1,62 @@
+---
+title: "PostgreSQL Giriş"
+track: postgresql
+slug: intro
+order: 1
+section: "PostgreSQL Giriş"
+summary: "PostgreSQL’e özgü SQL ve veri tipleri."
+duration: 6
+tags: ["postgresql"]
+keywords: ["serial", "returning", "jsonb"]
+related: ["home"]
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    INSERT INTO customers (name, city) VALUES ('Ece', 'Ankara')
+    RETURNING id, name;
+  seedSql: |
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT);
+    INSERT INTO customers VALUES (1,'Ali','İzmir');
+---
+## Giriş
+
+PostgreSQL modern SQL özelliklerinin çoğunu destekler; RETURNING ve zengin tip sistemi öne çıkar.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: RETURNING, BOOLEAN/NUMERIC tipleri ve JSONB kavramına giriş.
+
+</GreenBox>
+
+## Anlatım
+
+RETURNING INSERT/UPDATE sonrası yeni satırı tek sorguda geri verir; uygulama için ek SELECT azaltır.
+
+SERIAL veya IDENTITY sütunları otomatik artan anahtar üretir.
+
+JSONB, JSON veriyi ikili formatta saklar; `->` operatörü ile alan çıkarımı yapılır.
+
+## How to
+
+<Note title="SQLite uyarısı">
+
+Try it sqlite tabanlıdır; RETURNING SQLite 3.35+ ile desteklenir. Eski sql.js sürümünde çalışmazsa aynı mantığı PostgreSQL Gerçek modda deneyin.
+
+</Note>
+
+<Warning title="Yaygın hata">
+
+TEXT ile VARCHAR seçimini gereksiz karmaşıklaştırmayın; PostgreSQL’de TEXT yaygın ve performanslıdır.
+
+</Warning>
+
+## Özet
+
+- PostgreSQL standart SQL’i genişletir, kısıtlamaz.
+- İleri derslerde indeks, transaction ve pencere fonksiyonları aynı sözdizimiyle çalışır.
+
+<Quiz />
+
+<Exercise />

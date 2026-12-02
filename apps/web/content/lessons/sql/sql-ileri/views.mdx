@@ -1,0 +1,57 @@
+---
+title: "SQL View'lar"
+track: sql
+slug: views
+order: 14
+section: "SQL İleri"
+summary: "Kayıtlı sorgu olarak sanal tablo."
+duration: 6
+tags: ["sql"]
+keywords: ["view", "create view"]
+related: ["select", "join"]
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT * FROM it_staff;
+  seedSql: |
+    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary INTEGER);
+    INSERT INTO employees VALUES (1,'Ali','IT',95000),(2,'Ayşe','HR',72000);
+    CREATE VIEW it_staff AS
+      SELECT id, name, salary FROM employees WHERE dept = 'IT';
+---
+## Giriş
+
+View, temel tablolara dayanan kayıtlı bir SELECT’tir; kullanıcıya sanki tabloymuş gibi okunur.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **CREATE VIEW**, basitleştirilmiş raporlama ve erişim kontrolü fikri.
+
+</GreenBox>
+
+## Anlatım
+
+CREATE VIEW it_staff AS ... sorguyu adlandırır.
+
+SELECT * FROM it_staff her çağrıda alttaki sorguyu çalıştırır; veri ayrıca kopyalanmaz (basit view).
+
+Karmaşık JOIN’leri view arkasına alarak uygulama kodunu sadeleştirebilirsiniz.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+View içinde WHERE’siz DELETE/UPDATE yapmaya çalışmayın; hedef tablo net değilse beklenmedik sonuçlar doğar.
+
+</Warning>
+
+## Özet
+
+- View tekrar kullanılan sorguları soyutlar.
+- Temel SELECT ve JOIN bilgisi view yazmak için yeterlidir.
+
+<Quiz />
+
+<Exercise />

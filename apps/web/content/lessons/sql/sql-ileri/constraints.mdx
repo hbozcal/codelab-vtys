@@ -1,0 +1,71 @@
+---
+title: "SQL Kısıtlar"
+track: sql
+slug: constraints
+order: 16
+section: "SQL İleri"
+summary: "PRIMARY, FOREIGN, UNIQUE ve CHECK."
+duration: 6
+tags: ["sql", "schema"]
+keywords: ["primary key", "foreign key", "unique", "check"]
+related: ["create-table", "indexes", "normalization"]
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT * FROM orders;
+  seedSql: |
+    CREATE TABLE customers (
+      id INTEGER PRIMARY KEY,
+      email TEXT UNIQUE NOT NULL
+    );
+    CREATE TABLE orders (
+      id INTEGER PRIMARY KEY,
+      customer_id INTEGER NOT NULL,
+      total INTEGER CHECK (total >= 0),
+      FOREIGN KEY (customer_id) REFERENCES customers(id)
+    );
+    INSERT INTO customers VALUES (1,'ali@ornek.com');
+    INSERT INTO orders VALUES (10, 1, 150);
+---
+## Giriş
+
+Kısıtlar (constraints) şemada hangi verinin geçerli olduğunu veritabanına zorlar.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **PRIMARY KEY**, **FOREIGN KEY**, **UNIQUE**, **CHECK** ve NOT NULL.
+
+</GreenBox>
+
+## Anlatım
+
+PRIMARY KEY satırı benzersiz tanımlar.
+
+FOREIGN KEY başka tablodaki mevcut bir anahtara bağlanır.
+
+UNIQUE tekrarlanan değeri engeller; CHECK basit doğrulama kuralları koyar (ör. `total >= 0`).
+
+## How to
+
+<Note title="Shop modeli">
+
+customers ↔ orders ilişkisi e-ticaret ve HR şemalarında sık görülür.
+
+</Note>
+
+<Warning title="Yaygın hata">
+
+Olmayan customer_id ile INSERT FOREIGN KEY ihlalinde reddedilir; önce üst kaydı ekleyin.
+
+</Warning>
+
+## Özet
+
+- Kısıtlar uygulama katmanına bırakılmadan veri güvenilirliği sağlar.
+- Normalizasyon ile birlikte anlamlı anahtar seçimi önemlidir.
+
+<Quiz />
+
+<Exercise />

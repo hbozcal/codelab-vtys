@@ -1,0 +1,68 @@
+---
+title: "SQL Normalizasyon"
+track: sql
+slug: normalization
+order: 17
+section: "SQL İleri"
+summary: "Tekrarlayan veriyi azaltan tablo tasarımı."
+duration: 6
+tags: ["sql", "design"]
+keywords: ["normalization", "1nf", "2nf", "3nf"]
+related: ["constraints", "join"]
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT c.name, o.total
+    FROM customers c
+    JOIN orders o ON o.customer_id = c.id;
+  seedSql: |
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT);
+    CREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, total INTEGER,
+      FOREIGN KEY (customer_id) REFERENCES customers(id));
+    INSERT INTO customers VALUES (1,'Ali','Ankara'),(2,'Ayşe','İzmir');
+    INSERT INTO orders VALUES (100,1,150),(101,1,40),(102,2,90);
+---
+## Giriş
+
+Normalizasyon, güncelleme anomalilerini azaltmak için veriyi mantıksal tablolara böler.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: 1NF, 2NF, 3NF fikirleri ve pratikte ayrı tablolar.
+
+</GreenBox>
+
+## Anlatım
+
+1NF: atomik sütunlar; tekrarlayan gruplar ayrı satırlara taşınır.
+
+2NF: bileşik anahtarda kısmi bağımlılık kalmamalıdır.
+
+3NF: sütunlar yalnızca anahtara bağlı olmalı; başka sütuna değil (geçişli bağımlılık yok).
+
+Tek tabloda hem müşteri adı hem sipariş tutarı tutmak yerine customers + orders ayrımı yapılır.
+
+## How to
+
+<Note title="Ödenge">
+
+Raporlama için bazen kasıtlı denormalizasyon (ör. özet tablo) kullanılır; önce doğru normalize şema kurun.
+
+</Note>
+
+<Warning title="Yaygın hata">
+
+Aynı müşteri bilgisini her sipariş satırına kopyalamak güncellemede tutarsızlık yaratır.
+
+</Warning>
+
+## Özet
+
+- Normalize şema JOIN ile birleştirilerek okunur.
+- FOREIGN KEY ilişkileri bölünmüş tabloları bir arada tutar.
+
+<Quiz />
+
+<Exercise />

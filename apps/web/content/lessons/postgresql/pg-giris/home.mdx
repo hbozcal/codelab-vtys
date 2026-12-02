@@ -1,0 +1,61 @@
+---
+title: "PostgreSQL Home"
+track: postgresql
+slug: home
+order: 0
+section: "PostgreSQL Giriş"
+summary: "PostgreSQL tutorial girişi — kurumsal açık kaynak VTYS."
+duration: 5
+tags: ["postgresql"]
+keywords: ["postgresql", "postgres"]
+related: ["intro"]
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT name, city FROM customers;
+  seedSql: |
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT);
+    INSERT INTO customers VALUES (1,'Ali','Ankara'),(2,'Ayşe','İzmir');
+---
+## Giriş
+
+PostgreSQL, standartlara yakın SQL, güçlü tipler ve eklenti ekosistemi sunar.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: PostgreSQL’in CodeLab’deki yeri ve SQL tutorial ile bağlantısı.
+
+</GreenBox>
+
+## Anlatım
+
+CodeLab **Gerçek** modunda PostgreSQL motoru ile tam uyumlu sorgular çalıştırabilirsiniz.
+
+JSONB, diziler ve GIN indeksleri PostgreSQL’i hem OLTP hem analitik için çekici kılar.
+
+Bu track temel SQL’den sonra PostgreSQL felsefesine geçiş içindir.
+
+## How to
+
+<Note title="İsimlendirme">
+
+Resmi ürün adı PostgreSQL; komut satırı aracı `psql`, sunucu süreci postgres olarak anılır.
+
+</Note>
+
+<Warning title="Yaygın hata">
+
+Tırnaklı tanımlayıcılar (`"CamelCase"`) PostgreSQL’de büyük/küçük harfi korur; mümkünse snake_case kullanın.
+
+</Warning>
+
+## Özet
+
+- PostgreSQL, CodeLab VTYS yol haritasının kurumsal kolonudur.
+- Intro dersinde SERIAL, RETURNING ve tip sistemine giriş yapılır.
+
+<Quiz />
+
+<Exercise />

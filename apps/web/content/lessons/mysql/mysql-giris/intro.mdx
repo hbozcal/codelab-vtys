@@ -1,0 +1,61 @@
+---
+title: "MySQL vs SQL"
+track: mysql
+slug: intro
+order: 1
+section: "MySQL Giriş"
+summary: "Standart SQL ile MySQL sözdizimi ve tür farkları."
+duration: 6
+tags: ["mysql"]
+keywords: ["dialect", "auto_increment", "limit"]
+related: ["home"]
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT name, price FROM products ORDER BY price DESC LIMIT 3;
+  seedSql: |
+    CREATE TABLE products (id INTEGER PRIMARY KEY, name TEXT, price INTEGER);
+    INSERT INTO products VALUES (1,'Kalem',15),(2,'Defter',40),(3,'Silgi',8),(4,'Cetvel',12);
+---
+## Giriş
+
+SQL bir standarttır; MySQL o standardın bir uygulamasıdır ve kendi uzantıları vardır.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: LIMIT, AUTO_INCREMENT fikri ve MySQL’e özgü fonksiyonlara kısa bakış.
+
+</GreenBox>
+
+## Anlatım
+
+LIMIT satır sayısını kısıtlar; birçok motor bunu destekler, SQL Server’da TOP benzeri alternatifler vardır.
+
+AUTO_INCREMENT (veya SERIAL benzeri) birincil anahtar üretimini otomatikleştirir.
+
+MySQL DATE fonksiyonları ve `IFNULL` gibi yardımcılar SQLite’tan farklı isimlendirme kullanabilir.
+
+## How to
+
+<Note title="Taşınabilirlik">
+
+CodeLab Try it SQLite kullanır; öğrendiğiniz SELECT/WHERE/JOIN aynı kalır, yalnızca motor özel anahtar kelimeler değişir.
+
+</Note>
+
+<Warning title="Yaygın hata">
+
+Standart SQL öğrenirken MySQL’e özgü `ONLY_FULL_GROUP_BY` gibi sql_mode ayarlarını göz ardı etmeyin; GROUP BY hataları buna bağlı çıkar.
+
+</Warning>
+
+## Özet
+
+- SQL temeli tüm ilişkisel motorlarda geçerlidir.
+- MySQL izleği üretimde karşılaşacağınız ayrıntılara odaklanır.
+
+<Quiz />
+
+<Exercise />

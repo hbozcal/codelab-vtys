@@ -23,6 +23,24 @@
       "label": "SQL",
       "title": "SQL Tutorial",
       "description": "SQL ile veritabanı sorguları yazın. SELECT, INSERT, JOIN ve CodeLab DB Lab ile otomatik şema üretimi."
+    },
+    {
+      "id": "mysql",
+      "label": "MySQL",
+      "title": "MySQL Tutorial",
+      "description": "Dünyanın en yaygın açık kaynak ilişkisel VTYS’si. SQL sözdizimi, InnoDB ve CodeLab’de pratik."
+    },
+    {
+      "id": "postgresql",
+      "label": "PostgreSQL",
+      "title": "PostgreSQL Tutorial",
+      "description": "Güçlü açık kaynak ilişkisel motor: JSON, indeksler ve standart SQL ile kurumsal özellikler."
+    },
+    {
+      "id": "mongodb",
+      "label": "MongoDB",
+      "title": "MongoDB Tutorial",
+      "description": "Belge tabanlı NoSQL: esnek şema, JSON benzeri dokümanlar ve koleksiyonlarla veri modelleme."
     }
   ],
   "lessons": [
@@ -284,6 +302,101 @@
       "bodyText": "## Giriş\n\nAritmetik ve karşılaştırma.\n\n \n\nÖğrenecekleriniz: **JS Operators**.\n\n \n\n## Anlatım\n\n+ - * / % ve ** operatörleri.\n\n=== sıkı eşitlik tercih edilir.\n\nKoşullarda truthy/falsy değerleri bilin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- JS Operators konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
     },
     {
+      "track": "mongodb",
+      "slug": "home",
+      "title": "MongoDB Home",
+      "summary": "MongoDB tutorial — belge tabanlı NoSQL.",
+      "section": "MongoDB Giriş",
+      "keywords": [
+        "mongodb",
+        "document",
+        "collection"
+      ],
+      "tags": [
+        "mongodb",
+        "nosql"
+      ],
+      "bodyText": "## Giriş\n\nMongoDB ilişkisel tablo yerine JSON benzeri belgeleri koleksiyonlarda saklar.\n\n \n\nÖğrenecekleriniz: koleksiyon, doküman ve `_id` alanı kavramları.\n\n \n\n## Anlatım\n\nKoleksiyon, tabloya benzer bir kapsayıcıdır; şema esnektir.\n\nHer doküman kendi alan setine sahip olabilir; aynı koleksiyonda farklı alanlar bulunması normaldir.\n\n`_id` benzersiz tanımlayıcıdır; MongoDB çoğu zaman ObjectId üretir.\n\n## How to\n\n \n\nDB Lab ve SQL track ilişkisel model içindir; MongoDB track veri modelleme farkını öğretir.\n\n \n\n \n\nMongoDB’de her şeyi tek dev belgede toplamak güncelleme ve eşzamanlılık sorunları doğurur; ilişkileri referans veya gömülü belge ile bilinçli seçin.\n\n \n\n## Özet\n\n- NoSQL demek SQL’siz demek değildir; sorgu dili farklıdır (`find`, aggregation).\n- Intro dersinde belge modeli ve örnek JSON göreceksiniz.\n\n \n\n "
+    },
+    {
+      "track": "mongodb",
+      "slug": "intro",
+      "title": "MongoDB Belge Modeli",
+      "summary": "Gömülü belge vs ilişkisel satır; find sözdizimine giriş.",
+      "section": "MongoDB Giriş",
+      "keywords": [
+        "document model",
+        "find",
+        "embedding"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nBelge modelinde ilişkili veri tek dokümanda gömülebilir veya `customer_id` ile referanslanır.\n\n \n\nÖğrenecekleriniz: gömme vs normalizasyon, `find` filtresi ve projeksiyon.\n\n \n\n## Anlatım\n\nGömülü `customer` nesnesi JOIN’siz okumayı hızlandırır; müşteri adı her yerde tekrarlanırsa tutarsızlık riski artar.\n\nReferans modeli SQL’deki FOREIGN KEY fikrine yakındır; uygulama veya `$lookup` ile birleştirilir.\n\n`find` ilk argüman filtre, ikinci argüman gösterilecek alanları seçer (`1` dahil, `0` hariç).\n\n## How to\n\n \n\nSQL’de `WHERE city = 'Ankara'` olan sorgu, MongoDB’de `find` içinde eşdeğer bir JSON filtresi kullanır — CodeLab’de motor Mongo değilse bu örnek yalnızca sözdizimi gösterir.\n\n \n\n \n\nDerin iç içe gömülü dizilerde güncelleme konumu (`arrayFilters`) karmaşıklaşır; çok fazla ilişki için ilişkisel VTYS düşünün.\n\n \n\n## Özet\n\n- Belge modeli esneklik sunar; şema tasarımı yine önemlidir.\n- SQL track’indeki customers/orders örneğini Mongo koleksiyonlarına zihinsel olarak map edin.\n\n \n\n "
+    },
+    {
+      "track": "mysql",
+      "slug": "home",
+      "title": "MySQL Home",
+      "summary": "MySQL tutorial girişi — popüler açık kaynak VTYS.",
+      "section": "MySQL Giriş",
+      "keywords": [
+        "mysql",
+        "innodb"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nMySQL, web uygulamalarında en çok tercih edilen ilişkisel veritabanlarından biridir.\n\n \n\nÖğrenecekleriniz: MySQL ekosistemine giriş ve CodeLab SQL pratiği ile ilişki.\n\n \n\n## Anlatım\n\nMySQL standart SQL ile uyumludur; depolama motorları (InnoDB, MyISAM) davranışı etkiler.\n\nCodeLab’de önce taşınabilir SQLite sözdizimi, ardından Gerçek modda MySQL/PostgreSQL deneyebilirsiniz.\n\nBu izlek, SQL tutorial’ı tamamladıktan sonra MySQL’e özgü konulara genişlemek içindir.\n\n## How to\n\n \n\nMySQL’de identifier (tablo/ad) büyük/küçük harf duyarlılığı işletim sistemine bağlıdır; Linux’ta tablo adları küçük harfle tutulması yaygındır.\n\n \n\n## Özet\n\n- MySQL track’i VTYS pratiğini üretim benzeri motora taşımaya hazırlar.\n- Sonraki derste MySQL ile genel SQL farklarına bakın.\n\n \n\n "
+    },
+    {
+      "track": "mysql",
+      "slug": "intro",
+      "title": "MySQL vs SQL",
+      "summary": "Standart SQL ile MySQL sözdizimi ve tür farkları.",
+      "section": "MySQL Giriş",
+      "keywords": [
+        "dialect",
+        "auto_increment",
+        "limit"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL bir standarttır; MySQL o standardın bir uygulamasıdır ve kendi uzantıları vardır.\n\n \n\nÖğrenecekleriniz: LIMIT, AUTO_INCREMENT fikri ve MySQL’e özgü fonksiyonlara kısa bakış.\n\n \n\n## Anlatım\n\nLIMIT satır sayısını kısıtlar; birçok motor bunu destekler, SQL Server’da TOP benzeri alternatifler vardır.\n\nAUTO_INCREMENT (veya SERIAL benzeri) birincil anahtar üretimini otomatikleştirir.\n\nMySQL DATE fonksiyonları ve `IFNULL` gibi yardımcılar SQLite’tan farklı isimlendirme kullanabilir.\n\n## How to\n\n \n\nCodeLab Try it SQLite kullanır; öğrendiğiniz SELECT/WHERE/JOIN aynı kalır, yalnızca motor özel anahtar kelimeler değişir.\n\n \n\n \n\nStandart SQL öğrenirken MySQL’e özgü `ONLY_FULL_GROUP_BY` gibi sql_mode ayarlarını göz ardı etmeyin; GROUP BY hataları buna bağlı çıkar.\n\n \n\n## Özet\n\n- SQL temeli tüm ilişkisel motorlarda geçerlidir.\n- MySQL izleği üretimde karşılaşacağınız ayrıntılara odaklanır.\n\n \n\n "
+    },
+    {
+      "track": "postgresql",
+      "slug": "home",
+      "title": "PostgreSQL Home",
+      "summary": "PostgreSQL tutorial girişi — kurumsal açık kaynak VTYS.",
+      "section": "PostgreSQL Giriş",
+      "keywords": [
+        "postgresql",
+        "postgres"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nPostgreSQL, standartlara yakın SQL, güçlü tipler ve eklenti ekosistemi sunar.\n\n \n\nÖğrenecekleriniz: PostgreSQL’in CodeLab’deki yeri ve SQL tutorial ile bağlantısı.\n\n \n\n## Anlatım\n\nCodeLab **Gerçek** modunda PostgreSQL motoru ile tam uyumlu sorgular çalıştırabilirsiniz.\n\nJSONB, diziler ve GIN indeksleri PostgreSQL’i hem OLTP hem analitik için çekici kılar.\n\nBu track temel SQL’den sonra PostgreSQL felsefesine geçiş içindir.\n\n## How to\n\n \n\nResmi ürün adı PostgreSQL; komut satırı aracı `psql`, sunucu süreci postgres olarak anılır.\n\n \n\n \n\nTırnaklı tanımlayıcılar (`\"CamelCase\"`) PostgreSQL’de büyük/küçük harfi korur; mümkünse snake_case kullanın.\n\n \n\n## Özet\n\n- PostgreSQL, CodeLab VTYS yol haritasının kurumsal kolonudur.\n- Intro dersinde SERIAL, RETURNING ve tip sistemine giriş yapılır.\n\n \n\n "
+    },
+    {
+      "track": "postgresql",
+      "slug": "intro",
+      "title": "PostgreSQL Giriş",
+      "summary": "PostgreSQL’e özgü SQL ve veri tipleri.",
+      "section": "PostgreSQL Giriş",
+      "keywords": [
+        "serial",
+        "returning",
+        "jsonb"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nPostgreSQL modern SQL özelliklerinin çoğunu destekler; RETURNING ve zengin tip sistemi öne çıkar.\n\n \n\nÖğrenecekleriniz: RETURNING, BOOLEAN/NUMERIC tipleri ve JSONB kavramına giriş.\n\n \n\n## Anlatım\n\nRETURNING INSERT/UPDATE sonrası yeni satırı tek sorguda geri verir; uygulama için ek SELECT azaltır.\n\nSERIAL veya IDENTITY sütunları otomatik artan anahtar üretir.\n\nJSONB, JSON veriyi ikili formatta saklar; `->` operatörü ile alan çıkarımı yapılır.\n\n## How to\n\n \n\nTry it sqlite tabanlıdır; RETURNING SQLite 3.35+ ile desteklenir. Eski sql.js sürümünde çalışmazsa aynı mantığı PostgreSQL Gerçek modda deneyin.\n\n \n\n \n\nTEXT ile VARCHAR seçimini gereksiz karmaşıklaştırmayın; PostgreSQL’de TEXT yaygın ve performanslıdır.\n\n \n\n## Özet\n\n- PostgreSQL standart SQL’i genişletir, kısıtlamaz.\n- İleri derslerde indeks, transaction ve pencere fonksiyonları aynı sözdizimiyle çalışır.\n\n \n\n "
+    },
+    {
       "track": "sql",
       "slug": "home",
       "title": "SQL Home",
@@ -383,6 +496,162 @@
         "sql"
       ],
       "bodyText": "## Giriş\n\nŞema tanımlama ve DB Lab.\n\n \n\nÖğrenecekleriniz: **SQL CREATE TABLE**.\n\n \n\n## Anlatım\n\nCREATE TABLE ile sütun adları ve tipler tanımlanır.\n\nPRIMARY KEY benzersiz kimlik sağlar.\n\nDB Lab: sayısal ve metinsel alan adedini girerek otomatik şema + örnek veri üretin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- SQL CREATE TABLE konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "group-by",
+      "title": "SQL GROUP BY",
+      "summary": "Satırları gruplara ayırıp özet hesaplar.",
+      "section": "SQL İleri",
+      "keywords": [
+        "group by",
+        "count",
+        "sum",
+        "avg"
+      ],
+      "tags": [
+        "sql",
+        "aggregate"
+      ],
+      "bodyText": "## Giriş\n\nGROUP BY ile tabloyu sütun değerine göre gruplayıp COUNT, SUM, AVG gibi özetler üretirsiniz.\n\n \n\nÖğrenecekleriniz: **GROUP BY**, toplu fonksiyonlar ve SELECT listesindeki kurallar.\n\n \n\n## Anlatım\n\nGROUP BY dept her departman için tek satır döndürür.\n\nSELECT’teki her sütun ya GROUP BY’da olmalı ya da bir toplu fonksiyon içinde olmalıdır.\n\nWHERE gruplamadan önce satırları filtreler; gruplu sonuçlar için HAVING kullanılır.\n\n## How to\n\n \n\nDepartman başına çalışan sayısı ve ortalama maaş.\n\n \n\n \n\nGruplamadan sonra WHERE yerine HAVING kullanın; aksi halde sözdizimi hatası alırsınız.\n\n \n\n## Özet\n\n- GROUP BY özet raporlar için temel araçtır.\n- Sonraki derste HAVING ile gruplu filtrelemeyi göreceksiniz.\n\n \n\n "
+    },
+    {
+      "track": "sql",
+      "slug": "having",
+      "title": "SQL HAVING",
+      "summary": "Gruplanmış sonuçları filtreleme.",
+      "section": "SQL İleri",
+      "keywords": [
+        "having",
+        "group by",
+        "filter"
+      ],
+      "tags": [
+        "sql",
+        "aggregate"
+      ],
+      "bodyText": "## Giriş\n\nHAVING, GROUP BY ile oluşan grupları özet değerlere göre süzer.\n\n \n\nÖğrenecekleriniz: **HAVING** ile WHERE arasındaki fark ve kullanım sırası.\n\n \n\n## Anlatım\n\nWHERE satır düzeyinde filtre uygular; HAVING grup düzeyinde uygular.\n\nSıra tipik olarak: FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.\n\nHAVING içinde toplu fonksiyon veya GROUP BY sütunları kullanılabilir.\n\n## How to\n\n \n\n`HAVING dept = 'IT'` yazabilirsiniz; fakat `HAVING salary > 50000` yazmak için SUM(salary) gibi bir özet gerekir — tek satır maaşı grupta yoktur.\n\n \n\n## Özet\n\n- HAVING özetleri eleyen WHERE’ün gruplu karşılığıdır.\n- GROUP BY ile birlikte rapor sorgularının vazgeçilmezidir.\n\n \n\n "
+    },
+    {
+      "track": "sql",
+      "slug": "subqueries",
+      "title": "SQL Alt Sorgular",
+      "summary": "İç içe SELECT ile veri seçme.",
+      "section": "SQL İleri",
+      "keywords": [
+        "subquery",
+        "in",
+        "exists",
+        "nested select"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nAlt sorgu (subquery), başka bir SELECT’in içinde çalışan SELECT ifadesidir.\n\n \n\nÖğrenecekleriniz: skaler, tablo döndüren ve `IN` / `EXISTS` alt sorguları.\n\n \n\n## Anlatım\n\nSkaler alt sorgu tek değer döndürür; karşılaştırma operatörleriyle kullanılır.\n\n`WHERE id IN (SELECT ...)` üyelik testi yapar.\n\nJOIN birçok senaryoda alt sorgunun yerine geçebilir; okunabilirlik için hangisinin daha net olduğuna bakın.\n\n## How to\n\n \n\nOrtalamanın üstündeki maaşlar için dış sorgu employees, iç sorgu AVG(salary) hesaplar.\n\n \n\n \n\nAlt sorgunun tek satır döndürmesi beklenirken çok satır dönerse hata alırsınız; IN veya JOIN tercih edin.\n\n \n\n## Özet\n\n- Alt sorgular karmaşık filtreleri modüler yazmanızı sağlar.\n- Performans için gerektiğinde JOIN ile yeniden yazmayı düşünün.\n\n \n\n "
+    },
+    {
+      "track": "sql",
+      "slug": "indexes",
+      "title": "SQL İndeksler",
+      "summary": "Sorgu hızı için indeks tasarımı.",
+      "section": "SQL İleri",
+      "keywords": [
+        "index",
+        "create index",
+        "primary key"
+      ],
+      "tags": [
+        "sql",
+        "performance"
+      ],
+      "bodyText": "## Giriş\n\nİndeks, sık aranan sütunlarda tam tablo taramasını azaltarak okuma hızını artırır.\n\n \n\nÖğrenecekleriniz: **CREATE INDEX**, PRIMARY KEY indeksi ve sorgu planı okumaya giriş.\n\n \n\n## Anlatım\n\nPRIMARY KEY otomatik olarak benzersiz bir indeks oluşturur.\n\nCREATE INDEX idx_emp_dept ON employees(dept) departman filtrelerini hızlandırabilir.\n\nHer ek indeks INSERT/UPDATE maliyetini biraz artırır; yalnızca ihtiyaç duyulan sütunlara ekleyin.\n\n## How to\n\n \n\nEXPLAIN QUERY PLAN indeks kullanılıp kullanılmadığına dair ipucu verir.\n\n \n\n \n\nDüşük seçicilikteki sütunlara (ör. cinsiyet bayrağı) gereksiz indeks açmak çoğu zaman fayda sağlamaz.\n\n \n\n## Özet\n\n- İndeks okuma-hızı ile yazma maliyeti arasında denge kurar.\n- Kısıtlar ve şema tasarımı ile birlikte düşünün.\n\n \n\n "
+    },
+    {
+      "track": "sql",
+      "slug": "views",
+      "title": "SQL View'lar",
+      "summary": "Kayıtlı sorgu olarak sanal tablo.",
+      "section": "SQL İleri",
+      "keywords": [
+        "view",
+        "create view"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nView, temel tablolara dayanan kayıtlı bir SELECT’tir; kullanıcıya sanki tabloymuş gibi okunur.\n\n \n\nÖğrenecekleriniz: **CREATE VIEW**, basitleştirilmiş raporlama ve erişim kontrolü fikri.\n\n \n\n## Anlatım\n\nCREATE VIEW it_staff AS ... sorguyu adlandırır.\n\nSELECT * FROM it_staff her çağrıda alttaki sorguyu çalıştırır; veri ayrıca kopyalanmaz (basit view).\n\nKarmaşık JOIN’leri view arkasına alarak uygulama kodunu sadeleştirebilirsiniz.\n\n## How to\n\n \n\nView içinde WHERE’siz DELETE/UPDATE yapmaya çalışmayın; hedef tablo net değilse beklenmedik sonuçlar doğar.\n\n \n\n## Özet\n\n- View tekrar kullanılan sorguları soyutlar.\n- Temel SELECT ve JOIN bilgisi view yazmak için yeterlidir.\n\n \n\n "
+    },
+    {
+      "track": "sql",
+      "slug": "transactions",
+      "title": "SQL Transaction",
+      "summary": "BEGIN, COMMIT ve ROLLBACK ile atomik işlemler.",
+      "section": "SQL İleri",
+      "keywords": [
+        "transaction",
+        "commit",
+        "rollback",
+        "begin"
+      ],
+      "tags": [
+        "sql",
+        "acid"
+      ],
+      "bodyText": "## Giriş\n\nTransaction, birden fazla SQL adımını tek birim olarak ya tamamen uygular ya da geri alır.\n\n \n\nÖğrenecekleriniz: **BEGIN**, **COMMIT**, **ROLLBACK** ve ACID fikrine giriş.\n\n \n\n## Anlatım\n\nBEGIN işlem bloğunu başlatır.\n\nCOMMIT kalıcı yazar; ROLLBACK tüm değişiklikleri iptal eder.\n\nHavale örneğinde iki UPDATE birlikte başarılı olmalıdır; aksi halde ROLLBACK veri bütünlüğünü korur.\n\n## How to\n\n \n\nCOMMIT atmadan bağlantı koparsa (motor ayarına göre) işlem geri alınabilir; kritik akışlarda açıkça COMMIT veya ROLLBACK kullanın.\n\n \n\n## Özet\n\n- Transaction çok adımlı güncellemelerde tutarlılık sağlar.\n- Kısıtlar ihlal edilirse motor ROLLBACK tetikleyebilir.\n\n \n\n "
+    },
+    {
+      "track": "sql",
+      "slug": "constraints",
+      "title": "SQL Kısıtlar",
+      "summary": "PRIMARY, FOREIGN, UNIQUE ve CHECK.",
+      "section": "SQL İleri",
+      "keywords": [
+        "primary key",
+        "foreign key",
+        "unique",
+        "check"
+      ],
+      "tags": [
+        "sql",
+        "schema"
+      ],
+      "bodyText": "## Giriş\n\nKısıtlar (constraints) şemada hangi verinin geçerli olduğunu veritabanına zorlar.\n\n \n\nÖğrenecekleriniz: **PRIMARY KEY**, **FOREIGN KEY**, **UNIQUE**, **CHECK** ve NOT NULL.\n\n \n\n## Anlatım\n\nPRIMARY KEY satırı benzersiz tanımlar.\n\nFOREIGN KEY başka tablodaki mevcut bir anahtara bağlanır.\n\nUNIQUE tekrarlanan değeri engeller; CHECK basit doğrulama kuralları koyar (ör. `total >= 0`).\n\n## How to\n\n \n\ncustomers ↔ orders ilişkisi e-ticaret ve HR şemalarında sık görülür.\n\n \n\n \n\nOlmayan customer_id ile INSERT FOREIGN KEY ihlalinde reddedilir; önce üst kaydı ekleyin.\n\n \n\n## Özet\n\n- Kısıtlar uygulama katmanına bırakılmadan veri güvenilirliği sağlar.\n- Normalizasyon ile birlikte anlamlı anahtar seçimi önemlidir.\n\n \n\n "
+    },
+    {
+      "track": "sql",
+      "slug": "normalization",
+      "title": "SQL Normalizasyon",
+      "summary": "Tekrarlayan veriyi azaltan tablo tasarımı.",
+      "section": "SQL İleri",
+      "keywords": [
+        "normalization",
+        "1nf",
+        "2nf",
+        "3nf"
+      ],
+      "tags": [
+        "sql",
+        "design"
+      ],
+      "bodyText": "## Giriş\n\nNormalizasyon, güncelleme anomalilerini azaltmak için veriyi mantıksal tablolara böler.\n\n \n\nÖğrenecekleriniz: 1NF, 2NF, 3NF fikirleri ve pratikte ayrı tablolar.\n\n \n\n## Anlatım\n\n1NF: atomik sütunlar; tekrarlayan gruplar ayrı satırlara taşınır.\n\n2NF: bileşik anahtarda kısmi bağımlılık kalmamalıdır.\n\n3NF: sütunlar yalnızca anahtara bağlı olmalı; başka sütuna değil (geçişli bağımlılık yok).\n\nTek tabloda hem müşteri adı hem sipariş tutarı tutmak yerine customers + orders ayrımı yapılır.\n\n## How to\n\n \n\nRaporlama için bazen kasıtlı denormalizasyon (ör. özet tablo) kullanılır; önce doğru normalize şema kurun.\n\n \n\n \n\nAynı müşteri bilgisini her sipariş satırına kopyalamak güncellemede tutarsızlık yaratır.\n\n \n\n## Özet\n\n- Normalize şema JOIN ile birleştirilerek okunur.\n- FOREIGN KEY ilişkileri bölünmüş tabloları bir arada tutar.\n\n \n\n "
+    },
+    {
+      "track": "sql",
+      "slug": "window-functions",
+      "title": "SQL Pencere Fonksiyonları",
+      "summary": "ROW_NUMBER ve OVER ile satır içi sıralama.",
+      "section": "SQL İleri",
+      "keywords": [
+        "window",
+        "row_number",
+        "over",
+        "partition by"
+      ],
+      "tags": [
+        "sql",
+        "analytics"
+      ],
+      "bodyText": "## Giriş\n\nPencere fonksiyonları satırları silmeden her satıra grup içi sıra veya toplam ekler.\n\n \n\nÖğrenecekleriniz: **OVER**, **PARTITION BY**, **ORDER BY** ve **ROW_NUMBER()**.\n\n \n\n## Anlatım\n\nROW_NUMBER() OVER (PARTITION BY dept ORDER BY salary DESC) departman içi maaş sıralaması verir.\n\nGROUP BY satır sayısını azaltır; pencere fonksiyonları detay satırlarını korur.\n\nRANK ve DENSE_RANK benzer ihtiyaçlarda tie (beraberlik) davranışı farklıdır.\n\n## How to\n\n \n\nGROUP BY departman ortalaması üretir; OVER ile aynı sorguda hem satır hem grup metrikleri mümkündür.\n\n \n\n \n\nOVER olmadan ROW_NUMBER() çağırmak geçersizdir; her zaman `fonksiyon() OVER (...)` biçimini kullanın.\n\n \n\n## Özet\n\n- Pencere fonksiyonları rapor ve analitik SQL’nin ileri katmanıdır.\n- SQLite ve PostgreSQL’de sözdizimi büyük ölçüde aynıdır.\n\n \n\n "
     }
   ]
 }
