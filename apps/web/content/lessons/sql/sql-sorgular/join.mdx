@@ -1,0 +1,59 @@
+---
+title: "SQL JOIN"
+track: sql
+slug: join
+order: 5
+section: "SQL Sorgular"
+summary: "Tabloları birleştirme."
+duration: 5
+tags: ["sql"]
+keywords: ["join", "inner join", "ilişki", "foreign key"]
+related: []
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT c.name, o.total
+    FROM customers c
+    INNER JOIN orders o ON o.customer_id = c.id;
+  seedSql: |
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT);
+    CREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, total INTEGER);
+    INSERT INTO customers VALUES (1,'Ali'),(2,'Ayşe');
+    INSERT INTO orders VALUES (10,1,150),(11,1,40),(12,2,90);
+---
+## Giriş
+
+Tabloları birleştirme.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **SQL JOIN**.
+
+</GreenBox>
+
+## Anlatım
+
+JOIN ilişkisel modelin gücüdür.
+
+INNER JOIN eşleşen satırları getirir.
+
+Sipariş ve müşteri örneğiyle deneyin.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.
+
+</Warning>
+
+## Özet
+
+- SQL JOIN konusunun temellerini gördünüz.
+- Sonraki derse geçmeden önce Try it ile pratik yapın.
+
+<Quiz />
+
+<Exercise />

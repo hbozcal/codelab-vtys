@@ -1,0 +1,55 @@
+---
+title: "SQL SELECT"
+track: sql
+slug: select
+order: 2
+section: "SQL Sorgular"
+summary: "Veri okuma."
+duration: 5
+tags: ["sql"]
+keywords: ["select"]
+related: []
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT name, age FROM customers WHERE city = 'Ankara';
+  seedSql: |
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, age INTEGER);
+    INSERT INTO customers VALUES (1,'Ali','Ankara',21),(2,'Ayşe','İzmir',28),(3,'Can','Ankara',35);
+---
+## Giriş
+
+Veri okuma.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **SQL SELECT**.
+
+</GreenBox>
+
+## Anlatım
+
+SELECT sütunları seçer; * tüm sütunlar demektir.
+
+FROM hangi tabloyu okuyacağınızı belirtir.
+
+WHERE ile filtre uygularsınız.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.
+
+</Warning>
+
+## Özet
+
+- SQL SELECT konusunun temellerini gördünüz.
+- Sonraki derse geçmeden önce Try it ile pratik yapın.
+
+<Quiz />
+
+<Exercise />

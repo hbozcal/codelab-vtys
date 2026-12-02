@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.4.0] — Faz 2 — MDX içerik pipeline
+
+### Added
+- `content/lessons/**/*.mdx` kaynakları + Zod frontmatter
+- `next-mdx-remote/rsc` ile ders render; GreenBox, Note, Warning, Compare, CodeBlock, TryIt
+- `content:validate` (slug/order/related/link/{ } kontrolleri) + prebuild
+- `content:catalog` → `generated-catalog.json` (istemci araması, fs yok)
+- `new:lesson` CLI ve `CONTRIBUTING-CONTENT.md`
+- Print stilleri, sitemap ders URL’leri
+
+### Changed
+- Ders içeriği TS veri dosyasından MDX’e taşındı; URL’ler korundu
+
 ## [0.3.0] — Faz 1 — Navigasyon ve site kabuğu
 
 ### Added

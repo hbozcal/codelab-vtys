@@ -1,0 +1,72 @@
+---
+title: "SQL Introduction"
+track: sql
+slug: intro
+order: 1
+section: "SQL Giriş"
+summary: "SQL nedir?"
+duration: 5
+tags: ["sql"]
+keywords: ["intro"]
+related: []
+quiz: null
+exercise: null
+example:
+  title: "Basit sorgu"
+  lang: sql
+  code: |
+    SELECT name, city FROM customers;
+tryIt:
+  lang: sql
+  code: |
+    SELECT name, city FROM customers;
+  seedSql: |
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT);
+    INSERT INTO customers VALUES (1,'Ali','Ankara'),(2,'Ayşe','İzmir'),(3,'Can','Bursa');
+---
+## Giriş
+
+SQL nedir?
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **SQL Introduction**.
+
+</GreenBox>
+
+## Anlatım
+
+SQL ile veri tanımlar (DDL), manipüle eder (DML) ve sorgularsınız.
+
+Temel komutlar: SELECT, INSERT, UPDATE, DELETE, CREATE TABLE.
+
+Örnek veritabanı customers tablosu ile başlayın.
+
+## Örnek
+
+<Note title="Basit sorgu">
+
+Aşağıdaki örneği inceleyin, ardından Try it ile deneyin.
+
+</Note>
+
+```sql
+SELECT name, city FROM customers;
+```
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.
+
+</Warning>
+
+## Özet
+
+- SQL Introduction konusunun temellerini gördünüz.
+- Sonraki derse geçmeden önce Try it ile pratik yapın.
+
+<Quiz />
+
+<Exercise />

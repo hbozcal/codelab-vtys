@@ -1,0 +1,56 @@
+---
+title: "SQL INSERT"
+track: sql
+slug: insert
+order: 3
+section: "SQL Sorgular"
+summary: "Yeni satır ekleme."
+duration: 5
+tags: ["sql"]
+keywords: ["insert"]
+related: []
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    INSERT INTO customers (id, name, city) VALUES (2, 'Deniz', 'Trabzon');
+    SELECT * FROM customers;
+  seedSql: |
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT);
+    INSERT INTO customers VALUES (1,'Ali','Ankara');
+---
+## Giriş
+
+Yeni satır ekleme.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **SQL INSERT**.
+
+</GreenBox>
+
+## Anlatım
+
+INSERT INTO tablo (sütunlar) VALUES (değerler);
+
+Sütun listesi atlanırsa tüm sütunlar sırayla beklenir.
+
+Ekledikten sonra SELECT ile doğrulayın.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.
+
+</Warning>
+
+## Özet
+
+- SQL INSERT konusunun temellerini gördünüz.
+- Sonraki derse geçmeden önce Try it ile pratik yapın.
+
+<Quiz />
+
+<Exercise />

@@ -2,44 +2,46 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
+  allLessonParams,
   getAdjacent,
-  getLesson,
   getLessonGroups,
+  getLessonRecord,
   getTrack,
-  lessons,
 } from "@/lib/lessons/data";
 import { LessonSidebar } from "@/components/layout/lesson-sidebar";
 import { Breadcrumb } from "@/components/layout/breadcrumb";
 import { LessonToc } from "@/components/layout/lesson-toc";
 import { RightRail } from "@/components/layout/right-rail";
 import { TryIt } from "@/components/playground/try-it";
+import { LessonMdx } from "@/components/mdx/lesson-mdx";
+import { CodeBlock } from "@/components/mdx/code-block";
 import { Button } from "@/components/ui/button";
 import type { TrackId } from "@/lib/lessons/types";
 
 type Props = { params: Promise<{ track: string; slug: string }> };
 
 export function generateStaticParams() {
-  return lessons.map((l) => ({ track: l.track, slug: l.slug }));
+  return allLessonParams();
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { track, slug } = await params;
-  const lesson = getLesson(track, slug);
+  const lesson = getLessonRecord(track, slug);
   return { title: lesson?.title ?? "Ders" };
 }
 
 export default async function LessonPage({ params }: Props) {
   const { track, slug } = await params;
   const meta = getTrack(track);
-  const lesson = getLesson(track, slug);
-  if (!meta || !lesson) notFound();
+  const record = getLessonRecord(track, slug);
+  if (!meta || !record) notFound();
 
   const groups = getLessonGroups(track);
   const { prev, next } = getAdjacent(track, slug);
 
   return (
     <div className="mx-auto grid min-h-[calc(100vh-7rem)] max-w-[1600px] lg:grid-cols-[260px_1fr_240px]">
-      <aside className="hidden lg:block">
+      <aside className="hidden lg:block print:hidden">
         <LessonSidebar
           track={track as TrackId}
           groups={groups}
@@ -49,17 +51,19 @@ export default async function LessonPage({ params }: Props) {
 
       <main
         id="main-content"
-        className="min-w-0 border-x border-[var(--md-sys-color-outline)] px-4 py-8 sm:px-8"
+        className="min-w-0 border-x border-[var(--md-sys-color-outline)] px-4 py-8 sm:px-8 print:border-0"
       >
-        <Breadcrumb
-          items={[
-            { href: "/", label: "Home" },
-            { href: `/tutorials/${track}`, label: meta.label },
-            { label: lesson.title },
-          ]}
-        />
+        <div className="print:hidden">
+          <Breadcrumb
+            items={[
+              { href: "/", label: "Home" },
+              { href: `/tutorials/${track}`, label: meta.label },
+              { label: record.title },
+            ]}
+          />
+        </div>
 
-        <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-3 print:hidden">
           <Button asChild variant="outline" size="sm">
             <Link
               href={prev ? `/tutorials/${track}/${prev.slug}` : `/tutorials/${track}`}
@@ -81,34 +85,38 @@ export default async function LessonPage({ params }: Props) {
           )}
         </div>
 
-        <div className="lg:hidden">
-          <LessonToc hasExample={!!lesson.example} hasTryIt={!!lesson.tryIt} />
+        <div className="lg:hidden print:hidden">
+          <LessonToc hasExample={!!record.example} hasTryIt={!!record.tryIt} />
         </div>
 
-        <h1 id="lesson-intro" className="text-3xl font-bold tracking-tight">
-          {lesson.title}
-        </h1>
-        <p className="mt-2 text-[var(--md-sys-color-on-surface-variant)]">{lesson.summary}</p>
+        <header id="lesson-intro">
+          <p className="text-sm text-[var(--md-sys-color-on-surface-variant)]">
+            {record.section} · ~{record.duration} dk
+          </p>
+          <h1 className="mt-1 text-3xl font-bold tracking-tight">{record.title}</h1>
+          <p className="mt-2 text-[var(--md-sys-color-on-surface-variant)]">{record.summary}</p>
+        </header>
 
-        <article id="lesson-body" className="prose-lesson mt-6">
-          {lesson.body.map((p) => (
-            <p key={p}>{p}</p>
-          ))}
-        </article>
+        <div id="lesson-body" className="mt-6">
+          <LessonMdx source={record.rawContent} />
+        </div>
 
-        {lesson.example ? (
-          <section className="mt-8" aria-labelledby="example-heading">
+        {record.example ? (
+          <section className="mt-8 print:break-inside-avoid" aria-labelledby="example-heading">
             <h2 id="example-heading" className="text-lg font-bold">
-              Örnek: {lesson.example.title}
+              Örnek (frontmatter): {record.example.title}
             </h2>
-            <pre className="mt-3 overflow-x-auto rounded-lg bg-[var(--sidebar)] p-4 text-sm">
-              <code>{lesson.example.code}</code>
-            </pre>
+            <CodeBlock lang={record.example.lang} title={record.example.title}>
+              {record.example.code}
+            </CodeBlock>
           </section>
         ) : null}
 
-        {lesson.tryIt ? (
-          <section className="mt-10 space-y-3" aria-labelledby="tryit-heading">
+        {record.tryIt ? (
+          <section
+            className="mt-10 space-y-3 print:hidden"
+            aria-labelledby="tryit-heading"
+          >
             <h2 id="tryit-heading" className="text-xl font-bold">
               Try it Yourself »
             </h2>
@@ -116,14 +124,25 @@ export default async function LessonPage({ params }: Props) {
               Kodu düzenleyip çalıştırın. SQL derslerinde Hızlı (SQLite) veya Gerçek (PostgreSQL)
               motorunu seçebilirsiniz.
             </p>
-            <TryIt config={lesson.tryIt} />
+            <TryIt config={record.tryIt} />
           </section>
+        ) : null}
+
+        {next ? (
+          <p className="mt-10 print:hidden">
+            <Link
+              href={`/tutorials/${track}/${next.slug}`}
+              className="font-semibold text-[var(--md-sys-color-primary)] hover:underline"
+            >
+              Sonraki ders: {next.title} »
+            </Link>
+          </p>
         ) : null}
       </main>
 
-      <div className="hidden lg:block">
+      <div className="hidden lg:block print:hidden">
         <div className="p-4">
-          <LessonToc hasExample={!!lesson.example} hasTryIt={!!lesson.tryIt} />
+          <LessonToc hasExample={!!record.example} hasTryIt={!!record.tryIt} />
         </div>
         <RightRail trackLabel={meta.label} showDbLab={track === "sql"} />
       </div>

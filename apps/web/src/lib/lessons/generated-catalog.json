@@ -1,0 +1,388 @@
+{
+  "tracks": [
+    {
+      "id": "html",
+      "label": "HTML",
+      "title": "HTML Tutorial",
+      "description": "HTML, web sayfalarının iskeletini oluşturan işaretleme dilidir. Bu tutorial temelden ileri seviye yapı taşlarını öğretir."
+    },
+    {
+      "id": "css",
+      "label": "CSS",
+      "title": "CSS Tutorial",
+      "description": "CSS, HTML belgelerini biçimlendirmek için kullanılır. Renk, düzen, tipografi ve duyarlı tasarımı öğrenin."
+    },
+    {
+      "id": "javascript",
+      "label": "JAVASCRIPT",
+      "title": "JavaScript Tutorial",
+      "description": "JavaScript web’in programlama dilidir. Değişkenler, koşullar, DOM ve etkileşimli sayfalar."
+    },
+    {
+      "id": "sql",
+      "label": "SQL",
+      "title": "SQL Tutorial",
+      "description": "SQL ile veritabanı sorguları yazın. SELECT, INSERT, JOIN ve CodeLab DB Lab ile otomatik şema üretimi."
+    }
+  ],
+  "lessons": [
+    {
+      "track": "css",
+      "slug": "home",
+      "title": "CSS Home",
+      "summary": "CSS tutorial giriş.",
+      "section": "CSS Giriş",
+      "keywords": [
+        "home"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nCSS tutorial giriş.\n\n \n\nÖğrenecekleriniz: **CSS Home**.\n\n \n\n## Anlatım\n\nCSS (Cascading Style Sheets) HTML öğelerinin nasıl görüneceğini tanımlar.\n\nSeçiciler, özellikler ve değerlerle çalışırsınız.\n\nTry-it ile stil değişikliklerini anında görün.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- CSS Home konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "introduction",
+      "title": "CSS Introduction",
+      "summary": "CSS’e giriş.",
+      "section": "CSS Giriş",
+      "keywords": [
+        "introduction"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nCSS’e giriş.\n\n \n\nÖğrenecekleriniz: **CSS Introduction**.\n\n \n\n## Anlatım\n\nCSS, içeriği sunumdan ayırır.\n\nÜç yol: satır içi, internal `&lt;style&gt;`, external .css dosyası.\n\nCodeLab’de çoğunlukla internal stil kullanacağız.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- CSS Introduction konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "syntax",
+      "title": "CSS Syntax",
+      "summary": "Seçici { özellik: değer; }",
+      "section": "CSS Giriş",
+      "keywords": [
+        "syntax"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nSeçici `{ özellik: değer; }`\n\n \n\nÖğrenecekleriniz: **CSS Syntax**.\n\n \n\n## Anlatım\n\nKurallar seçici ve bildirim bloğundan oluşur.\n\nBirden fazla özellik noktalı virgülle ayrılır.\n\nYorumlar /* böyle */ yazılır.\n\n## Örnek\n\n \n\nAşağıdaki örneği inceleyin, ardından Try it ile deneyin.\n\n \n\n```css\nh1 {\n  color: #04aa6d;\n  font-size: 2rem;\n}\n```\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- CSS Syntax konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "selectors",
+      "title": "CSS Selectors",
+      "summary": "Öğe, sınıf, id seçicileri.",
+      "section": "CSS Temeller",
+      "keywords": [
+        "selectors"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nÖğe, sınıf, id seçicileri.\n\n \n\nÖğrenecekleriniz: **CSS Selectors**.\n\n \n\n## Anlatım\n\nÖğe seçici: `p { }`\n\nSınıf: `.card { }` — Id: `#hero { }`\n\nErişilebilirlikte yalnızca görsel için class kullanın; anlam için HTML semantiği.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- CSS Selectors konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "colors",
+      "title": "CSS Colors",
+      "summary": "Renk sistemleri.",
+      "section": "CSS Temeller",
+      "keywords": [
+        "colors"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nRenk sistemleri.\n\n \n\nÖğrenecekleriniz: **CSS Colors**.\n\n \n\n## Anlatım\n\nHex, rgb, hsl kullanılabilir.\n\nKontrast WCAG AA için kritiktir (metin/arka plan).\n\nCodeLab birincil rengi #04AA6D’dir.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- CSS Colors konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "box-model",
+      "title": "CSS Box Model",
+      "summary": "content, padding, border, margin — flex düzenine giriş.",
+      "section": "CSS Layout",
+      "keywords": [
+        "box",
+        "padding",
+        "margin",
+        "flex",
+        "flexbox",
+        "layout"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\ncontent, padding, border, margin — flex düzenine giriş.\n\n \n\nÖğrenecekleriniz: **CSS Box Model**.\n\n \n\n## Anlatım\n\nHer öğe bir kutudur.\n\nbox-sizing: border-box modern düzenlerde tercih edilir.\n\nMargin dış boşluk, padding iç boşluktur. Flexbox (display:flex) sonraki derslerde derinleşir.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- CSS Box Model konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "home",
+      "title": "HTML Home",
+      "summary": "HTML tutorial giriş sayfası.",
+      "section": "HTML Giriş",
+      "keywords": [
+        "home"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nHTML tutorial giriş sayfası.\n\n \n\nÖğrenecekleriniz: **HTML Home**.\n\n \n\n## Anlatım\n\nHTML (HyperText Markup Language) web sayfalarını tanımlar.\n\nBu seride etiketler, öğeler, öznitelikler ve semantik yapıya odaklanacağız.\n\nHer derste örnek kod ve Try-it ile anında deneme imkânı vardır.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- HTML Home konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "introduction",
+      "title": "HTML Introduction",
+      "summary": "HTML nedir ve neden önemlidir?",
+      "section": "HTML Giriş",
+      "keywords": [
+        "introduction"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nHTML nedir ve neden önemlidir?\n\n \n\nÖğrenecekleriniz: **HTML Introduction**.\n\n \n\n## Anlatım\n\nHTML, tarayıcıya içeriğin nasıl yapılandırılacağını söyler.\n\nÖğeler açılış ve kapanış etiketlerinden oluşur: `&lt;p&gt;metin&lt;/p&gt;`.\n\nSemantik etiketler (header, main, nav, footer) erişilebilirlik için kritiktir (WCAG).\n\n## Örnek\n\n \n\nAşağıdaki örneği inceleyin, ardından Try it ile deneyin.\n\n \n\n```html\n Başlık \n Paragraf metni. \n```\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- HTML Introduction konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "editors",
+      "title": "HTML Editors",
+      "summary": "Kod editörleri ve canlı önizleme.",
+      "section": "HTML Giriş",
+      "keywords": [
+        "editors"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nKod editörleri ve canlı önizleme.\n\n \n\nÖğrenecekleriniz: **HTML Editors**.\n\n \n\n## Anlatım\n\nBasit metin editörü yeterlidir; VS Code veya CodeLab Try-it de kullanılabilir.\n\nKaydedilen .html dosyası tarayıcıda açılır.\n\nCodeLab’de sağdaki önizleme anlık güncellenir.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- HTML Editors konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "basic",
+      "title": "HTML Basic",
+      "summary": "Temel belge iskeleti.",
+      "section": "HTML Basic",
+      "keywords": [
+        "basic"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nTemel belge iskeleti.\n\n \n\nÖğrenecekleriniz: **HTML Basic**.\n\n \n\n## Anlatım\n\nHer HTML belgesi doctype, html, head ve body içerir.\n\nhead meta bilgi taşır; body görünür içeriği taşır.\n\ntitle sekmede görünür ve SEO/erişilebilirlik için önemlidir.\n\n## Örnek\n\n \n\nAşağıdaki örneği inceleyin, ardından Try it ile deneyin.\n\n \n\n```html\n \n \n \n   \n   Sayfa \n \n  \n \n```\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- HTML Basic konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "elements",
+      "title": "HTML Elements",
+      "summary": "Öğe, etiket ve öznitelik.",
+      "section": "HTML Basic",
+      "keywords": [
+        "elements"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nÖğe, etiket ve öznitelik.\n\n \n\nÖğrenecekleriniz: **HTML Elements**.\n\n \n\n## Anlatım\n\nBir HTML öğesi etiket + içerik + özniteliklerden oluşur.\n\nÖznitelikler ek bilgi verir: href, src, alt, class, id.\n\nBoş öğeler (img, br, hr) kapanış etiketi gerektirmez.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- HTML Elements konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "attributes",
+      "title": "HTML Attributes",
+      "summary": "Öznitelik kullanımı.",
+      "section": "HTML Basic",
+      "keywords": [
+        "attributes"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nÖznitelik kullanımı.\n\n \n\nÖğrenecekleriniz: **HTML Attributes**.\n\n \n\n## Anlatım\n\nÖznitelikler her zaman açılış etiketinde yazılır.\n\nalt özniteliği görseller için WCAG zorunluluğuna yakındır.\n\nid benzersiz olmalı; class stil grupları için kullanılır.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- HTML Attributes konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "home",
+      "title": "JS Home",
+      "summary": "JavaScript tutorial giriş.",
+      "section": "JS Giriş",
+      "keywords": [
+        "home"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJavaScript tutorial giriş.\n\n \n\nÖğrenecekleriniz: **JS Home**.\n\n \n\n## Anlatım\n\nJavaScript web’in programlama dilidir.\n\nSayfayı dinamik hale getirir: olaylar, DOM, veri.\n\nTry-it alanında script etiketleriyle deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- JS Home konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "introduction",
+      "title": "JS Introduction",
+      "summary": "JS nedir?",
+      "section": "JS Giriş",
+      "keywords": [
+        "introduction"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS nedir?\n\n \n\nÖğrenecekleriniz: **JS Introduction**.\n\n \n\n## Anlatım\n\nJS tarayıcıda ve sunucuda (Node.js) çalışır.\n\nDeğişken, fonksiyon, nesne ve dizi temel yapı taşlarıdır.\n\nModern JS let/const kullanır.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- JS Introduction konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "where-to",
+      "title": "JS Where To",
+      "summary": "Script nereye yazılır?",
+      "section": "JS Giriş",
+      "keywords": [
+        "where to"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nScript nereye yazılır?\n\n \n\nÖğrenecekleriniz: **JS Where To**.\n\n \n\n## Anlatım\n\nInternal `&lt;script&gt;`, external .js veya satır içi olay.\n\nErişilebilirlikte davranış JS’te, yapı HTML’de kalmalıdır.\n\ndefer/async yükleme stratejileri performans etkiler.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- JS Where To konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "output",
+      "title": "JS Output",
+      "summary": "Çıktı yöntemleri.",
+      "section": "JS Temeller",
+      "keywords": [
+        "output"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nÇıktı yöntemleri.\n\n \n\nÖğrenecekleriniz: **JS Output**.\n\n \n\n## Anlatım\n\ninnerHTML / textContent, console.log, alert.\n\nKullanıcıya gösterimde textContent XSS açısından daha güvenlidir.\n\nCodeLab önizlemesinde DOM çıktısını tercih edin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- JS Output konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "syntax",
+      "title": "JS Syntax",
+      "summary": "Temel sözdizimi.",
+      "section": "JS Temeller",
+      "keywords": [
+        "syntax"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nTemel sözdizimi.\n\n \n\nÖğrenecekleriniz: **JS Syntax**.\n\n \n\n## Anlatım\n\nİfadeler noktalı virgülle ayrılabilir.\n\nBloklar süslü parantez `{}` kullanır.\n\nYorumlar // veya /* */ şeklindedir.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- JS Syntax konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "operators",
+      "title": "JS Operators",
+      "summary": "Aritmetik ve karşılaştırma.",
+      "section": "JS Temeller",
+      "keywords": [
+        "operators"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nAritmetik ve karşılaştırma.\n\n \n\nÖğrenecekleriniz: **JS Operators**.\n\n \n\n## Anlatım\n\n+ - * / % ve ** operatörleri.\n\n=== sıkı eşitlik tercih edilir.\n\nKoşullarda truthy/falsy değerleri bilin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- JS Operators konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "home",
+      "title": "SQL Home",
+      "summary": "SQL tutorial giriş — VTYS çekirdeği.",
+      "section": "SQL Giriş",
+      "keywords": [
+        "home"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL tutorial giriş — VTYS çekirdeği.\n\n \n\nÖğrenecekleriniz: **SQL Home**.\n\n \n\n## Anlatım\n\nSQL (Structured Query Language) ilişkisel veritabanlarını yönetir.\n\nCodeLab’de Hızlı (SQLite / sql.js) ve Gerçek (PostgreSQL) motorları vardır.\n\nDB Lab ile sayısal/metinsel alan adedinden otomatik tablo üretebilirsiniz.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- SQL Home konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "intro",
+      "title": "SQL Introduction",
+      "summary": "SQL nedir?",
+      "section": "SQL Giriş",
+      "keywords": [
+        "intro"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL nedir?\n\n \n\nÖğrenecekleriniz: **SQL Introduction**.\n\n \n\n## Anlatım\n\nSQL ile veri tanımlar (DDL), manipüle eder (DML) ve sorgularsınız.\n\nTemel komutlar: SELECT, INSERT, UPDATE, DELETE, CREATE TABLE.\n\nÖrnek veritabanı customers tablosu ile başlayın.\n\n## Örnek\n\n \n\nAşağıdaki örneği inceleyin, ardından Try it ile deneyin.\n\n \n\n```sql\nSELECT name, city FROM customers;\n```\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- SQL Introduction konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "select",
+      "title": "SQL SELECT",
+      "summary": "Veri okuma.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "select"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nVeri okuma.\n\n \n\nÖğrenecekleriniz: **SQL SELECT**.\n\n \n\n## Anlatım\n\nSELECT sütunları seçer; * tüm sütunlar demektir.\n\nFROM hangi tabloyu okuyacağınızı belirtir.\n\nWHERE ile filtre uygularsınız.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- SQL SELECT konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "insert",
+      "title": "SQL INSERT",
+      "summary": "Yeni satır ekleme.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "insert"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nYeni satır ekleme.\n\n \n\nÖğrenecekleriniz: **SQL INSERT**.\n\n \n\n## Anlatım\n\nINSERT INTO tablo (sütunlar) VALUES (değerler);\n\nSütun listesi atlanırsa tüm sütunlar sırayla beklenir.\n\nEkledikten sonra SELECT ile doğrulayın.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- SQL INSERT konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "update-delete",
+      "title": "SQL UPDATE & DELETE",
+      "summary": "Güncelleme ve silme.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "update delete"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nGüncelleme ve silme.\n\n \n\nÖğrenecekleriniz: **SQL UPDATE & DELETE**.\n\n \n\n## Anlatım\n\nUPDATE SET ... WHERE ... — WHERE unutulursa tüm satırlar değişir.\n\nDELETE FROM ... WHERE ... aynı riski taşır.\n\nSandbox’ta deneyin; üretimde işlemleri transaction ile koruyun.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- SQL UPDATE & DELETE konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "join",
+      "title": "SQL JOIN",
+      "summary": "Tabloları birleştirme.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "join",
+        "inner join",
+        "ilişki",
+        "foreign key"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nTabloları birleştirme.\n\n \n\nÖğrenecekleriniz: **SQL JOIN**.\n\n \n\n## Anlatım\n\nJOIN ilişkisel modelin gücüdür.\n\nINNER JOIN eşleşen satırları getirir.\n\nSipariş ve müşteri örneğiyle deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- SQL JOIN konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "create-table",
+      "title": "SQL CREATE TABLE",
+      "summary": "Şema tanımlama ve DB Lab.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "create table"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nŞema tanımlama ve DB Lab.\n\n \n\nÖğrenecekleriniz: **SQL CREATE TABLE**.\n\n \n\n## Anlatım\n\nCREATE TABLE ile sütun adları ve tipler tanımlanır.\n\nPRIMARY KEY benzersiz kimlik sağlar.\n\nDB Lab: sayısal ve metinsel alan adedini girerek otomatik şema + örnek veri üretin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- SQL CREATE TABLE konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+---
+title: "SQL UPDATE & DELETE"
+track: sql
+slug: update-delete
+order: 4
+section: "SQL Sorgular"
+summary: "Güncelleme ve silme."
+duration: 5
+tags: ["sql"]
+keywords: ["update delete"]
+related: []
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    UPDATE customers SET city = 'Eskişehir' WHERE id = 1;
+    DELETE FROM customers WHERE id = 2;
+    SELECT * FROM customers;
+  seedSql: |
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT);
+    INSERT INTO customers VALUES (1,'Ali','Ankara'),(2,'Ayşe','İzmir');
+---
+## Giriş
+
+Güncelleme ve silme.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **SQL UPDATE & DELETE**.
+
+</GreenBox>
+
+## Anlatım
+
+UPDATE SET ... WHERE ... — WHERE unutulursa tüm satırlar değişir.
+
+DELETE FROM ... WHERE ... aynı riski taşır.
+
+Sandbox’ta deneyin; üretimde işlemleri transaction ile koruyun.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.
+
+</Warning>
+
+## Özet
+
+- SQL UPDATE & DELETE konusunun temellerini gördünüz.
+- Sonraki derse geçmeden önce Try it ile pratik yapın.
+
+<Quiz />
+
+<Exercise />

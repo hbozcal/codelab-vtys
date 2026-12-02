@@ -1,0 +1,58 @@
+---
+title: "SQL CREATE TABLE"
+track: sql
+slug: create-table
+order: 6
+section: "SQL Sorgular"
+summary: "Şema tanımlama ve DB Lab."
+duration: 5
+tags: ["sql"]
+keywords: ["create table"]
+related: []
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    CREATE TABLE products (
+      id INTEGER PRIMARY KEY,
+      name TEXT,
+      price INTEGER
+    );
+    INSERT INTO products VALUES (1, 'Kalem', 15), (2, 'Defter', 40);
+    SELECT * FROM products;
+---
+## Giriş
+
+Şema tanımlama ve DB Lab.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **SQL CREATE TABLE**.
+
+</GreenBox>
+
+## Anlatım
+
+CREATE TABLE ile sütun adları ve tipler tanımlanır.
+
+PRIMARY KEY benzersiz kimlik sağlar.
+
+DB Lab: sayısal ve metinsel alan adedini girerek otomatik şema + örnek veri üretin.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.
+
+</Warning>
+
+## Özet
+
+- SQL CREATE TABLE konusunun temellerini gördünüz.
+- Sonraki derse geçmeden önce Try it ile pratik yapın.
+
+<Quiz />
+
+<Exercise />

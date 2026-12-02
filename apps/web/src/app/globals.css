@@ -208,3 +208,38 @@
   font-family: var(--font-mono);
   font-size: 0.875rem;
 }
+
+/* Print — ders içeriği odaklı */
+@media print {
+  .print\:hidden {
+    display: none !important;
+  }
+
+  header,
+  footer,
+  nav,
+  [data-testid="top-nav"],
+  [data-testid="topic-bar"],
+  [data-testid="site-footer"],
+  [data-testid="lesson-sidebar"],
+  [data-testid="lesson-toc"],
+  [data-testid="cert-cta"] {
+    display: none !important;
+  }
+
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  main {
+    border: none !important;
+    max-width: 100% !important;
+  }
+
+  a[href]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.75em;
+    color: #444;
+  }
+}

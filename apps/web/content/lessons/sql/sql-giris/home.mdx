@@ -1,0 +1,55 @@
+---
+title: "SQL Home"
+track: sql
+slug: home
+order: 0
+section: "SQL Giriş"
+summary: "SQL tutorial giriş — VTYS çekirdeği."
+duration: 5
+tags: ["sql"]
+keywords: ["home"]
+related: []
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT * FROM customers;
+  seedSql: |
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT);
+    INSERT INTO customers VALUES (1,'Ali','Ankara'),(2,'Ayşe','İzmir'),(3,'Can','Bursa');
+---
+## Giriş
+
+SQL tutorial giriş — VTYS çekirdeği.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **SQL Home**.
+
+</GreenBox>
+
+## Anlatım
+
+SQL (Structured Query Language) ilişkisel veritabanlarını yönetir.
+
+CodeLab’de Hızlı (SQLite / sql.js) ve Gerçek (PostgreSQL) motorları vardır.
+
+DB Lab ile sayısal/metinsel alan adedinden otomatik tablo üretebilirsiniz.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.
+
+</Warning>
+
+## Özet
+
+- SQL Home konusunun temellerini gördünüz.
+- Sonraki derse geçmeden önce Try it ile pratik yapın.
+
+<Quiz />
+
+<Exercise />
