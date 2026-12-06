@@ -8,6 +8,12 @@ import { snippets } from "@/lib/db/schema";
 import { shouldUsePostgresStore } from "@/lib/db/postgres-availability";
 import type { StoredSnippet } from "./types";
 import { isValidSnippetId } from "./snippet-id";
+import { isPersistenceExpired } from "@/lib/persistence/policy";
+
+export type SnippetLoadResult =
+  | { status: "ok"; snippet: StoredSnippet }
+  | { status: "missing" }
+  | { status: "expired" };
 
 const memory = new Map<string, StoredSnippet>();
 
@@ -90,8 +96,18 @@ export async function saveSnippet(input: {
   return record;
 }
 
-export async function loadSnippet(id: string): Promise<StoredSnippet | null> {
-  if (!isValidSnippetId(id)) return null;
+async function deleteSnippetById(id: string): Promise<void> {
+  if (await shouldUsePostgresStore()) {
+    await db.delete(snippets).where(eq(snippets.id, id));
+    return;
+  }
+  memory.delete(id);
+}
+
+export async function loadSnippetDetailed(
+  id: string
+): Promise<SnippetLoadResult> {
+  if (!isValidSnippetId(id)) return { status: "missing" };
 
   if (await shouldUsePostgresStore()) {
     const [row] = await db
@@ -99,7 +115,24 @@ export async function loadSnippet(id: string): Promise<StoredSnippet | null> {
       .from(snippets)
       .where(eq(snippets.id, id))
       .limit(1);
-    return row ? rowToStored(row) : null;
+    if (!row) return { status: "missing" };
+    if (isPersistenceExpired(row.createdAt)) {
+      await deleteSnippetById(id);
+      return { status: "expired" };
+    }
+    return { status: "ok", snippet: rowToStored(row) };
   }
-  return memory.get(id) ?? null;
+
+  const cached = memory.get(id);
+  if (!cached) return { status: "missing" };
+  if (isPersistenceExpired(cached.createdAt)) {
+    memory.delete(id);
+    return { status: "expired" };
+  }
+  return { status: "ok", snippet: cached };
+}
+
+export async function loadSnippet(id: string): Promise<StoredSnippet | null> {
+  const result = await loadSnippetDetailed(id);
+  return result.status === "ok" ? result.snippet : null;
 }

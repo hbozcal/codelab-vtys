@@ -7,6 +7,12 @@ import { db } from "@/lib/db/client";
 import { generatedSchemas } from "@/lib/db/schema";
 import { shouldUsePostgresStore } from "@/lib/db/postgres-availability";
 import type { SchemaTable } from "./schema-graph";
+import { isPersistenceExpired } from "@/lib/persistence/policy";
+
+export type SchemaLoadResult =
+  | { status: "ok"; schema: StoredSchema }
+  | { status: "missing" }
+  | { status: "expired" };
 
 export type StoredSchema = {
   id: string;
@@ -67,14 +73,41 @@ export async function saveSchema(input: {
   return record;
 }
 
-export async function loadSchema(id: string): Promise<StoredSchema | null> {
+async function deleteSchemaById(id: string): Promise<void> {
+  if (await shouldUsePostgresStore()) {
+    await db.delete(generatedSchemas).where(eq(generatedSchemas.id, id));
+    return;
+  }
+  memory.delete(id);
+}
+
+export async function loadSchemaDetailed(
+  id: string
+): Promise<SchemaLoadResult> {
   if (await shouldUsePostgresStore()) {
     const [row] = await db
       .select()
       .from(generatedSchemas)
       .where(eq(generatedSchemas.id, id))
       .limit(1);
-    return row ? rowToStored(row) : null;
+    if (!row) return { status: "missing" };
+    if (isPersistenceExpired(row.createdAt)) {
+      await deleteSchemaById(id);
+      return { status: "expired" };
+    }
+    return { status: "ok", schema: rowToStored(row) };
   }
-  return memory.get(id) ?? null;
+
+  const cached = memory.get(id);
+  if (!cached) return { status: "missing" };
+  if (isPersistenceExpired(cached.createdAt)) {
+    memory.delete(id);
+    return { status: "expired" };
+  }
+  return { status: "ok", schema: cached };
+}
+
+export async function loadSchema(id: string): Promise<StoredSchema | null> {
+  const result = await loadSchemaDetailed(id);
+  return result.status === "ok" ? result.schema : null;
 }

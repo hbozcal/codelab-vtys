@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
-import { loadSnippet } from "@/lib/playground/snippet-store";
+import { loadSnippetDetailed } from "@/lib/playground/snippet-store";
 import { isValidSnippetId } from "@/lib/playground/snippet-id";
+import { apiError } from "@/lib/api/errors";
 
 export async function GET(
   _req: Request,
@@ -10,9 +11,16 @@ export async function GET(
   if (!isValidSnippetId(id)) {
     return NextResponse.json({ error: "Geçersiz snippet id." }, { status: 400 });
   }
-  const stored = await loadSnippet(id);
-  if (!stored) {
+  const loaded = await loadSnippetDetailed(id);
+  if (loaded.status === "expired") {
+    return apiError(
+      "SNIPPET_EXPIRED",
+      "Bu snippet süresi dolmuş ve kaldırıldı.",
+      410
+    );
+  }
+  if (loaded.status === "missing") {
     return NextResponse.json({ error: "Snippet bulunamadı." }, { status: 404 });
   }
-  return NextResponse.json(stored);
+  return NextResponse.json(loaded.snippet);
 }

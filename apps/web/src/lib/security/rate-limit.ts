@@ -162,13 +162,11 @@ export function resetRateLimitStore() {
   ioredisClient = undefined;
 }
 
-export async function checkRateLimit(
+export async function checkRateLimitWithWindow(
   key: string,
-  maxOverride?: number
+  limit: number,
+  windowMs: number
 ): Promise<RateLimitResult> {
-  const cfg = getConfig();
-  const windowMs = cfg.RATE_LIMIT_WINDOW_MS;
-  const limit = maxOverride ?? cfg.RATE_LIMIT_MAX;
   const backend = resolveBackend();
 
   if (backend === "upstash") {
@@ -178,6 +176,16 @@ export async function checkRateLimit(
     return checkRateLimitIoredis(key, limit, windowMs);
   }
   return checkRateLimitMemory(key, limit, windowMs);
+}
+
+export async function checkRateLimit(
+  key: string,
+  maxOverride?: number
+): Promise<RateLimitResult> {
+  const cfg = getConfig();
+  const windowMs = cfg.RATE_LIMIT_WINDOW_MS;
+  const limit = maxOverride ?? cfg.RATE_LIMIT_MAX;
+  return checkRateLimitWithWindow(key, limit, windowMs);
 }
 
 export function rateLimitHeaders(result: RateLimitResult): HeadersInit {
