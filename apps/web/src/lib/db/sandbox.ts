@@ -7,6 +7,70 @@ import { logAbuse } from "@/lib/security/abuse-log";
 const FORBIDDEN =
   /\b(drop\s+database|drop\s+schema|create\s+database|alter\s+system|copy\s+|pg_read_file|lo_import|grant\s+|revoke\s+|create\s+role|create\s+user|set\s+role|pg_sleep\s*\(\s*[5-9]\d{2,}|pg_sleep\s*\(\s*[1-9]\d{3,})\b/i;
 
+/** İlk anahtar kelime allowlist (FORBIDDEN regex’e ek katman). */
+const ALLOWED_FIRST_KEYWORDS = new Set([
+  "SELECT",
+  "INSERT",
+  "UPDATE",
+  "DELETE",
+  "CREATE",
+  "DROP",
+  "ALTER",
+  "WITH",
+  "BEGIN",
+  "COMMIT",
+  "ROLLBACK",
+  "EXPLAIN",
+  "PRAGMA",
+  "REPLACE",
+  "ANALYZE",
+]);
+
+export function splitSqlStatements(sql: string): string[] {
+  return sql
+    .split(";")
+    .map((s) => s.trim())
+    .filter(Boolean);
+}
+
+function stripLeadingSqlComments(fragment: string): string {
+  let s = fragment.trimStart();
+  while (true) {
+    if (s.startsWith("--")) {
+      const nl = s.indexOf("\n");
+      s = (nl === -1 ? "" : s.slice(nl + 1)).trimStart();
+      continue;
+    }
+    if (s.startsWith("/*")) {
+      const end = s.indexOf("*/");
+      s = (end === -1 ? "" : s.slice(end + 2)).trimStart();
+      continue;
+    }
+    break;
+  }
+  return s;
+}
+
+function firstStatementKeyword(statement: string): string | null {
+  const stripped = stripLeadingSqlComments(statement);
+  const match = /^([A-Za-z_]+)/.exec(stripped);
+  return match ? match[1]!.toUpperCase() : null;
+}
+
+function assertAllowedStatementKeywords(sql: string) {
+  for (const statement of splitSqlStatements(sql)) {
+    const keyword = firstStatementKeyword(statement);
+    if (!keyword || !ALLOWED_FIRST_KEYWORDS.has(keyword)) {
+      logAbuse({
+        kind: "forbidden_sql",
+        route: "/api/sql/run",
+        detail: `keyword=${keyword ?? "none"}:${statement.slice(0, 80)}`,
+      });
+      throw new Error("Bu SQL ifadesi güvenlik nedeniyle engellendi.");
+    }
+  }
+}
+
 export function assertSafeSql(sql: string) {
   if (FORBIDDEN.test(sql)) {
     logAbuse({
@@ -16,6 +80,7 @@ export function assertSafeSql(sql: string) {
     });
     throw new Error("Bu SQL ifadesi güvenlik nedeniyle engellendi.");
   }
+  assertAllowedStatementKeywords(sql);
 }
 
 function schemaNameFor(sessionId: string) {
@@ -97,10 +162,7 @@ export async function runInSandbox(
   const cfg = getConfig();
   const { schemaName } = await ensureSandboxSchema(sessionId);
 
-  const statements = sql
-    .split(";")
-    .map((s) => s.trim())
-    .filter(Boolean);
+  const statements = splitSqlStatements(sql);
 
   if (statements.length > 20) {
     throw new Error("Tek istekte en fazla 20 SQL ifadesi çalıştırılabilir.");
