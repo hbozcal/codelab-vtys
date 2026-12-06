@@ -101,11 +101,28 @@ export function splitInitialCode(
 export const RUN_TIMEOUT_MS = 8000;
 export const HEARTBEAT_MS = 400;
 
+/**
+ * srcdoc iframe postMessage kaynağı: modern tarayıcılar "null" döndürür.
+ * Doğrudan parent origin ile eşleşme de kabul edilir.
+ */
+export function isTryItParentMessageOrigin(
+  eventOrigin: string,
+  parentOrigin: string
+): boolean {
+  if (eventOrigin === "null") return true;
+  if (!parentOrigin) return false;
+  return eventOrigin === parentOrigin;
+}
+
 /** iframe içinde konsol ve hata yakalama + heartbeat. */
-export function buildConsoleBridgeScript(): string {
+export function buildConsoleBridgeScript(parentOrigin?: string): string {
+  const targetOrigin = parentOrigin
+    ? JSON.stringify(parentOrigin)
+    : '"*"';
   return `
 (function () {
   var ORIGIN_MARK = "codelab-tryit";
+  var TARGET_ORIGIN = ${targetOrigin};
   function serialize(v) {
     try {
       if (typeof v === "string") return v;
@@ -121,7 +138,7 @@ export function buildConsoleBridgeScript(): string {
         { source: ORIGIN_MARK, type: "console", level: level, parts: parts.map(serialize) },
         extra || {}
       ),
-      "*"
+      TARGET_ORIGIN
     );
   } catch (e) { /* ignore */ }
   }
@@ -145,7 +162,7 @@ export function buildConsoleBridgeScript(): string {
   });
   setInterval(function () {
     try {
-      parent.postMessage({ source: ORIGIN_MARK, type: "heartbeat" }, "*");
+      parent.postMessage({ source: ORIGIN_MARK, type: "heartbeat" }, TARGET_ORIGIN);
     } catch (e) { /* ignore */ }
   }, ${HEARTBEAT_MS});
 })();
@@ -153,8 +170,11 @@ export function buildConsoleBridgeScript(): string {
 }
 
 /** Önizleme belgesi: harici CSS/JS enjekte, konsol köprüsü dahil. */
-export function buildPreviewDocument(sources: PlaygroundSources): string {
-  const bridge = buildConsoleBridgeScript();
+export function buildPreviewDocument(
+  sources: PlaygroundSources,
+  options?: { parentOrigin?: string }
+): string {
+  const bridge = buildConsoleBridgeScript(options?.parentOrigin);
   const html = sources.html.trim();
   const cssBlock = sources.css.trim()
     ? `<style id="codelab-user-css">\n${sources.css}\n</style>`

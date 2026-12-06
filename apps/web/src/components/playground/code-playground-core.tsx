@@ -16,6 +16,7 @@ import { cn } from "@/lib/utils";
 import {
   buildPreviewDocument,
   IFRAME_MESSAGE_SOURCE,
+  isTryItParentMessageOrigin,
   RUN_TIMEOUT_MS,
 } from "@/lib/playground/parse";
 import type {
@@ -175,7 +176,9 @@ export function CodePlaygroundCore({
     const syntax = collectMonacoIssues();
     setIssues(syntax);
     const hasError = syntax.some((i) => i.severity === "error");
-    const doc = buildPreviewDocument(sources);
+    const parentOrigin =
+      typeof window !== "undefined" ? window.location.origin : undefined;
+    const doc = buildPreviewDocument(sources, { parentOrigin });
     setSrcDoc(doc);
     setRunKey((k) => k + 1);
     setConsoleLines([]);
@@ -212,12 +215,20 @@ export function CodePlaygroundCore({
   useEffect(() => {
     const onMessage = (ev: MessageEvent) => {
       const data = ev.data;
-      if (!data || data.source !== IFRAME_MESSAGE_SOURCE) return;
-      if (data.type === "heartbeat") {
+      if (!data || typeof data !== "object") return;
+      if ((data as { source?: unknown }).source !== IFRAME_MESSAGE_SOURCE) return;
+      if (
+        !isTryItParentMessageOrigin(ev.origin, window.location.origin)
+      ) {
+        return;
+      }
+      const type = (data as { type?: unknown }).type;
+      if (type !== "heartbeat" && type !== "console") return;
+      if (type === "heartbeat") {
         lastHeartbeatRef.current = Date.now();
         return;
       }
-      if (data.type === "console") {
+      if (type === "console") {
         const level = data.level === "warn" || data.level === "error" ? data.level : "log";
         const parts: string[] = Array.isArray(data.parts) ? data.parts : [String(data.parts)];
         setConsoleLines((prev) => [

@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   buildPreviewDocument,
   extractFromHtmlDocument,
+  isTryItParentMessageOrigin,
   parseSnippetPayload,
   projectToSources,
   sourcesToProject,
@@ -22,6 +23,26 @@ describe("splitInitialCode", () => {
     expect(s.css).toContain(".a");
     expect(s.js).toContain("console.log");
     expect(s.html).not.toContain("<style");
+  });
+});
+
+describe("isTryItParentMessageOrigin", () => {
+  it("srcdoc null origin kabul eder", () => {
+    expect(isTryItParentMessageOrigin("null", "http://localhost:3000")).toBe(
+      true
+    );
+  });
+
+  it("eşleşen origin kabul eder", () => {
+    expect(
+      isTryItParentMessageOrigin("http://localhost:3000", "http://localhost:3000")
+    ).toBe(true);
+  });
+
+  it("yabancı origin reddeder", () => {
+    expect(
+      isTryItParentMessageOrigin("https://evil.test", "http://localhost:3000")
+    ).toBe(false);
   });
 });
 
