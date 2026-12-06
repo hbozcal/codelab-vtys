@@ -2,6 +2,11 @@
 
 ## [Unreleased] — Senior maturity (feat/senior-maturity)
 
+### Added (continued)
+- Auth.js demo credentials oturumu; snippet/şema kota + 30g TTL
+- Monaco lazy-load; CI job split; Postgres E2E; robots.ts; ADR/runbook/CONTRIBUTING
+- Glossary + MySQL/Postgres/Mongo `vs-sql` dersleri
+
 ### Security / Ops
 - CRON_SECRET zorunlu (fail-open kapatıldı); Redis/Upstash rate limit; CSP başlıkları; SQL keyword allowlist
 - Docker standalone imaj + compose `web`; `/api/health` + `/api/ready`; sandbox cleanup cron workflow
