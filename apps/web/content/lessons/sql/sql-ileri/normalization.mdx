@@ -1,14 +1,22 @@
 ---
-title: "SQL Normalizasyon"
+title: SQL Normalizasyon
 track: sql
 slug: normalization
-order: 17
-section: "SQL İleri"
-summary: "Tekrarlayan veriyi azaltan tablo tasarımı."
+order: 14
+section: SQL İleri
+summary: Tekrarlayan veriyi azaltan tablo tasarımı.
 duration: 6
-tags: ["sql", "design"]
-keywords: ["normalization", "1nf", "2nf", "3nf"]
-related: ["constraints", "join"]
+tags:
+  - sql
+  - design
+keywords:
+  - normalization
+  - 1nf
+  - 2nf
+  - 3nf
+related:
+  - constraints
+  - join
 quiz: null
 exercise: null
 tryIt:
@@ -17,11 +25,14 @@ tryIt:
     SELECT c.name, o.total
     FROM customers c
     JOIN orders o ON o.customer_id = c.id;
-  seedSql: |
+  seedSql: >
     CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT);
-    CREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, total INTEGER,
+
+    CREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, total
+    INTEGER,
       FOREIGN KEY (customer_id) REFERENCES customers(id));
     INSERT INTO customers VALUES (1,'Ali','Ankara'),(2,'Ayşe','İzmir');
+
     INSERT INTO orders VALUES (100,1,150),(101,1,40),(102,2,90);
 ---
 ## Giriş

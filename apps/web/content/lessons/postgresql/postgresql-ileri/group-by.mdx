@@ -1,0 +1,59 @@
+---
+title: PostgreSQL GROUP BY
+track: postgresql
+slug: group-by
+order: 26
+section: PostgreSQL İleri
+summary: SQL GROUP BY özeti.
+duration: 8
+tags:
+  - postgresql
+keywords:
+  - group by
+  - postgresql
+related: []
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT city, COUNT(*) FROM customers GROUP BY city;
+  seedSql: >
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, age
+    INTEGER);
+
+    INSERT INTO customers VALUES
+    (1,'Ali','Ankara',21),(2,'Ayşe','İzmir',28),(3,'Can','Ankara',35);
+---
+## Giriş
+
+SQL GROUP BY özeti.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **PostgreSQL GROUP BY**.
+
+</GreenBox>
+
+## Anlatım
+
+SQL GROUP BY dersi.
+
+Sonucu tablo olarak inceleyin.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini kontrol edin.
+
+</Warning>
+
+## Özet
+
+- PostgreSQL GROUP BY konusunun temellerini gördünüz.
+- Try it ile pratik yapın; sonraki derse geçin.
+
+<Quiz />
+
+<Exercise />

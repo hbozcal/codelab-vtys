@@ -1,14 +1,21 @@
 ---
-title: "SQL Alt Sorgular"
+title: SQL Alt Sorgular
 track: sql
 slug: subqueries
-order: 12
-section: "SQL İleri"
-summary: "İç içe SELECT ile veri seçme."
+order: 9
+section: SQL İleri
+summary: İç içe SELECT ile veri seçme.
 duration: 6
-tags: ["sql"]
-keywords: ["subquery", "in", "exists", "nested select"]
-related: ["join", "having"]
+tags:
+  - sql
+keywords:
+  - subquery
+  - in
+  - exists
+  - nested select
+related:
+  - join
+  - having
 quiz: null
 exercise: null
 tryIt:
@@ -17,8 +24,10 @@ tryIt:
     SELECT name, salary
     FROM employees
     WHERE salary > (SELECT AVG(salary) FROM employees);
-  seedSql: |
-    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary INTEGER);
+  seedSql: >
+    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary
+    INTEGER);
+
     INSERT INTO employees VALUES
       (1,'Ali','IT',95000),(2,'Ayşe','IT',88000),(3,'Can','HR',72000),(4,'Deniz','Sales',65000);
 ---

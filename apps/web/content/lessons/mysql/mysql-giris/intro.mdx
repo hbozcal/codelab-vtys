@@ -1,23 +1,30 @@
 ---
-title: "MySQL vs SQL"
+title: MySQL vs SQL
 track: mysql
 slug: intro
 order: 1
-section: "MySQL Giriş"
-summary: "Standart SQL ile MySQL sözdizimi ve tür farkları."
+section: MySQL Giriş
+summary: Standart SQL ile MySQL sözdizimi ve tür farkları.
 duration: 6
-tags: ["mysql"]
-keywords: ["dialect", "auto_increment", "limit"]
-related: ["home"]
+tags:
+  - mysql
+keywords:
+  - dialect
+  - auto_increment
+  - limit
+related:
+  - home
 quiz: null
 exercise: null
 tryIt:
   lang: sql
   code: |
     SELECT name, price FROM products ORDER BY price DESC LIMIT 3;
-  seedSql: |
+  seedSql: >
     CREATE TABLE products (id INTEGER PRIMARY KEY, name TEXT, price INTEGER);
-    INSERT INTO products VALUES (1,'Kalem',15),(2,'Defter',40),(3,'Silgi',8),(4,'Cetvel',12);
+
+    INSERT INTO products VALUES
+    (1,'Kalem',15),(2,'Defter',40),(3,'Silgi',8),(4,'Cetvel',12);
 ---
 ## Giriş
 

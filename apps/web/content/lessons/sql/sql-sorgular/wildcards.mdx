@@ -1,0 +1,58 @@
+---
+title: SQL Wildcards
+track: sql
+slug: wildcards
+order: 27
+section: SQL Sorgular
+summary: SQL Wildcards özeti.
+duration: 8
+tags:
+  - sql
+keywords:
+  - wildcards
+related: []
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT * FROM customers WHERE name LIKE '_l%';
+  seedSql: >
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, age
+    INTEGER);
+
+    INSERT INTO customers VALUES
+    (1,'Ali','Ankara',21),(2,'Ayşe','İzmir',28),(3,'Can','Ankara',35);
+---
+## Giriş
+
+SQL Wildcards özeti.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **SQL Wildcards**.
+
+</GreenBox>
+
+## Anlatım
+
+SQL Wildcards dersi.
+
+Sonucu tablo olarak inceleyin.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini kontrol edin.
+
+</Warning>
+
+## Özet
+
+- SQL Wildcards konusunun temellerini gördünüz.
+- Try it ile pratik yapın; sonraki derse geçin.
+
+<Quiz />
+
+<Exercise />

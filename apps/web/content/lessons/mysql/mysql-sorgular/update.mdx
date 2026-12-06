@@ -1,0 +1,60 @@
+---
+title: MySQL UPDATE
+track: mysql
+slug: update
+order: 10
+section: MySQL Sorgular
+summary: SQL UPDATE özeti.
+duration: 8
+tags:
+  - mysql
+keywords:
+  - update
+  - mysql
+related: []
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    UPDATE customers SET age=22 WHERE id=1;
+    SELECT * FROM customers;
+  seedSql: >
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, age
+    INTEGER);
+
+    INSERT INTO customers VALUES
+    (1,'Ali','Ankara',21),(2,'Ayşe','İzmir',28),(3,'Can','Ankara',35);
+---
+## Giriş
+
+SQL UPDATE özeti.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **MySQL UPDATE**.
+
+</GreenBox>
+
+## Anlatım
+
+SQL UPDATE dersi.
+
+Sonucu tablo olarak inceleyin.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini kontrol edin.
+
+</Warning>
+
+## Özet
+
+- MySQL UPDATE konusunun temellerini gördünüz.
+- Try it ile pratik yapın; sonraki derse geçin.
+
+<Quiz />
+
+<Exercise />

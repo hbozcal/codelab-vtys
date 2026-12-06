@@ -1,23 +1,31 @@
 ---
-title: "SQL View'lar"
+title: SQL View'lar
 track: sql
 slug: views
-order: 14
-section: "SQL İleri"
-summary: "Kayıtlı sorgu olarak sanal tablo."
+order: 11
+section: SQL İleri
+summary: Kayıtlı sorgu olarak sanal tablo.
 duration: 6
-tags: ["sql"]
-keywords: ["view", "create view"]
-related: ["select", "join"]
+tags:
+  - sql
+keywords:
+  - view
+  - create view
+related:
+  - select
+  - join
 quiz: null
 exercise: null
 tryIt:
   lang: sql
   code: |
     SELECT * FROM it_staff;
-  seedSql: |
-    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary INTEGER);
+  seedSql: >
+    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary
+    INTEGER);
+
     INSERT INTO employees VALUES (1,'Ali','IT',95000),(2,'Ayşe','HR',72000);
+
     CREATE VIEW it_staff AS
       SELECT id, name, salary FROM employees WHERE dept = 'IT';
 ---

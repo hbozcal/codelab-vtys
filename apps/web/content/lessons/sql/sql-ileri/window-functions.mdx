@@ -1,14 +1,22 @@
 ---
-title: "SQL Pencere Fonksiyonları"
+title: SQL Pencere Fonksiyonları
 track: sql
 slug: window-functions
-order: 18
-section: "SQL İleri"
-summary: "ROW_NUMBER ve OVER ile satır içi sıralama."
+order: 15
+section: SQL İleri
+summary: ROW_NUMBER ve OVER ile satır içi sıralama.
 duration: 7
-tags: ["sql", "analytics"]
-keywords: ["window", "row_number", "over", "partition by"]
-related: ["group-by", "select"]
+tags:
+  - sql
+  - analytics
+keywords:
+  - window
+  - row_number
+  - over
+  - partition by
+related:
+  - group-by
+  - select
 quiz: null
 exercise: null
 tryIt:
@@ -17,8 +25,10 @@ tryIt:
     SELECT name, dept, salary,
       ROW_NUMBER() OVER (PARTITION BY dept ORDER BY salary DESC) AS dept_rank
     FROM employees;
-  seedSql: |
-    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary INTEGER);
+  seedSql: >
+    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary
+    INTEGER);
+
     INSERT INTO employees VALUES
       (1,'Ali','IT',95000),(2,'Ayşe','IT',88000),(3,'Can','HR',75000),(4,'Deniz','HR',72000);
 ---

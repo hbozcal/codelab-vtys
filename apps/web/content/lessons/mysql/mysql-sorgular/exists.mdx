@@ -1,0 +1,60 @@
+---
+title: MySQL EXISTS
+track: mysql
+slug: exists
+order: 28
+section: MySQL Sorgular
+summary: SQL EXISTS özeti.
+duration: 8
+tags:
+  - mysql
+keywords:
+  - exists
+  - mysql
+related: []
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: >
+    SELECT name FROM customers c WHERE EXISTS (SELECT 1 FROM customers x WHERE
+    x.city=c.city);
+  seedSql: >
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, age
+    INTEGER);
+
+    INSERT INTO customers VALUES
+    (1,'Ali','Ankara',21),(2,'Ayşe','İzmir',28),(3,'Can','Ankara',35);
+---
+## Giriş
+
+SQL EXISTS özeti.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **MySQL EXISTS**.
+
+</GreenBox>
+
+## Anlatım
+
+SQL EXISTS dersi.
+
+Sonucu tablo olarak inceleyin.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini kontrol edin.
+
+</Warning>
+
+## Özet
+
+- MySQL EXISTS konusunun temellerini gördünüz.
+- Try it ile pratik yapın; sonraki derse geçin.
+
+<Quiz />
+
+<Exercise />

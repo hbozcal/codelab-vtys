@@ -1,0 +1,59 @@
+---
+title: MySQL GROUP BY
+track: mysql
+slug: group-by
+order: 26
+section: MySQL İleri
+summary: SQL GROUP BY özeti.
+duration: 8
+tags:
+  - mysql
+keywords:
+  - group by
+  - mysql
+related: []
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT city, COUNT(*) FROM customers GROUP BY city;
+  seedSql: >
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, age
+    INTEGER);
+
+    INSERT INTO customers VALUES
+    (1,'Ali','Ankara',21),(2,'Ayşe','İzmir',28),(3,'Can','Ankara',35);
+---
+## Giriş
+
+SQL GROUP BY özeti.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **MySQL GROUP BY**.
+
+</GreenBox>
+
+## Anlatım
+
+SQL GROUP BY dersi.
+
+Sonucu tablo olarak inceleyin.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini kontrol edin.
+
+</Warning>
+
+## Özet
+
+- MySQL GROUP BY konusunun temellerini gördünüz.
+- Try it ile pratik yapın; sonraki derse geçin.
+
+<Quiz />
+
+<Exercise />

@@ -1,11 +1,5 @@
-export type TrackId =
-  | "html"
-  | "css"
-  | "javascript"
-  | "sql"
-  | "mysql"
-  | "postgresql"
-  | "mongodb";
+export type { TrackId } from "@codelab/content-utils";
+import type { TrackId } from "@codelab/content-utils";
 
 export type LessonLang = "html" | "css" | "javascript" | "sql";
 

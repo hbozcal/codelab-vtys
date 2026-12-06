@@ -99,7 +99,7 @@ const allMainNavLinks = [
   { id: "tutorials", label: "Tutorials", href: "/tutorials/html", mega: true },
   { id: "references", label: "References", href: "/references" },
   { id: "exercises", label: "Exercises", href: "/exercises" },
-  { id: "certificates", label: "Certificates", href: "/certificates", placeholder: true },
+  { id: "certificates", label: "Certificates", href: "/certificates" },
   { id: "spaces", label: "Spaces", href: "/spaces", placeholder: true },
   { id: "db-lab", label: "DB Lab", href: "/db-lab" },
 ] as const;

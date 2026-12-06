@@ -1,13 +1,15 @@
 ---
-title: "SQL SELECT"
+title: SQL SELECT
 track: sql
 slug: select
 order: 2
-section: "SQL Sorgular"
-summary: "Veri okuma."
+section: SQL Sorgular
+summary: Veri okuma.
 duration: 5
-tags: ["sql"]
-keywords: ["select"]
+tags:
+  - sql
+keywords:
+  - select
 related: []
 quiz: null
 exercise: null
@@ -15,9 +17,12 @@ tryIt:
   lang: sql
   code: |
     SELECT name, age FROM customers WHERE city = 'Ankara';
-  seedSql: |
-    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, age INTEGER);
-    INSERT INTO customers VALUES (1,'Ali','Ankara',21),(2,'Ayşe','İzmir',28),(3,'Can','Ankara',35);
+  seedSql: >
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, age
+    INTEGER);
+
+    INSERT INTO customers VALUES
+    (1,'Ali','Ankara',21),(2,'Ayşe','İzmir',28),(3,'Can','Ankara',35);
 ---
 ## Giriş
 

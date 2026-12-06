@@ -134,6 +134,482 @@
       "bodyText": "## Giriş\n\ncontent, padding, border, margin — flex düzenine giriş.\n\n \n\nÖğrenecekleriniz: **CSS Box Model**.\n\n \n\n## Anlatım\n\nHer öğe bir kutudur.\n\nbox-sizing: border-box modern düzenlerde tercih edilir.\n\nMargin dış boşluk, padding iç boşluktur. Flexbox (display:flex) sonraki derslerde derinleşir.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- CSS Box Model konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
     },
     {
+      "track": "css",
+      "slug": "how-to",
+      "title": "CSS How To",
+      "summary": "üç yol",
+      "section": "CSS Temeller",
+      "keywords": [
+        "how to"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nüç yol\n\n \n\nÖğrenecekleriniz: **CSS How To**.\n\n \n\n## Anlatım\n\nCSS How To — üç yol.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS How To konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "comments",
+      "title": "CSS Comments",
+      "summary": "yorum",
+      "section": "CSS Temeller",
+      "keywords": [
+        "comments"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nyorum\n\n \n\nÖğrenecekleriniz: **CSS Comments**.\n\n \n\n## Anlatım\n\nCSS Comments — yorum.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Comments konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "backgrounds",
+      "title": "CSS Backgrounds",
+      "summary": "arka plan",
+      "section": "CSS Temeller",
+      "keywords": [
+        "backgrounds"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\narka plan\n\n \n\nÖğrenecekleriniz: **CSS Backgrounds**.\n\n \n\n## Anlatım\n\nCSS Backgrounds — arka plan.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Backgrounds konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "borders",
+      "title": "CSS Borders",
+      "summary": "kenarlık",
+      "section": "CSS Temeller",
+      "keywords": [
+        "borders"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nkenarlık\n\n \n\nÖğrenecekleriniz: **CSS Borders**.\n\n \n\n## Anlatım\n\nCSS Borders — kenarlık.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Borders konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "margins",
+      "title": "CSS Margins",
+      "summary": "dış boşluk",
+      "section": "CSS Temeller",
+      "keywords": [
+        "margins"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\ndış boşluk\n\n \n\nÖğrenecekleriniz: **CSS Margins**.\n\n \n\n## Anlatım\n\nCSS Margins — dış boşluk.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Margins konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "padding",
+      "title": "CSS Padding",
+      "summary": "iç boşluk",
+      "section": "CSS Temeller",
+      "keywords": [
+        "padding"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\niç boşluk\n\n \n\nÖğrenecekleriniz: **CSS Padding**.\n\n \n\n## Anlatım\n\nCSS Padding — iç boşluk.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Padding konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "height-width",
+      "title": "CSS Height Width",
+      "summary": "boyut",
+      "section": "CSS Temeller",
+      "keywords": [
+        "height width"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nboyut\n\n \n\nÖğrenecekleriniz: **CSS Height Width**.\n\n \n\n## Anlatım\n\nCSS Height Width — boyut.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Height Width konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "outline",
+      "title": "CSS Outline",
+      "summary": "outline",
+      "section": "CSS Temeller",
+      "keywords": [
+        "outline"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\noutline\n\n \n\nÖğrenecekleriniz: **CSS Outline**.\n\n \n\n## Anlatım\n\nCSS Outline — outline.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Outline konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "text",
+      "title": "CSS Text",
+      "summary": "yazı",
+      "section": "CSS Temeller",
+      "keywords": [
+        "text"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nyazı\n\n \n\nÖğrenecekleriniz: **CSS Text**.\n\n \n\n## Anlatım\n\nCSS Text — yazı.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Text konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "fonts",
+      "title": "CSS Fonts",
+      "summary": "font",
+      "section": "CSS Temeller",
+      "keywords": [
+        "fonts"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nfont\n\n \n\nÖğrenecekleriniz: **CSS Fonts**.\n\n \n\n## Anlatım\n\nCSS Fonts — font.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Fonts konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "icons",
+      "title": "CSS Icons",
+      "summary": "ikon",
+      "section": "CSS Temeller",
+      "keywords": [
+        "icons"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nikon\n\n \n\nÖğrenecekleriniz: **CSS Icons**.\n\n \n\n## Anlatım\n\nCSS Icons — ikon.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Icons konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "links",
+      "title": "CSS Links",
+      "summary": "a:hover",
+      "section": "CSS Temeller",
+      "keywords": [
+        "links"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\na:hover\n\n \n\nÖğrenecekleriniz: **CSS Links**.\n\n \n\n## Anlatım\n\nCSS Links — a:hover.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Links konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "lists",
+      "title": "CSS Lists",
+      "summary": "list-style",
+      "section": "CSS Temeller",
+      "keywords": [
+        "lists"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nlist-style\n\n \n\nÖğrenecekleriniz: **CSS Lists**.\n\n \n\n## Anlatım\n\nCSS Lists — list-style.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Lists konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "tables",
+      "title": "CSS Tables",
+      "summary": "tablo stili",
+      "section": "CSS Temeller",
+      "keywords": [
+        "tables"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\ntablo stili\n\n \n\nÖğrenecekleriniz: **CSS Tables**.\n\n \n\n## Anlatım\n\nCSS Tables — tablo stili.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Tables konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "display",
+      "title": "CSS Display",
+      "summary": "block/flex",
+      "section": "CSS Temeller",
+      "keywords": [
+        "display"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nblock/flex\n\n \n\nÖğrenecekleriniz: **CSS Display**.\n\n \n\n## Anlatım\n\nCSS Display — block/flex.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Display konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "max-width",
+      "title": "CSS Max-width",
+      "summary": "max-width",
+      "section": "CSS Temeller",
+      "keywords": [
+        "max width"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nmax-width\n\n \n\nÖğrenecekleriniz: **CSS Max-width**.\n\n \n\n## Anlatım\n\nCSS Max-width — max-width.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Max-width konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "position",
+      "title": "CSS Position",
+      "summary": "relative/absolute",
+      "section": "CSS Layout",
+      "keywords": [
+        "position"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nrelative/absolute\n\n \n\nÖğrenecekleriniz: **CSS Position**.\n\n \n\n## Anlatım\n\nCSS Position — relative/absolute.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Position konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "z-index",
+      "title": "CSS Z-index",
+      "summary": "katman",
+      "section": "CSS Temeller",
+      "keywords": [
+        "z index"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nkatman\n\n \n\nÖğrenecekleriniz: **CSS Z-index**.\n\n \n\n## Anlatım\n\nCSS Z-index — katman.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Z-index konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "overflow",
+      "title": "CSS Overflow",
+      "summary": "taşma",
+      "section": "CSS Temeller",
+      "keywords": [
+        "overflow"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\ntaşma\n\n \n\nÖğrenecekleriniz: **CSS Overflow**.\n\n \n\n## Anlatım\n\nCSS Overflow — taşma.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Overflow konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "float",
+      "title": "CSS Float",
+      "summary": "float",
+      "section": "CSS Temeller",
+      "keywords": [
+        "float"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nfloat\n\n \n\nÖğrenecekleriniz: **CSS Float**.\n\n \n\n## Anlatım\n\nCSS Float — float.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Float konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "inline-block",
+      "title": "CSS Inline-block",
+      "summary": "inline-block",
+      "section": "CSS Temeller",
+      "keywords": [
+        "inline block"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\ninline-block\n\n \n\nÖğrenecekleriniz: **CSS Inline-block**.\n\n \n\n## Anlatım\n\nCSS Inline-block — inline-block.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Inline-block konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "align",
+      "title": "CSS Align",
+      "summary": "hizalama",
+      "section": "CSS Temeller",
+      "keywords": [
+        "align"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nhizalama\n\n \n\nÖğrenecekleriniz: **CSS Align**.\n\n \n\n## Anlatım\n\nCSS Align — hizalama.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Align konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "combinators",
+      "title": "CSS Combinators",
+      "summary": ">, +, ~",
+      "section": "CSS Temeller",
+      "keywords": [
+        "combinators"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\n>, +, ~\n\n \n\nÖğrenecekleriniz: **CSS Combinators**.\n\n \n\n## Anlatım\n\nCSS Combinators — >, +, ~.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Combinators konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "pseudo-class",
+      "title": "CSS Pseudo-class",
+      "summary": ":hover",
+      "section": "CSS Temeller",
+      "keywords": [
+        "pseudo class"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\n:hover\n\n \n\nÖğrenecekleriniz: **CSS Pseudo-class**.\n\n \n\n## Anlatım\n\nCSS Pseudo-class — :hover.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Pseudo-class konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "pseudo-element",
+      "title": "CSS Pseudo-element",
+      "summary": "::before",
+      "section": "CSS Temeller",
+      "keywords": [
+        "pseudo element"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\n::before\n\n \n\nÖğrenecekleriniz: **CSS Pseudo-element**.\n\n \n\n## Anlatım\n\nCSS Pseudo-element — ::before.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Pseudo-element konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "opacity",
+      "title": "CSS Opacity",
+      "summary": "opacity",
+      "section": "CSS Temeller",
+      "keywords": [
+        "opacity"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nopacity\n\n \n\nÖğrenecekleriniz: **CSS Opacity**.\n\n \n\n## Anlatım\n\nCSS Opacity — opacity.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Opacity konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "nav",
+      "title": "CSS Navigation Bar",
+      "summary": "nav",
+      "section": "CSS Temeller",
+      "keywords": [
+        "nav"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nnav\n\n \n\nÖğrenecekleriniz: **CSS Navigation Bar**.\n\n \n\n## Anlatım\n\nCSS Navigation Bar — nav.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Navigation Bar konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "dropdowns",
+      "title": "CSS Dropdowns",
+      "summary": "dropdown",
+      "section": "CSS Temeller",
+      "keywords": [
+        "dropdowns"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\ndropdown\n\n \n\nÖğrenecekleriniz: **CSS Dropdowns**.\n\n \n\n## Anlatım\n\nCSS Dropdowns — dropdown.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Dropdowns konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "gallery",
+      "title": "CSS Image Gallery",
+      "summary": "gallery",
+      "section": "CSS Temeller",
+      "keywords": [
+        "gallery"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\ngallery\n\n \n\nÖğrenecekleriniz: **CSS Image Gallery**.\n\n \n\n## Anlatım\n\nCSS Image Gallery — gallery.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Image Gallery konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "forms",
+      "title": "CSS Forms",
+      "summary": "form stil",
+      "section": "CSS Temeller",
+      "keywords": [
+        "forms"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nform stil\n\n \n\nÖğrenecekleriniz: **CSS Forms**.\n\n \n\n## Anlatım\n\nCSS Forms — form stil.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Forms konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "counters",
+      "title": "CSS Counters",
+      "summary": "counter",
+      "section": "CSS Temeller",
+      "keywords": [
+        "counters"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\ncounter\n\n \n\nÖğrenecekleriniz: **CSS Counters**.\n\n \n\n## Anlatım\n\nCSS Counters — counter.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Counters konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "units",
+      "title": "CSS Units",
+      "summary": "rem/em/%",
+      "section": "CSS Temeller",
+      "keywords": [
+        "units"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nrem/em/%\n\n \n\nÖğrenecekleriniz: **CSS Units**.\n\n \n\n## Anlatım\n\nCSS Units — rem/em/%.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Units konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "specificity",
+      "title": "CSS Specificity",
+      "summary": "özgüllük",
+      "section": "CSS Temeller",
+      "keywords": [
+        "specificity"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\nözgüllük\n\n \n\nÖğrenecekleriniz: **CSS Specificity**.\n\n \n\n## Anlatım\n\nCSS Specificity — özgüllük.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS Specificity konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "css",
+      "slug": "important",
+      "title": "CSS !important",
+      "summary": "!important",
+      "section": "CSS Temeller",
+      "keywords": [
+        "important"
+      ],
+      "tags": [
+        "css"
+      ],
+      "bodyText": "## Giriş\n\n!important\n\n \n\nÖğrenecekleriniz: **CSS !important**.\n\n \n\n## Anlatım\n\nCSS !important — !important.\n\nÖrneği değiştirerek öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- CSS !important konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
       "track": "html",
       "slug": "home",
       "title": "HTML Home",
@@ -216,6 +692,482 @@
         "html"
       ],
       "bodyText": "## Giriş\n\nÖznitelik kullanımı.\n\n \n\nÖğrenecekleriniz: **HTML Attributes**.\n\n \n\n## Anlatım\n\nÖznitelikler her zaman açılış etiketinde yazılır.\n\nalt özniteliği görseller için WCAG zorunluluğuna yakındır.\n\nid benzersiz olmalı; class stil grupları için kullanılır.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- HTML Attributes konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "headings",
+      "title": "HTML Headings",
+      "summary": "h1-h6",
+      "section": "HTML Advanced",
+      "keywords": [
+        "headings"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nh1-h6\n\n \n\nÖğrenecekleriniz: **HTML Headings**.\n\n \n\n## Anlatım\n\nHTML Headings: h1-h6.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Headings konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "paragraphs",
+      "title": "HTML Paragraphs",
+      "summary": "p öğesi",
+      "section": "HTML Advanced",
+      "keywords": [
+        "paragraphs"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\np öğesi\n\n \n\nÖğrenecekleriniz: **HTML Paragraphs**.\n\n \n\n## Anlatım\n\nHTML Paragraphs: p öğesi.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Paragraphs konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "styles",
+      "title": "HTML Styles",
+      "summary": "style özniteliği",
+      "section": "HTML Advanced",
+      "keywords": [
+        "styles"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nstyle özniteliği\n\n \n\nÖğrenecekleriniz: **HTML Styles**.\n\n \n\n## Anlatım\n\nHTML Styles: style özniteliği.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Styles konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "formatting",
+      "title": "HTML Formatting",
+      "summary": "b/i/strong",
+      "section": "HTML Forms",
+      "keywords": [
+        "formatting"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nb/i/strong\n\n \n\nÖğrenecekleriniz: **HTML Formatting**.\n\n \n\n## Anlatım\n\nHTML Formatting: b/i/strong.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Formatting konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "quotations",
+      "title": "HTML Quotations",
+      "summary": "blockquote",
+      "section": "HTML Advanced",
+      "keywords": [
+        "quotations"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nblockquote\n\n \n\nÖğrenecekleriniz: **HTML Quotations**.\n\n \n\n## Anlatım\n\nHTML Quotations: blockquote.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Quotations konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "comments",
+      "title": "HTML Comments",
+      "summary": "yorum",
+      "section": "HTML Advanced",
+      "keywords": [
+        "comments"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nyorum\n\n \n\nÖğrenecekleriniz: **HTML Comments**.\n\n \n\n## Anlatım\n\nHTML Comments: yorum.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Comments konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "colors",
+      "title": "HTML Colors",
+      "summary": "renk",
+      "section": "HTML Advanced",
+      "keywords": [
+        "colors"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nrenk\n\n \n\nÖğrenecekleriniz: **HTML Colors**.\n\n \n\n## Anlatım\n\nHTML Colors: renk.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Colors konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "css-link",
+      "title": "HTML CSS",
+      "summary": "harici css",
+      "section": "HTML Advanced",
+      "keywords": [
+        "css link"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nharici css\n\n \n\nÖğrenecekleriniz: **HTML CSS**.\n\n \n\n## Anlatım\n\nHTML CSS: harici css.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML CSS konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "links",
+      "title": "HTML Links",
+      "summary": "a öğesi",
+      "section": "HTML Advanced",
+      "keywords": [
+        "links"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\na öğesi\n\n \n\nÖğrenecekleriniz: **HTML Links**.\n\n \n\n## Anlatım\n\nHTML Links: a öğesi.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Links konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "images",
+      "title": "HTML Images",
+      "summary": "img",
+      "section": "HTML Advanced",
+      "keywords": [
+        "images"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nimg\n\n \n\nÖğrenecekleriniz: **HTML Images**.\n\n \n\n## Anlatım\n\nHTML Images: img.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Images konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "favicon",
+      "title": "HTML Favicon",
+      "summary": "icon",
+      "section": "HTML Advanced",
+      "keywords": [
+        "favicon"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nicon\n\n \n\nÖğrenecekleriniz: **HTML Favicon**.\n\n \n\n## Anlatım\n\nHTML Favicon: icon.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Favicon konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "tables",
+      "title": "HTML Tables",
+      "summary": "table",
+      "section": "HTML Advanced",
+      "keywords": [
+        "tables"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\ntable\n\n \n\nÖğrenecekleriniz: **HTML Tables**.\n\n \n\n## Anlatım\n\nHTML Tables: table.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Tables konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "lists",
+      "title": "HTML Lists",
+      "summary": "ul/ol",
+      "section": "HTML Advanced",
+      "keywords": [
+        "lists"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nul/ol\n\n \n\nÖğrenecekleriniz: **HTML Lists**.\n\n \n\n## Anlatım\n\nHTML Lists: ul/ol.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Lists konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "blocks",
+      "title": "HTML Block Inline",
+      "summary": "display",
+      "section": "HTML Advanced",
+      "keywords": [
+        "blocks"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\ndisplay\n\n \n\nÖğrenecekleriniz: **HTML Block Inline**.\n\n \n\n## Anlatım\n\nHTML Block Inline: display.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Block Inline konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "classes",
+      "title": "HTML Classes",
+      "summary": "class",
+      "section": "HTML Advanced",
+      "keywords": [
+        "classes"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nclass\n\n \n\nÖğrenecekleriniz: **HTML Classes**.\n\n \n\n## Anlatım\n\nHTML Classes: class.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Classes konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "ids",
+      "title": "HTML Id",
+      "summary": "id",
+      "section": "HTML Advanced",
+      "keywords": [
+        "ids"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nid\n\n \n\nÖğrenecekleriniz: **HTML Id**.\n\n \n\n## Anlatım\n\nHTML Id: id.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Id konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "iframes",
+      "title": "HTML Iframes",
+      "summary": "iframe",
+      "section": "HTML Advanced",
+      "keywords": [
+        "iframes"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\niframe\n\n \n\nÖğrenecekleriniz: **HTML Iframes**.\n\n \n\n## Anlatım\n\nHTML Iframes: iframe.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Iframes konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "javascript-intro",
+      "title": "HTML JavaScript",
+      "summary": "script",
+      "section": "HTML Advanced",
+      "keywords": [
+        "javascript intro"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nscript\n\n \n\nÖğrenecekleriniz: **HTML JavaScript**.\n\n \n\n## Anlatım\n\nHTML JavaScript: script.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML JavaScript konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "file-paths",
+      "title": "HTML File Paths",
+      "summary": "yollar",
+      "section": "HTML Advanced",
+      "keywords": [
+        "file paths"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nyollar\n\n \n\nÖğrenecekleriniz: **HTML File Paths**.\n\n \n\n## Anlatım\n\nHTML File Paths: yollar.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML File Paths konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "head",
+      "title": "HTML Head",
+      "summary": "meta",
+      "section": "HTML Advanced",
+      "keywords": [
+        "head"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nmeta\n\n \n\nÖğrenecekleriniz: **HTML Head**.\n\n \n\n## Anlatım\n\nHTML Head: meta.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Head konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "layout",
+      "title": "HTML Layout",
+      "summary": "semantic",
+      "section": "HTML Advanced",
+      "keywords": [
+        "layout"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nsemantic\n\n \n\nÖğrenecekleriniz: **HTML Layout**.\n\n \n\n## Anlatım\n\nHTML Layout: semantic.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Layout konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "responsive",
+      "title": "HTML Responsive",
+      "summary": "viewport",
+      "section": "HTML Advanced",
+      "keywords": [
+        "responsive"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nviewport\n\n \n\nÖğrenecekleriniz: **HTML Responsive**.\n\n \n\n## Anlatım\n\nHTML Responsive: viewport.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Responsive konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "entities",
+      "title": "HTML Entities",
+      "summary": "entity",
+      "section": "HTML Advanced",
+      "keywords": [
+        "entities"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nentity\n\n \n\nÖğrenecekleriniz: **HTML Entities**.\n\n \n\n## Anlatım\n\nHTML Entities: entity.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Entities konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "symbols",
+      "title": "HTML Symbols",
+      "summary": "semboller",
+      "section": "HTML Advanced",
+      "keywords": [
+        "symbols"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nsemboller\n\n \n\nÖğrenecekleriniz: **HTML Symbols**.\n\n \n\n## Anlatım\n\nHTML Symbols: semboller.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Symbols konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "emojis",
+      "title": "HTML Emojis",
+      "summary": "emoji",
+      "section": "HTML Advanced",
+      "keywords": [
+        "emojis"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nemoji\n\n \n\nÖğrenecekleriniz: **HTML Emojis**.\n\n \n\n## Anlatım\n\nHTML Emojis: emoji.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Emojis konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "charset",
+      "title": "HTML Charset",
+      "summary": "utf-8",
+      "section": "HTML Advanced",
+      "keywords": [
+        "charset"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nutf-8\n\n \n\nÖğrenecekleriniz: **HTML Charset**.\n\n \n\n## Anlatım\n\nHTML Charset: utf-8.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Charset konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "forms",
+      "title": "HTML Forms",
+      "summary": "form",
+      "section": "HTML Forms",
+      "keywords": [
+        "forms"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nform\n\n \n\nÖğrenecekleriniz: **HTML Forms**.\n\n \n\n## Anlatım\n\nHTML Forms: form.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Forms konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "form-attributes",
+      "title": "HTML Form Attributes",
+      "summary": "method",
+      "section": "HTML Forms",
+      "keywords": [
+        "form attributes"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nmethod\n\n \n\nÖğrenecekleriniz: **HTML Form Attributes**.\n\n \n\n## Anlatım\n\nHTML Form Attributes: method.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Form Attributes konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "form-elements",
+      "title": "HTML Form Elements",
+      "summary": "input types",
+      "section": "HTML Forms",
+      "keywords": [
+        "form elements"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\ninput types\n\n \n\nÖğrenecekleriniz: **HTML Form Elements**.\n\n \n\n## Anlatım\n\nHTML Form Elements: input types.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Form Elements konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "input-types",
+      "title": "HTML Input Types",
+      "summary": "types",
+      "section": "HTML Advanced",
+      "keywords": [
+        "input types"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\ntypes\n\n \n\nÖğrenecekleriniz: **HTML Input Types**.\n\n \n\n## Anlatım\n\nHTML Input Types: types.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Input Types konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "input-attributes",
+      "title": "HTML Input Attributes",
+      "summary": "required",
+      "section": "HTML Advanced",
+      "keywords": [
+        "input attributes"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nrequired\n\n \n\nÖğrenecekleriniz: **HTML Input Attributes**.\n\n \n\n## Anlatım\n\nHTML Input Attributes: required.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Input Attributes konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "input-form",
+      "title": "HTML Input Form Attr",
+      "summary": "form id",
+      "section": "HTML Advanced",
+      "keywords": [
+        "input form"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nform id\n\n \n\nÖğrenecekleriniz: **HTML Input Form Attr**.\n\n \n\n## Anlatım\n\nHTML Input Form Attr: form id.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Input Form Attr konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "media",
+      "title": "HTML Media",
+      "summary": "audio/video",
+      "section": "HTML Media",
+      "keywords": [
+        "media"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\naudio/video\n\n \n\nÖğrenecekleriniz: **HTML Media**.\n\n \n\n## Anlatım\n\nHTML Media: audio/video.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Media konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "html",
+      "slug": "video",
+      "title": "HTML Video",
+      "summary": "video",
+      "section": "HTML Media",
+      "keywords": [
+        "video"
+      ],
+      "tags": [
+        "html"
+      ],
+      "bodyText": "## Giriş\n\nvideo\n\n \n\nÖğrenecekleriniz: **HTML Video**.\n\n \n\n## Anlatım\n\nHTML Video: video.\n\nTry it ile deneyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- HTML Video konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
     },
     {
       "track": "javascript",
@@ -302,6 +1254,482 @@
       "bodyText": "## Giriş\n\nAritmetik ve karşılaştırma.\n\n \n\nÖğrenecekleriniz: **JS Operators**.\n\n \n\n## Anlatım\n\n+ - * / % ve ** operatörleri.\n\n=== sıkı eşitlik tercih edilir.\n\nKoşullarda truthy/falsy değerleri bilin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini okuyun. SQL'de WHERE'siz UPDATE/DELETE'ten kaçının.\n\n \n\n## Özet\n\n- JS Operators konusunun temellerini gördünüz.\n- Sonraki derse geçmeden önce Try it ile pratik yapın.\n\n \n\n \n"
     },
     {
+      "track": "javascript",
+      "slug": "statements",
+      "title": "JS Statements",
+      "summary": "JS Statements özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "statements"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Statements özeti.\n\n \n\nÖğrenecekleriniz: **JS Statements**.\n\n \n\n## Anlatım\n\nJS Statements konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Statements konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "comments",
+      "title": "JS Comments",
+      "summary": "JS Comments özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "comments"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Comments özeti.\n\n \n\nÖğrenecekleriniz: **JS Comments**.\n\n \n\n## Anlatım\n\nJS Comments konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Comments konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "variables",
+      "title": "JS Variables",
+      "summary": "JS Variables özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "variables"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Variables özeti.\n\n \n\nÖğrenecekleriniz: **JS Variables**.\n\n \n\n## Anlatım\n\nJS Variables konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Variables konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "let",
+      "title": "JS Let",
+      "summary": "JS Let özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "let"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Let özeti.\n\n \n\nÖğrenecekleriniz: **JS Let**.\n\n \n\n## Anlatım\n\nJS Let konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Let konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "const",
+      "title": "JS Const",
+      "summary": "JS Const özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "const"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Const özeti.\n\n \n\nÖğrenecekleriniz: **JS Const**.\n\n \n\n## Anlatım\n\nJS Const konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Const konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "arithmetic",
+      "title": "JS Arithmetic",
+      "summary": "JS Arithmetic özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "arithmetic"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Arithmetic özeti.\n\n \n\nÖğrenecekleriniz: **JS Arithmetic**.\n\n \n\n## Anlatım\n\nJS Arithmetic konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Arithmetic konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "assignment",
+      "title": "JS Assignment",
+      "summary": "JS Assignment özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "assignment"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Assignment özeti.\n\n \n\nÖğrenecekleriniz: **JS Assignment**.\n\n \n\n## Anlatım\n\nJS Assignment konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Assignment konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "data-types",
+      "title": "JS Data Types",
+      "summary": "JS Data Types özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "data types"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Data Types özeti.\n\n \n\nÖğrenecekleriniz: **JS Data Types**.\n\n \n\n## Anlatım\n\nJS Data Types konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Data Types konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "functions",
+      "title": "JS Functions",
+      "summary": "JS Functions özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "functions"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Functions özeti.\n\n \n\nÖğrenecekleriniz: **JS Functions**.\n\n \n\n## Anlatım\n\nJS Functions konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Functions konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "objects",
+      "title": "JS Objects",
+      "summary": "JS Objects özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "objects"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Objects özeti.\n\n \n\nÖğrenecekleriniz: **JS Objects**.\n\n \n\n## Anlatım\n\nJS Objects konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Objects konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "events",
+      "title": "JS Events",
+      "summary": "JS Events özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "events"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Events özeti.\n\n \n\nÖğrenecekleriniz: **JS Events**.\n\n \n\n## Anlatım\n\nJS Events konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Events konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "strings",
+      "title": "JS Strings",
+      "summary": "JS Strings özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "strings"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Strings özeti.\n\n \n\nÖğrenecekleriniz: **JS Strings**.\n\n \n\n## Anlatım\n\nJS Strings konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Strings konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "string-methods",
+      "title": "JS String Methods",
+      "summary": "JS String Methods özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "string methods"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS String Methods özeti.\n\n \n\nÖğrenecekleriniz: **JS String Methods**.\n\n \n\n## Anlatım\n\nJS String Methods konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS String Methods konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "numbers",
+      "title": "JS Numbers",
+      "summary": "JS Numbers özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "numbers"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Numbers özeti.\n\n \n\nÖğrenecekleriniz: **JS Numbers**.\n\n \n\n## Anlatım\n\nJS Numbers konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Numbers konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "number-methods",
+      "title": "JS Number Methods",
+      "summary": "JS Number Methods özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "number methods"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Number Methods özeti.\n\n \n\nÖğrenecekleriniz: **JS Number Methods**.\n\n \n\n## Anlatım\n\nJS Number Methods konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Number Methods konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "arrays",
+      "title": "JS Arrays",
+      "summary": "JS Arrays özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "arrays"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Arrays özeti.\n\n \n\nÖğrenecekleriniz: **JS Arrays**.\n\n \n\n## Anlatım\n\nJS Arrays konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Arrays konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "array-methods",
+      "title": "JS Array Methods",
+      "summary": "JS Array Methods özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "array methods"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Array Methods özeti.\n\n \n\nÖğrenecekleriniz: **JS Array Methods**.\n\n \n\n## Anlatım\n\nJS Array Methods konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Array Methods konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "dates",
+      "title": "JS Dates",
+      "summary": "JS Dates özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "dates"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Dates özeti.\n\n \n\nÖğrenecekleriniz: **JS Dates**.\n\n \n\n## Anlatım\n\nJS Dates konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Dates konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "math",
+      "title": "JS Math",
+      "summary": "JS Math özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "math"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Math özeti.\n\n \n\nÖğrenecekleriniz: **JS Math**.\n\n \n\n## Anlatım\n\nJS Math konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Math konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "random",
+      "title": "JS Random",
+      "summary": "JS Random özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "random"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Random özeti.\n\n \n\nÖğrenecekleriniz: **JS Random**.\n\n \n\n## Anlatım\n\nJS Random konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Random konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "booleans",
+      "title": "JS Booleans",
+      "summary": "JS Booleans özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "booleans"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Booleans özeti.\n\n \n\nÖğrenecekleriniz: **JS Booleans**.\n\n \n\n## Anlatım\n\nJS Booleans konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Booleans konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "comparisons",
+      "title": "JS Comparisons",
+      "summary": "JS Comparisons özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "comparisons"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Comparisons özeti.\n\n \n\nÖğrenecekleriniz: **JS Comparisons**.\n\n \n\n## Anlatım\n\nJS Comparisons konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Comparisons konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "conditions",
+      "title": "JS Conditions",
+      "summary": "JS Conditions özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "conditions"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Conditions özeti.\n\n \n\nÖğrenecekleriniz: **JS Conditions**.\n\n \n\n## Anlatım\n\nJS Conditions konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Conditions konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "switch",
+      "title": "JS Switch",
+      "summary": "JS Switch özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "switch"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Switch özeti.\n\n \n\nÖğrenecekleriniz: **JS Switch**.\n\n \n\n## Anlatım\n\nJS Switch konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Switch konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "loops",
+      "title": "JS Loops",
+      "summary": "JS Loops özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "loops"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Loops özeti.\n\n \n\nÖğrenecekleriniz: **JS Loops**.\n\n \n\n## Anlatım\n\nJS Loops konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Loops konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "for",
+      "title": "JS For",
+      "summary": "JS For özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "for"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS For özeti.\n\n \n\nÖğrenecekleriniz: **JS For**.\n\n \n\n## Anlatım\n\nJS For konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS For konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "while",
+      "title": "JS While",
+      "summary": "JS While özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "while"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS While özeti.\n\n \n\nÖğrenecekleriniz: **JS While**.\n\n \n\n## Anlatım\n\nJS While konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS While konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "break",
+      "title": "JS Break",
+      "summary": "JS Break özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "break"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Break özeti.\n\n \n\nÖğrenecekleriniz: **JS Break**.\n\n \n\n## Anlatım\n\nJS Break konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Break konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "typeof",
+      "title": "JS Typeof",
+      "summary": "JS Typeof özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "typeof"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Typeof özeti.\n\n \n\nÖğrenecekleriniz: **JS Typeof**.\n\n \n\n## Anlatım\n\nJS Typeof konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Typeof konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "type-conversion",
+      "title": "JS Type Conversion",
+      "summary": "JS Type Conversion özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "type conversion"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Type Conversion özeti.\n\n \n\nÖğrenecekleriniz: **JS Type Conversion**.\n\n \n\n## Anlatım\n\nJS Type Conversion konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Type Conversion konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "bitwise",
+      "title": "JS Bitwise",
+      "summary": "JS Bitwise özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "bitwise"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Bitwise özeti.\n\n \n\nÖğrenecekleriniz: **JS Bitwise**.\n\n \n\n## Anlatım\n\nJS Bitwise konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Bitwise konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "error-handling",
+      "title": "JS Error Handling",
+      "summary": "JS Error Handling özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "error handling"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Error Handling özeti.\n\n \n\nÖğrenecekleriniz: **JS Error Handling**.\n\n \n\n## Anlatım\n\nJS Error Handling konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Error Handling konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "scope",
+      "title": "JS Scope",
+      "summary": "JS Scope özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "scope"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Scope özeti.\n\n \n\nÖğrenecekleriniz: **JS Scope**.\n\n \n\n## Anlatım\n\nJS Scope konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Scope konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "javascript",
+      "slug": "hoisting",
+      "title": "JS Hoisting",
+      "summary": "JS Hoisting özeti.",
+      "section": "JS Temeller",
+      "keywords": [
+        "hoisting"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "bodyText": "## Giriş\n\nJS Hoisting özeti.\n\n \n\nÖğrenecekleriniz: **JS Hoisting**.\n\n \n\n## Anlatım\n\nJS Hoisting konusuna giriş.\n\nKüçük örneklerle pekiştirin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- JS Hoisting konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
       "track": "mongodb",
       "slug": "home",
       "title": "MongoDB Home",
@@ -316,7 +1744,7 @@
         "mongodb",
         "nosql"
       ],
-      "bodyText": "## Giriş\n\nMongoDB ilişkisel tablo yerine JSON benzeri belgeleri koleksiyonlarda saklar.\n\n \n\nÖğrenecekleriniz: koleksiyon, doküman ve `_id` alanı kavramları.\n\n \n\n## Anlatım\n\nKoleksiyon, tabloya benzer bir kapsayıcıdır; şema esnektir.\n\nHer doküman kendi alan setine sahip olabilir; aynı koleksiyonda farklı alanlar bulunması normaldir.\n\n`_id` benzersiz tanımlayıcıdır; MongoDB çoğu zaman ObjectId üretir.\n\n## How to\n\n \n\nDB Lab ve SQL track ilişkisel model içindir; MongoDB track veri modelleme farkını öğretir.\n\n \n\n \n\nMongoDB’de her şeyi tek dev belgede toplamak güncelleme ve eşzamanlılık sorunları doğurur; ilişkileri referans veya gömülü belge ile bilinçli seçin.\n\n \n\n## Özet\n\n- NoSQL demek SQL’siz demek değildir; sorgu dili farklıdır (`find`, aggregation).\n- Intro dersinde belge modeli ve örnek JSON göreceksiniz.\n\n \n\n "
+      "bodyText": "## Giriş\n\nMongoDB ilişkisel tablo yerine JSON benzeri belgeleri koleksiyonlarda saklar.\n\n \n\nÖğrenecekleriniz: koleksiyon, doküman ve `_id` alanı kavramları.\n\n \n\n## Anlatım\n\nKoleksiyon, tabloya benzer bir kapsayıcıdır; şema esnektir.\n\nHer doküman kendi alan setine sahip olabilir; aynı koleksiyonda farklı alanlar bulunması normaldir.\n\n`_id` benzersiz tanımlayıcıdır; MongoDB çoğu zaman ObjectId üretir.\n\n## How to\n\n \n\nDB Lab ve SQL track ilişkisel model içindir; MongoDB track veri modelleme farkını öğretir.\n\n \n\n \n\nMongoDB’de her şeyi tek dev belgede toplamak güncelleme ve eşzamanlılık sorunları doğurur; ilişkileri referans veya gömülü belge ile bilinçli seçin.\n\n \n\n## Özet\n\n- NoSQL demek SQL’siz demek değildir; sorgu dili farklıdır (`find`, aggregation).\n- Intro dersinde belge modeli ve örnek JSON göreceksiniz.\n\n \n\n \n"
     },
     {
       "track": "mongodb",
@@ -332,7 +1760,7 @@
       "tags": [
         "mongodb"
       ],
-      "bodyText": "## Giriş\n\nBelge modelinde ilişkili veri tek dokümanda gömülebilir veya `customer_id` ile referanslanır.\n\n \n\nÖğrenecekleriniz: gömme vs normalizasyon, `find` filtresi ve projeksiyon.\n\n \n\n## Anlatım\n\nGömülü `customer` nesnesi JOIN’siz okumayı hızlandırır; müşteri adı her yerde tekrarlanırsa tutarsızlık riski artar.\n\nReferans modeli SQL’deki FOREIGN KEY fikrine yakındır; uygulama veya `$lookup` ile birleştirilir.\n\n`find` ilk argüman filtre, ikinci argüman gösterilecek alanları seçer (`1` dahil, `0` hariç).\n\n## How to\n\n \n\nSQL’de `WHERE city = 'Ankara'` olan sorgu, MongoDB’de `find` içinde eşdeğer bir JSON filtresi kullanır — CodeLab’de motor Mongo değilse bu örnek yalnızca sözdizimi gösterir.\n\n \n\n \n\nDerin iç içe gömülü dizilerde güncelleme konumu (`arrayFilters`) karmaşıklaşır; çok fazla ilişki için ilişkisel VTYS düşünün.\n\n \n\n## Özet\n\n- Belge modeli esneklik sunar; şema tasarımı yine önemlidir.\n- SQL track’indeki customers/orders örneğini Mongo koleksiyonlarına zihinsel olarak map edin.\n\n \n\n "
+      "bodyText": "## Giriş\n\nBelge modelinde ilişkili veri tek dokümanda gömülebilir veya `customer_id` ile referanslanır.\n\n \n\nÖğrenecekleriniz: gömme vs normalizasyon, `find` filtresi ve projeksiyon.\n\n \n\n## Anlatım\n\nGömülü `customer` nesnesi JOIN’siz okumayı hızlandırır; müşteri adı her yerde tekrarlanırsa tutarsızlık riski artar.\n\nReferans modeli SQL’deki FOREIGN KEY fikrine yakındır; uygulama veya `$lookup` ile birleştirilir.\n\n`find` ilk argüman filtre, ikinci argüman gösterilecek alanları seçer (`1` dahil, `0` hariç).\n\n## How to\n\n \n\nSQL’de `WHERE city = 'Ankara'` olan sorgu, MongoDB’de `find` içinde eşdeğer bir JSON filtresi kullanır — CodeLab’de motor Mongo değilse bu örnek yalnızca sözdizimi gösterir.\n\n \n\n \n\nDerin iç içe gömülü dizilerde güncelleme konumu (`arrayFilters`) karmaşıklaşır; çok fazla ilişki için ilişkisel VTYS düşünün.\n\n \n\n## Özet\n\n- Belge modeli esneklik sunar; şema tasarımı yine önemlidir.\n- SQL track’indeki customers/orders örneğini Mongo koleksiyonlarına zihinsel olarak map edin.\n\n \n\n \n"
     },
     {
       "track": "mongodb",
@@ -349,7 +1777,525 @@
         "mongodb",
         "nosql"
       ],
-      "bodyText": "\n## Giriş\n\nMongoDB satır/kolon yerine **belge** (JSON benzeri) ve **koleksiyon** kullanır.\n\n \n\nTablo ↔ koleksiyon, satır ↔ belge eşlemesi.\n\n \n\n## Anlatım\n\nSQL’de `JOIN` ile normalize tablolar birleşir; Mongo’da gömülü dizi/nesne veya `$lookup` tercih edilebilir.\n\nSorgular `find({ city: \"Ankara\" })` tarzındadır; SQL `WHERE` benzeri filtrelerdir.\n\nBu platformda Mongo motoru yoktur; kavramlar HTML/JSON örnekleriyle gösterilir.\n\n## How to\n\n \n\nGerçek MongoDB için ayrı bir sunucu/cluster gerekir; burada yalnızca model farkları anlatılır.\n\n \n\n## Özet\n\n- Belge modeli ≠ ilişkisel tablo\n- Doğru araç iş yüküne göre seçilir\n\n \n\n \n"
+      "bodyText": "## Giriş\n\nMongoDB satır/kolon yerine **belge** (JSON benzeri) ve **koleksiyon** kullanır.\n\n \n\nTablo ↔ koleksiyon, satır ↔ belge eşlemesi.\n\n \n\n## Anlatım\n\nSQL’de `JOIN` ile normalize tablolar birleşir; Mongo’da gömülü dizi/nesne veya `$lookup` tercih edilebilir.\n\nSorgular `find({ city: \"Ankara\" })` tarzındadır; SQL `WHERE` benzeri filtrelerdir.\n\nBu platformda Mongo motoru yoktur; kavramlar HTML/JSON örnekleriyle gösterilir.\n\n## How to\n\n \n\nGerçek MongoDB için ayrı bir sunucu/cluster gerekir; burada yalnızca model farkları anlatılır.\n\n \n\n## Özet\n\n- Belge modeli ≠ ilişkisel tablo\n- Doğru araç iş yüküne göre seçilir\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "databases",
+      "title": "MongoDB databases",
+      "summary": "databases konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "databases"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\ndatabases konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB databases**.\n\n \n\n## Anlatım\n\nMongoDB databases kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB databases konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "collections",
+      "title": "MongoDB collections",
+      "summary": "collections konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "collections"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\ncollections konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB collections**.\n\n \n\n## Anlatım\n\nMongoDB collections kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB collections konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "documents",
+      "title": "MongoDB documents",
+      "summary": "documents konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "documents"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\ndocuments konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB documents**.\n\n \n\n## Anlatım\n\nMongoDB documents kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB documents konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "insert",
+      "title": "MongoDB insert",
+      "summary": "insert konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "insert"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\ninsert konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB insert**.\n\n \n\n## Anlatım\n\nMongoDB insert kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB insert konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "find",
+      "title": "MongoDB find",
+      "summary": "find konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "find"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nfind konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB find**.\n\n \n\n## Anlatım\n\nMongoDB find kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB find konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "query",
+      "title": "MongoDB query",
+      "summary": "query konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "query"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nquery konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB query**.\n\n \n\n## Anlatım\n\nMongoDB query kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB query konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "projection",
+      "title": "MongoDB projection",
+      "summary": "projection konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "projection"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nprojection konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB projection**.\n\n \n\n## Anlatım\n\nMongoDB projection kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB projection konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "operators",
+      "title": "MongoDB operators",
+      "summary": "operators konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "operators"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\noperators konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB operators**.\n\n \n\n## Anlatım\n\nMongoDB operators kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB operators konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "update",
+      "title": "MongoDB update",
+      "summary": "update konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "update"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nupdate konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB update**.\n\n \n\n## Anlatım\n\nMongoDB update kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB update konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "delete",
+      "title": "MongoDB delete",
+      "summary": "delete konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "delete"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\ndelete konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB delete**.\n\n \n\n## Anlatım\n\nMongoDB delete kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB delete konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "sort",
+      "title": "MongoDB sort",
+      "summary": "sort konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "sort"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nsort konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB sort**.\n\n \n\n## Anlatım\n\nMongoDB sort kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB sort konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "limit",
+      "title": "MongoDB limit",
+      "summary": "limit konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "limit"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nlimit konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB limit**.\n\n \n\n## Anlatım\n\nMongoDB limit kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB limit konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "indexes",
+      "title": "MongoDB indexes",
+      "summary": "indexes konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "indexes"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nindexes konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB indexes**.\n\n \n\n## Anlatım\n\nMongoDB indexes kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB indexes konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "aggregation",
+      "title": "MongoDB aggregation",
+      "summary": "aggregation konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "aggregation"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\naggregation konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB aggregation**.\n\n \n\n## Anlatım\n\nMongoDB aggregation kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB aggregation konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "pipeline",
+      "title": "MongoDB pipeline",
+      "summary": "pipeline konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "pipeline"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\npipeline konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB pipeline**.\n\n \n\n## Anlatım\n\nMongoDB pipeline kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB pipeline konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "lookup",
+      "title": "MongoDB lookup",
+      "summary": "lookup konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "lookup"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nlookup konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB lookup**.\n\n \n\n## Anlatım\n\nMongoDB lookup kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB lookup konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "schema-validation",
+      "title": "MongoDB schema-validation",
+      "summary": "schema-validation konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "schema-validation"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nschema-validation konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB schema-validation**.\n\n \n\n## Anlatım\n\nMongoDB schema-validation kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB schema-validation konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "replication",
+      "title": "MongoDB replication",
+      "summary": "replication konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "replication"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nreplication konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB replication**.\n\n \n\n## Anlatım\n\nMongoDB replication kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB replication konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "sharding",
+      "title": "MongoDB sharding",
+      "summary": "sharding konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "sharding"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nsharding konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB sharding**.\n\n \n\n## Anlatım\n\nMongoDB sharding kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB sharding konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "transactions",
+      "title": "MongoDB transactions",
+      "summary": "transactions konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "transactions"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\ntransactions konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB transactions**.\n\n \n\n## Anlatım\n\nMongoDB transactions kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB transactions konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "bson",
+      "title": "MongoDB bson",
+      "summary": "bson konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "bson"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nbson konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB bson**.\n\n \n\n## Anlatım\n\nMongoDB bson kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB bson konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "crud",
+      "title": "MongoDB crud",
+      "summary": "crud konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "crud"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\ncrud konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB crud**.\n\n \n\n## Anlatım\n\nMongoDB crud kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB crud konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "filters",
+      "title": "MongoDB filters",
+      "summary": "filters konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "filters"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nfilters konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB filters**.\n\n \n\n## Anlatım\n\nMongoDB filters kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB filters konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "arrays",
+      "title": "MongoDB arrays",
+      "summary": "arrays konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "arrays"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\narrays konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB arrays**.\n\n \n\n## Anlatım\n\nMongoDB arrays kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB arrays konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "embedded",
+      "title": "MongoDB embedded",
+      "summary": "embedded konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "embedded"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nembedded konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB embedded**.\n\n \n\n## Anlatım\n\nMongoDB embedded kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB embedded konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "references",
+      "title": "MongoDB references",
+      "summary": "references konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "references"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nreferences konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB references**.\n\n \n\n## Anlatım\n\nMongoDB references kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB references konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "performance",
+      "title": "MongoDB performance",
+      "summary": "performance konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "performance"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nperformance konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB performance**.\n\n \n\n## Anlatım\n\nMongoDB performance kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB performance konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "security",
+      "title": "MongoDB security",
+      "summary": "security konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "security"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nsecurity konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB security**.\n\n \n\n## Anlatım\n\nMongoDB security kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB security konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "backup",
+      "title": "MongoDB backup",
+      "summary": "backup konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "backup"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nbackup konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB backup**.\n\n \n\n## Anlatım\n\nMongoDB backup kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB backup konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "compass",
+      "title": "MongoDB compass",
+      "summary": "compass konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "compass"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\ncompass konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB compass**.\n\n \n\n## Anlatım\n\nMongoDB compass kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB compass konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "atlas",
+      "title": "MongoDB atlas",
+      "summary": "atlas konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "atlas"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\natlas konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB atlas**.\n\n \n\n## Anlatım\n\nMongoDB atlas kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB atlas konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "drivers",
+      "title": "MongoDB drivers",
+      "summary": "drivers konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "drivers"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\ndrivers konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB drivers**.\n\n \n\n## Anlatım\n\nMongoDB drivers kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB drivers konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "nodejs",
+      "title": "MongoDB nodejs",
+      "summary": "nodejs konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "nodejs"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nnodejs konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB nodejs**.\n\n \n\n## Anlatım\n\nMongoDB nodejs kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB nodejs konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "python",
+      "title": "MongoDB python",
+      "summary": "python konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "python"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\npython konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB python**.\n\n \n\n## Anlatım\n\nMongoDB python kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB python konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "change-streams",
+      "title": "MongoDB change-streams",
+      "summary": "change-streams konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "change-streams"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nchange-streams konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB change-streams**.\n\n \n\n## Anlatım\n\nMongoDB change-streams kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB change-streams konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "capped",
+      "title": "MongoDB capped",
+      "summary": "capped konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "capped"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\ncapped konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB capped**.\n\n \n\n## Anlatım\n\nMongoDB capped kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB capped konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mongodb",
+      "slug": "ttl",
+      "title": "MongoDB ttl",
+      "summary": "ttl konusu.",
+      "section": "Mongo Temeller",
+      "keywords": [
+        "ttl"
+      ],
+      "tags": [
+        "mongodb"
+      ],
+      "bodyText": "## Giriş\n\nttl konusu.\n\n \n\nÖğrenecekleriniz: **MongoDB ttl**.\n\n \n\n## Anlatım\n\nMongoDB ttl kavramına giriş.\n\nGerçek motor bu platformda yok; model odaklı öğrenin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MongoDB ttl konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
     },
     {
       "track": "mysql",
@@ -364,7 +2310,7 @@
       "tags": [
         "mysql"
       ],
-      "bodyText": "## Giriş\n\nMySQL, web uygulamalarında en çok tercih edilen ilişkisel veritabanlarından biridir.\n\n \n\nÖğrenecekleriniz: MySQL ekosistemine giriş ve CodeLab SQL pratiği ile ilişki.\n\n \n\n## Anlatım\n\nMySQL standart SQL ile uyumludur; depolama motorları (InnoDB, MyISAM) davranışı etkiler.\n\nCodeLab’de önce taşınabilir SQLite sözdizimi, ardından Gerçek modda MySQL/PostgreSQL deneyebilirsiniz.\n\nBu izlek, SQL tutorial’ı tamamladıktan sonra MySQL’e özgü konulara genişlemek içindir.\n\n## How to\n\n \n\nMySQL’de identifier (tablo/ad) büyük/küçük harf duyarlılığı işletim sistemine bağlıdır; Linux’ta tablo adları küçük harfle tutulması yaygındır.\n\n \n\n## Özet\n\n- MySQL track’i VTYS pratiğini üretim benzeri motora taşımaya hazırlar.\n- Sonraki derste MySQL ile genel SQL farklarına bakın.\n\n \n\n "
+      "bodyText": "## Giriş\n\nMySQL, web uygulamalarında en çok tercih edilen ilişkisel veritabanlarından biridir.\n\n \n\nÖğrenecekleriniz: MySQL ekosistemine giriş ve CodeLab SQL pratiği ile ilişki.\n\n \n\n## Anlatım\n\nMySQL standart SQL ile uyumludur; depolama motorları (InnoDB, MyISAM) davranışı etkiler.\n\nCodeLab’de önce taşınabilir SQLite sözdizimi, ardından Gerçek modda MySQL/PostgreSQL deneyebilirsiniz.\n\nBu izlek, SQL tutorial’ı tamamladıktan sonra MySQL’e özgü konulara genişlemek içindir.\n\n## How to\n\n \n\nMySQL’de identifier (tablo/ad) büyük/küçük harf duyarlılığı işletim sistemine bağlıdır; Linux’ta tablo adları küçük harfle tutulması yaygındır.\n\n \n\n## Özet\n\n- MySQL track’i VTYS pratiğini üretim benzeri motora taşımaya hazırlar.\n- Sonraki derste MySQL ile genel SQL farklarına bakın.\n\n \n\n \n"
     },
     {
       "track": "mysql",
@@ -380,7 +2326,7 @@
       "tags": [
         "mysql"
       ],
-      "bodyText": "## Giriş\n\nSQL bir standarttır; MySQL o standardın bir uygulamasıdır ve kendi uzantıları vardır.\n\n \n\nÖğrenecekleriniz: LIMIT, AUTO_INCREMENT fikri ve MySQL’e özgü fonksiyonlara kısa bakış.\n\n \n\n## Anlatım\n\nLIMIT satır sayısını kısıtlar; birçok motor bunu destekler, SQL Server’da TOP benzeri alternatifler vardır.\n\nAUTO_INCREMENT (veya SERIAL benzeri) birincil anahtar üretimini otomatikleştirir.\n\nMySQL DATE fonksiyonları ve `IFNULL` gibi yardımcılar SQLite’tan farklı isimlendirme kullanabilir.\n\n## How to\n\n \n\nCodeLab Try it SQLite kullanır; öğrendiğiniz SELECT/WHERE/JOIN aynı kalır, yalnızca motor özel anahtar kelimeler değişir.\n\n \n\n \n\nStandart SQL öğrenirken MySQL’e özgü `ONLY_FULL_GROUP_BY` gibi sql_mode ayarlarını göz ardı etmeyin; GROUP BY hataları buna bağlı çıkar.\n\n \n\n## Özet\n\n- SQL temeli tüm ilişkisel motorlarda geçerlidir.\n- MySQL izleği üretimde karşılaşacağınız ayrıntılara odaklanır.\n\n \n\n "
+      "bodyText": "## Giriş\n\nSQL bir standarttır; MySQL o standardın bir uygulamasıdır ve kendi uzantıları vardır.\n\n \n\nÖğrenecekleriniz: LIMIT, AUTO_INCREMENT fikri ve MySQL’e özgü fonksiyonlara kısa bakış.\n\n \n\n## Anlatım\n\nLIMIT satır sayısını kısıtlar; birçok motor bunu destekler, SQL Server’da TOP benzeri alternatifler vardır.\n\nAUTO_INCREMENT (veya SERIAL benzeri) birincil anahtar üretimini otomatikleştirir.\n\nMySQL DATE fonksiyonları ve `IFNULL` gibi yardımcılar SQLite’tan farklı isimlendirme kullanabilir.\n\n## How to\n\n \n\nCodeLab Try it SQLite kullanır; öğrendiğiniz SELECT/WHERE/JOIN aynı kalır, yalnızca motor özel anahtar kelimeler değişir.\n\n \n\n \n\nStandart SQL öğrenirken MySQL’e özgü `ONLY_FULL_GROUP_BY` gibi sql_mode ayarlarını göz ardı etmeyin; GROUP BY hataları buna bağlı çıkar.\n\n \n\n## Özet\n\n- SQL temeli tüm ilişkisel motorlarda geçerlidir.\n- MySQL izleği üretimde karşılaşacağınız ayrıntılara odaklanır.\n\n \n\n \n"
     },
     {
       "track": "mysql",
@@ -397,7 +2343,560 @@
         "mysql",
         "sql"
       ],
-      "bodyText": "\n## Giriş\n\nMySQL çoğu standart SQL’i destekler; bazı sözdizimleri ve varsayılanlar farklıdır.\n\n \n\nAUTO_INCREMENT, LIMIT ve tip farklarına kısa bakış.\n\n \n\n## Anlatım\n\nKimlik kolonları için MySQL’de sıkça `AUTO_INCREMENT` kullanılır (Postgres’te `SERIAL` / `IDENTITY`).\n\nSayfalama için `LIMIT n` (ve isteğe bağlı `OFFSET`) yaygındır.\n\nString karşılaştırma varsayılanları sıralama (collation) ayarına bağlıdır.\n\n## How to\n\n \n\nPlayground’daki SQLite motoru MySQL değildir; kavramları öğrenmek için örnekler basitleştirilmiştir.\n\n \n\n## Özet\n\n- MySQL ≈ SQL + ürün özgü uzantılar\n- Üretimde hedef motorun dokümantasyonunu doğrulayın\n\n \n\n \n"
+      "bodyText": "## Giriş\n\nMySQL çoğu standart SQL’i destekler; bazı sözdizimleri ve varsayılanlar farklıdır.\n\n \n\nAUTO_INCREMENT, LIMIT ve tip farklarına kısa bakış.\n\n \n\n## Anlatım\n\nKimlik kolonları için MySQL’de sıkça `AUTO_INCREMENT` kullanılır (Postgres’te `SERIAL` / `IDENTITY`).\n\nSayfalama için `LIMIT n` (ve isteğe bağlı `OFFSET`) yaygındır.\n\nString karşılaştırma varsayılanları sıralama (collation) ayarına bağlıdır.\n\n## How to\n\n \n\nPlayground’daki SQLite motoru MySQL değildir; kavramları öğrenmek için örnekler basitleştirilmiştir.\n\n \n\n## Özet\n\n- MySQL ≈ SQL + ürün özgü uzantılar\n- Üretimde hedef motorun dokümantasyonunu doğrulayın\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "select",
+      "title": "MySQL SELECT",
+      "summary": "SQL SELECT özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "select",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL SELECT özeti.\n\n \n\nÖğrenecekleriniz: **MySQL SELECT**.\n\n \n\n## Anlatım\n\nSQL SELECT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL SELECT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "select-distinct",
+      "title": "MySQL SELECT DISTINCT",
+      "summary": "SQL SELECT DISTINCT özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "select distinct",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL SELECT DISTINCT özeti.\n\n \n\nÖğrenecekleriniz: **MySQL SELECT DISTINCT**.\n\n \n\n## Anlatım\n\nSQL SELECT DISTINCT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL SELECT DISTINCT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "where",
+      "title": "MySQL WHERE",
+      "summary": "SQL WHERE özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "where",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL WHERE özeti.\n\n \n\nÖğrenecekleriniz: **MySQL WHERE**.\n\n \n\n## Anlatım\n\nSQL WHERE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL WHERE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "order-by",
+      "title": "MySQL ORDER BY",
+      "summary": "SQL ORDER BY özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "order by",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL ORDER BY özeti.\n\n \n\nÖğrenecekleriniz: **MySQL ORDER BY**.\n\n \n\n## Anlatım\n\nSQL ORDER BY dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL ORDER BY konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "and-or-not",
+      "title": "MySQL AND OR NOT",
+      "summary": "SQL AND OR NOT özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "and or not",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL AND OR NOT özeti.\n\n \n\nÖğrenecekleriniz: **MySQL AND OR NOT**.\n\n \n\n## Anlatım\n\nSQL AND OR NOT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL AND OR NOT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "insert",
+      "title": "MySQL INSERT",
+      "summary": "SQL INSERT özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "insert",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL INSERT özeti.\n\n \n\nÖğrenecekleriniz: **MySQL INSERT**.\n\n \n\n## Anlatım\n\nSQL INSERT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL INSERT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "null-values",
+      "title": "MySQL NULL Values",
+      "summary": "SQL NULL özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "null",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL NULL özeti.\n\n \n\nÖğrenecekleriniz: **MySQL NULL**.\n\n \n\n## Anlatım\n\nSQL NULL dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL NULL konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "update",
+      "title": "MySQL UPDATE",
+      "summary": "SQL UPDATE özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "update",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL UPDATE özeti.\n\n \n\nÖğrenecekleriniz: **MySQL UPDATE**.\n\n \n\n## Anlatım\n\nSQL UPDATE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL UPDATE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "delete",
+      "title": "MySQL DELETE",
+      "summary": "SQL DELETE özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "delete",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL DELETE özeti.\n\n \n\nÖğrenecekleriniz: **MySQL DELETE**.\n\n \n\n## Anlatım\n\nSQL DELETE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL DELETE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "update-delete",
+      "title": "MySQL UPDATE DELETE",
+      "summary": "SQL UPDATE DELETE özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "update delete",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL UPDATE DELETE özeti.\n\n \n\nÖğrenecekleriniz: **MySQL UPDATE DELETE**.\n\n \n\n## Anlatım\n\nSQL UPDATE DELETE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL UPDATE DELETE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "limit",
+      "title": "MySQL LIMIT",
+      "summary": "SQL LIMIT özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "limit",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL LIMIT özeti.\n\n \n\nÖğrenecekleriniz: **MySQL LIMIT**.\n\n \n\n## Anlatım\n\nSQL LIMIT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL LIMIT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "min-max",
+      "title": "MySQL MIN MAX",
+      "summary": "SQL MIN MAX özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "min max",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL MIN MAX özeti.\n\n \n\nÖğrenecekleriniz: **MySQL MIN MAX**.\n\n \n\n## Anlatım\n\nSQL MIN MAX dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL MIN MAX konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "count-avg-sum",
+      "title": "MySQL COUNT AVG SUM",
+      "summary": "SQL COUNT AVG SUM özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "count avg sum",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL COUNT AVG SUM özeti.\n\n \n\nÖğrenecekleriniz: **MySQL COUNT AVG SUM**.\n\n \n\n## Anlatım\n\nSQL COUNT AVG SUM dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL COUNT AVG SUM konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "like",
+      "title": "MySQL LIKE",
+      "summary": "SQL LIKE özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "like",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL LIKE özeti.\n\n \n\nÖğrenecekleriniz: **MySQL LIKE**.\n\n \n\n## Anlatım\n\nSQL LIKE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL LIKE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "wildcards",
+      "title": "MySQL Wildcards",
+      "summary": "SQL Wildcards özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "wildcards",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL Wildcards özeti.\n\n \n\nÖğrenecekleriniz: **MySQL Wildcards**.\n\n \n\n## Anlatım\n\nSQL Wildcards dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL Wildcards konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "in",
+      "title": "MySQL IN",
+      "summary": "SQL IN özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "in",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL IN özeti.\n\n \n\nÖğrenecekleriniz: **MySQL IN**.\n\n \n\n## Anlatım\n\nSQL IN dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL IN konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "between",
+      "title": "MySQL BETWEEN",
+      "summary": "SQL BETWEEN özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "between",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL BETWEEN özeti.\n\n \n\nÖğrenecekleriniz: **MySQL BETWEEN**.\n\n \n\n## Anlatım\n\nSQL BETWEEN dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL BETWEEN konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "aliases",
+      "title": "MySQL Aliases",
+      "summary": "SQL Aliases özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "aliases",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL Aliases özeti.\n\n \n\nÖğrenecekleriniz: **MySQL Aliases**.\n\n \n\n## Anlatım\n\nSQL Aliases dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL Aliases konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "join",
+      "title": "MySQL JOIN",
+      "summary": "SQL JOIN özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "join",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL JOIN özeti.\n\n \n\nÖğrenecekleriniz: **MySQL JOIN**.\n\n \n\n## Anlatım\n\nSQL JOIN dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL JOIN konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "inner-join",
+      "title": "MySQL INNER JOIN",
+      "summary": "SQL INNER JOIN özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "inner join",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL INNER JOIN özeti.\n\n \n\nÖğrenecekleriniz: **MySQL INNER JOIN**.\n\n \n\n## Anlatım\n\nSQL INNER JOIN dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL INNER JOIN konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "left-join",
+      "title": "MySQL LEFT JOIN",
+      "summary": "SQL LEFT JOIN özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "left join",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL LEFT JOIN özeti.\n\n \n\nÖğrenecekleriniz: **MySQL LEFT JOIN**.\n\n \n\n## Anlatım\n\nSQL LEFT JOIN dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL LEFT JOIN konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "self-join",
+      "title": "MySQL Self Join",
+      "summary": "SQL Self Join özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "self join",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL Self Join özeti.\n\n \n\nÖğrenecekleriniz: **MySQL Self Join**.\n\n \n\n## Anlatım\n\nSQL Self Join dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL Self Join konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "union",
+      "title": "MySQL UNION",
+      "summary": "SQL UNION özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "union",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL UNION özeti.\n\n \n\nÖğrenecekleriniz: **MySQL UNION**.\n\n \n\n## Anlatım\n\nSQL UNION dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL UNION konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "group-by",
+      "title": "MySQL GROUP BY",
+      "summary": "SQL GROUP BY özeti.",
+      "section": "MySQL İleri",
+      "keywords": [
+        "group by",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL GROUP BY özeti.\n\n \n\nÖğrenecekleriniz: **MySQL GROUP BY**.\n\n \n\n## Anlatım\n\nSQL GROUP BY dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL GROUP BY konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "having",
+      "title": "MySQL HAVING",
+      "summary": "SQL HAVING özeti.",
+      "section": "MySQL İleri",
+      "keywords": [
+        "having",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL HAVING özeti.\n\n \n\nÖğrenecekleriniz: **MySQL HAVING**.\n\n \n\n## Anlatım\n\nSQL HAVING dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL HAVING konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "exists",
+      "title": "MySQL EXISTS",
+      "summary": "SQL EXISTS özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "exists",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL EXISTS özeti.\n\n \n\nÖğrenecekleriniz: **MySQL EXISTS**.\n\n \n\n## Anlatım\n\nSQL EXISTS dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL EXISTS konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "any-all",
+      "title": "MySQL ANY ALL",
+      "summary": "SQL ANY ALL özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "any all",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL ANY ALL özeti.\n\n \n\nÖğrenecekleriniz: **MySQL ANY ALL**.\n\n \n\n## Anlatım\n\nSQL ANY ALL dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL ANY ALL konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "select-into",
+      "title": "MySQL SELECT INTO",
+      "summary": "SQL SELECT INTO özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "select into",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL SELECT INTO özeti.\n\n \n\nÖğrenecekleriniz: **MySQL SELECT INTO**.\n\n \n\n## Anlatım\n\nSQL SELECT INTO dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL SELECT INTO konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "insert-into-select",
+      "title": "MySQL INSERT INTO SELECT",
+      "summary": "SQL INSERT INTO SELECT özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "insert into select",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL INSERT INTO SELECT özeti.\n\n \n\nÖğrenecekleriniz: **MySQL INSERT INTO SELECT**.\n\n \n\n## Anlatım\n\nSQL INSERT INTO SELECT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL INSERT INTO SELECT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "case",
+      "title": "MySQL CASE",
+      "summary": "SQL CASE özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "case",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL CASE özeti.\n\n \n\nÖğrenecekleriniz: **MySQL CASE**.\n\n \n\n## Anlatım\n\nSQL CASE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL CASE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "null-functions",
+      "title": "MySQL NULL Functions",
+      "summary": "SQL NULL Functions özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "null functions",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL NULL Functions özeti.\n\n \n\nÖğrenecekleriniz: **MySQL NULL Functions**.\n\n \n\n## Anlatım\n\nSQL NULL Functions dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL NULL Functions konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "create-table",
+      "title": "MySQL CREATE TABLE",
+      "summary": "SQL CREATE TABLE özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "create table",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL CREATE TABLE özeti.\n\n \n\nÖğrenecekleriniz: **MySQL CREATE TABLE**.\n\n \n\n## Anlatım\n\nSQL CREATE TABLE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL CREATE TABLE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "constraints",
+      "title": "MySQL Constraints",
+      "summary": "SQL Constraints özeti.",
+      "section": "MySQL İleri",
+      "keywords": [
+        "constraints",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL Constraints özeti.\n\n \n\nÖğrenecekleriniz: **MySQL Constraints**.\n\n \n\n## Anlatım\n\nSQL Constraints dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL Constraints konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "not-null",
+      "title": "MySQL NOT NULL",
+      "summary": "SQL NOT NULL özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "not null",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL NOT NULL özeti.\n\n \n\nÖğrenecekleriniz: **MySQL NOT NULL**.\n\n \n\n## Anlatım\n\nSQL NOT NULL dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL NOT NULL konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "unique",
+      "title": "MySQL UNIQUE",
+      "summary": "SQL UNIQUE özeti.",
+      "section": "MySQL Sorgular",
+      "keywords": [
+        "unique",
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nSQL UNIQUE özeti.\n\n \n\nÖğrenecekleriniz: **MySQL UNIQUE**.\n\n \n\n## Anlatım\n\nSQL UNIQUE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL UNIQUE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "mysql-topic-1",
+      "title": "MySQL Topic 1",
+      "summary": "MySQL ek 1",
+      "section": "MySQL Extra",
+      "keywords": [
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nMySQL ek 1\n\n \n\nÖğrenecekleriniz: **MySQL Topic 1**.\n\n \n\n## Anlatım\n\nMySQL ek konu 1.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL Topic 1 konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "mysql",
+      "slug": "mysql-topic-2",
+      "title": "MySQL Topic 2",
+      "summary": "MySQL ek 2",
+      "section": "MySQL Extra",
+      "keywords": [
+        "mysql"
+      ],
+      "tags": [
+        "mysql"
+      ],
+      "bodyText": "## Giriş\n\nMySQL ek 2\n\n \n\nÖğrenecekleriniz: **MySQL Topic 2**.\n\n \n\n## Anlatım\n\nMySQL ek konu 2.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- MySQL Topic 2 konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
     },
     {
       "track": "postgresql",
@@ -412,7 +2911,7 @@
       "tags": [
         "postgresql"
       ],
-      "bodyText": "## Giriş\n\nPostgreSQL, standartlara yakın SQL, güçlü tipler ve eklenti ekosistemi sunar.\n\n \n\nÖğrenecekleriniz: PostgreSQL’in CodeLab’deki yeri ve SQL tutorial ile bağlantısı.\n\n \n\n## Anlatım\n\nCodeLab **Gerçek** modunda PostgreSQL motoru ile tam uyumlu sorgular çalıştırabilirsiniz.\n\nJSONB, diziler ve GIN indeksleri PostgreSQL’i hem OLTP hem analitik için çekici kılar.\n\nBu track temel SQL’den sonra PostgreSQL felsefesine geçiş içindir.\n\n## How to\n\n \n\nResmi ürün adı PostgreSQL; komut satırı aracı `psql`, sunucu süreci postgres olarak anılır.\n\n \n\n \n\nTırnaklı tanımlayıcılar (`\"CamelCase\"`) PostgreSQL’de büyük/küçük harfi korur; mümkünse snake_case kullanın.\n\n \n\n## Özet\n\n- PostgreSQL, CodeLab VTYS yol haritasının kurumsal kolonudur.\n- Intro dersinde SERIAL, RETURNING ve tip sistemine giriş yapılır.\n\n \n\n "
+      "bodyText": "## Giriş\n\nPostgreSQL, standartlara yakın SQL, güçlü tipler ve eklenti ekosistemi sunar.\n\n \n\nÖğrenecekleriniz: PostgreSQL’in CodeLab’deki yeri ve SQL tutorial ile bağlantısı.\n\n \n\n## Anlatım\n\nCodeLab **Gerçek** modunda PostgreSQL motoru ile tam uyumlu sorgular çalıştırabilirsiniz.\n\nJSONB, diziler ve GIN indeksleri PostgreSQL’i hem OLTP hem analitik için çekici kılar.\n\nBu track temel SQL’den sonra PostgreSQL felsefesine geçiş içindir.\n\n## How to\n\n \n\nResmi ürün adı PostgreSQL; komut satırı aracı `psql`, sunucu süreci postgres olarak anılır.\n\n \n\n \n\nTırnaklı tanımlayıcılar (`\"CamelCase\"`) PostgreSQL’de büyük/küçük harfi korur; mümkünse snake_case kullanın.\n\n \n\n## Özet\n\n- PostgreSQL, CodeLab VTYS yol haritasının kurumsal kolonudur.\n- Intro dersinde SERIAL, RETURNING ve tip sistemine giriş yapılır.\n\n \n\n \n"
     },
     {
       "track": "postgresql",
@@ -428,7 +2927,7 @@
       "tags": [
         "postgresql"
       ],
-      "bodyText": "## Giriş\n\nPostgreSQL modern SQL özelliklerinin çoğunu destekler; RETURNING ve zengin tip sistemi öne çıkar.\n\n \n\nÖğrenecekleriniz: RETURNING, BOOLEAN/NUMERIC tipleri ve JSONB kavramına giriş.\n\n \n\n## Anlatım\n\nRETURNING INSERT/UPDATE sonrası yeni satırı tek sorguda geri verir; uygulama için ek SELECT azaltır.\n\nSERIAL veya IDENTITY sütunları otomatik artan anahtar üretir.\n\nJSONB, JSON veriyi ikili formatta saklar; `->` operatörü ile alan çıkarımı yapılır.\n\n## How to\n\n \n\nTry it sqlite tabanlıdır; RETURNING SQLite 3.35+ ile desteklenir. Eski sql.js sürümünde çalışmazsa aynı mantığı PostgreSQL Gerçek modda deneyin.\n\n \n\n \n\nTEXT ile VARCHAR seçimini gereksiz karmaşıklaştırmayın; PostgreSQL’de TEXT yaygın ve performanslıdır.\n\n \n\n## Özet\n\n- PostgreSQL standart SQL’i genişletir, kısıtlamaz.\n- İleri derslerde indeks, transaction ve pencere fonksiyonları aynı sözdizimiyle çalışır.\n\n \n\n "
+      "bodyText": "## Giriş\n\nPostgreSQL modern SQL özelliklerinin çoğunu destekler; RETURNING ve zengin tip sistemi öne çıkar.\n\n \n\nÖğrenecekleriniz: RETURNING, BOOLEAN/NUMERIC tipleri ve JSONB kavramına giriş.\n\n \n\n## Anlatım\n\nRETURNING INSERT/UPDATE sonrası yeni satırı tek sorguda geri verir; uygulama için ek SELECT azaltır.\n\nSERIAL veya IDENTITY sütunları otomatik artan anahtar üretir.\n\nJSONB, JSON veriyi ikili formatta saklar; `->` operatörü ile alan çıkarımı yapılır.\n\n## How to\n\n \n\nTry it sqlite tabanlıdır; RETURNING SQLite 3.35+ ile desteklenir. Eski sql.js sürümünde çalışmazsa aynı mantığı PostgreSQL Gerçek modda deneyin.\n\n \n\n \n\nTEXT ile VARCHAR seçimini gereksiz karmaşıklaştırmayın; PostgreSQL’de TEXT yaygın ve performanslıdır.\n\n \n\n## Özet\n\n- PostgreSQL standart SQL’i genişletir, kısıtlamaz.\n- İleri derslerde indeks, transaction ve pencere fonksiyonları aynı sözdizimiyle çalışır.\n\n \n\n \n"
     },
     {
       "track": "postgresql",
@@ -445,7 +2944,560 @@
         "postgresql",
         "sql"
       ],
-      "bodyText": "\n## Giriş\n\nPostgreSQL güçlü tip sistemi ve uzantılarıyla tanınır; CodeLab’de “Gerçek” motor budur.\n\n \n\n`RETURNING`, JSONB ve motor seçimi nedenleri.\n\n \n\n## Anlatım\n\n`INSERT ... RETURNING *` ile eklenen satırı tek turda alabilirsiniz (SQLite sınırlı destekler).\n\nJSONB ile yarı yapılandırılmış veri saklanır; ilişkisel modelin yanında esneklik sağlar.\n\nCodeLab PostgreSQL sandbox’ı şema izolasyonu ve timeout ile öğretim için sertleştirilmiştir.\n\n## How to\n\n \n\nDerslerde önce SQLite ile hızlı deneyin; Postgres özgü sözdizimi için playground’da Gerçek motoru seçin.\n\n \n\n## Özet\n\n- Postgres = standart SQL + güçlü tipler/uzantılar\n- Sandbox güvenlik kuralları (allowlist) geçerlidir\n\n \n\n \n"
+      "bodyText": "## Giriş\n\nPostgreSQL güçlü tip sistemi ve uzantılarıyla tanınır; CodeLab’de “Gerçek” motor budur.\n\n \n\n`RETURNING`, JSONB ve motor seçimi nedenleri.\n\n \n\n## Anlatım\n\n`INSERT ... RETURNING *` ile eklenen satırı tek turda alabilirsiniz (SQLite sınırlı destekler).\n\nJSONB ile yarı yapılandırılmış veri saklanır; ilişkisel modelin yanında esneklik sağlar.\n\nCodeLab PostgreSQL sandbox’ı şema izolasyonu ve timeout ile öğretim için sertleştirilmiştir.\n\n## How to\n\n \n\nDerslerde önce SQLite ile hızlı deneyin; Postgres özgü sözdizimi için playground’da Gerçek motoru seçin.\n\n \n\n## Özet\n\n- Postgres = standart SQL + güçlü tipler/uzantılar\n- Sandbox güvenlik kuralları (allowlist) geçerlidir\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "select",
+      "title": "PostgreSQL SELECT",
+      "summary": "SQL SELECT özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "select",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL SELECT özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL SELECT**.\n\n \n\n## Anlatım\n\nSQL SELECT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL SELECT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "select-distinct",
+      "title": "PostgreSQL SELECT DISTINCT",
+      "summary": "SQL SELECT DISTINCT özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "select distinct",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL SELECT DISTINCT özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL SELECT DISTINCT**.\n\n \n\n## Anlatım\n\nSQL SELECT DISTINCT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL SELECT DISTINCT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "where",
+      "title": "PostgreSQL WHERE",
+      "summary": "SQL WHERE özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "where",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL WHERE özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL WHERE**.\n\n \n\n## Anlatım\n\nSQL WHERE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL WHERE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "order-by",
+      "title": "PostgreSQL ORDER BY",
+      "summary": "SQL ORDER BY özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "order by",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL ORDER BY özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL ORDER BY**.\n\n \n\n## Anlatım\n\nSQL ORDER BY dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL ORDER BY konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "and-or-not",
+      "title": "PostgreSQL AND OR NOT",
+      "summary": "SQL AND OR NOT özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "and or not",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL AND OR NOT özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL AND OR NOT**.\n\n \n\n## Anlatım\n\nSQL AND OR NOT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL AND OR NOT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "insert",
+      "title": "PostgreSQL INSERT",
+      "summary": "SQL INSERT özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "insert",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL INSERT özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL INSERT**.\n\n \n\n## Anlatım\n\nSQL INSERT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL INSERT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "null-values",
+      "title": "PostgreSQL NULL Values",
+      "summary": "SQL NULL özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "null",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL NULL özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL NULL**.\n\n \n\n## Anlatım\n\nSQL NULL dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL NULL konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "update",
+      "title": "PostgreSQL UPDATE",
+      "summary": "SQL UPDATE özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "update",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL UPDATE özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL UPDATE**.\n\n \n\n## Anlatım\n\nSQL UPDATE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL UPDATE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "delete",
+      "title": "PostgreSQL DELETE",
+      "summary": "SQL DELETE özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "delete",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL DELETE özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL DELETE**.\n\n \n\n## Anlatım\n\nSQL DELETE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL DELETE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "update-delete",
+      "title": "PostgreSQL UPDATE DELETE",
+      "summary": "SQL UPDATE DELETE özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "update delete",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL UPDATE DELETE özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL UPDATE DELETE**.\n\n \n\n## Anlatım\n\nSQL UPDATE DELETE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL UPDATE DELETE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "limit",
+      "title": "PostgreSQL LIMIT",
+      "summary": "SQL LIMIT özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "limit",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL LIMIT özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL LIMIT**.\n\n \n\n## Anlatım\n\nSQL LIMIT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL LIMIT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "min-max",
+      "title": "PostgreSQL MIN MAX",
+      "summary": "SQL MIN MAX özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "min max",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL MIN MAX özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL MIN MAX**.\n\n \n\n## Anlatım\n\nSQL MIN MAX dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL MIN MAX konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "count-avg-sum",
+      "title": "PostgreSQL COUNT AVG SUM",
+      "summary": "SQL COUNT AVG SUM özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "count avg sum",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL COUNT AVG SUM özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL COUNT AVG SUM**.\n\n \n\n## Anlatım\n\nSQL COUNT AVG SUM dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL COUNT AVG SUM konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "like",
+      "title": "PostgreSQL LIKE",
+      "summary": "SQL LIKE özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "like",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL LIKE özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL LIKE**.\n\n \n\n## Anlatım\n\nSQL LIKE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL LIKE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "wildcards",
+      "title": "PostgreSQL Wildcards",
+      "summary": "SQL Wildcards özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "wildcards",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL Wildcards özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL Wildcards**.\n\n \n\n## Anlatım\n\nSQL Wildcards dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL Wildcards konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "in",
+      "title": "PostgreSQL IN",
+      "summary": "SQL IN özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "in",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL IN özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL IN**.\n\n \n\n## Anlatım\n\nSQL IN dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL IN konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "between",
+      "title": "PostgreSQL BETWEEN",
+      "summary": "SQL BETWEEN özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "between",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL BETWEEN özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL BETWEEN**.\n\n \n\n## Anlatım\n\nSQL BETWEEN dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL BETWEEN konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "aliases",
+      "title": "PostgreSQL Aliases",
+      "summary": "SQL Aliases özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "aliases",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL Aliases özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL Aliases**.\n\n \n\n## Anlatım\n\nSQL Aliases dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL Aliases konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "join",
+      "title": "PostgreSQL JOIN",
+      "summary": "SQL JOIN özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "join",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL JOIN özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL JOIN**.\n\n \n\n## Anlatım\n\nSQL JOIN dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL JOIN konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "inner-join",
+      "title": "PostgreSQL INNER JOIN",
+      "summary": "SQL INNER JOIN özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "inner join",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL INNER JOIN özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL INNER JOIN**.\n\n \n\n## Anlatım\n\nSQL INNER JOIN dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL INNER JOIN konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "left-join",
+      "title": "PostgreSQL LEFT JOIN",
+      "summary": "SQL LEFT JOIN özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "left join",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL LEFT JOIN özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL LEFT JOIN**.\n\n \n\n## Anlatım\n\nSQL LEFT JOIN dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL LEFT JOIN konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "self-join",
+      "title": "PostgreSQL Self Join",
+      "summary": "SQL Self Join özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "self join",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL Self Join özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL Self Join**.\n\n \n\n## Anlatım\n\nSQL Self Join dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL Self Join konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "union",
+      "title": "PostgreSQL UNION",
+      "summary": "SQL UNION özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "union",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL UNION özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL UNION**.\n\n \n\n## Anlatım\n\nSQL UNION dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL UNION konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "group-by",
+      "title": "PostgreSQL GROUP BY",
+      "summary": "SQL GROUP BY özeti.",
+      "section": "PostgreSQL İleri",
+      "keywords": [
+        "group by",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL GROUP BY özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL GROUP BY**.\n\n \n\n## Anlatım\n\nSQL GROUP BY dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL GROUP BY konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "having",
+      "title": "PostgreSQL HAVING",
+      "summary": "SQL HAVING özeti.",
+      "section": "PostgreSQL İleri",
+      "keywords": [
+        "having",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL HAVING özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL HAVING**.\n\n \n\n## Anlatım\n\nSQL HAVING dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL HAVING konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "exists",
+      "title": "PostgreSQL EXISTS",
+      "summary": "SQL EXISTS özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "exists",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL EXISTS özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL EXISTS**.\n\n \n\n## Anlatım\n\nSQL EXISTS dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL EXISTS konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "any-all",
+      "title": "PostgreSQL ANY ALL",
+      "summary": "SQL ANY ALL özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "any all",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL ANY ALL özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL ANY ALL**.\n\n \n\n## Anlatım\n\nSQL ANY ALL dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL ANY ALL konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "select-into",
+      "title": "PostgreSQL SELECT INTO",
+      "summary": "SQL SELECT INTO özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "select into",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL SELECT INTO özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL SELECT INTO**.\n\n \n\n## Anlatım\n\nSQL SELECT INTO dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL SELECT INTO konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "insert-into-select",
+      "title": "PostgreSQL INSERT INTO SELECT",
+      "summary": "SQL INSERT INTO SELECT özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "insert into select",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL INSERT INTO SELECT özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL INSERT INTO SELECT**.\n\n \n\n## Anlatım\n\nSQL INSERT INTO SELECT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL INSERT INTO SELECT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "case",
+      "title": "PostgreSQL CASE",
+      "summary": "SQL CASE özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "case",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL CASE özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL CASE**.\n\n \n\n## Anlatım\n\nSQL CASE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL CASE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "null-functions",
+      "title": "PostgreSQL NULL Functions",
+      "summary": "SQL NULL Functions özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "null functions",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL NULL Functions özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL NULL Functions**.\n\n \n\n## Anlatım\n\nSQL NULL Functions dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL NULL Functions konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "create-table",
+      "title": "PostgreSQL CREATE TABLE",
+      "summary": "SQL CREATE TABLE özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "create table",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL CREATE TABLE özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL CREATE TABLE**.\n\n \n\n## Anlatım\n\nSQL CREATE TABLE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL CREATE TABLE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "constraints",
+      "title": "PostgreSQL Constraints",
+      "summary": "SQL Constraints özeti.",
+      "section": "PostgreSQL İleri",
+      "keywords": [
+        "constraints",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL Constraints özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL Constraints**.\n\n \n\n## Anlatım\n\nSQL Constraints dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL Constraints konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "not-null",
+      "title": "PostgreSQL NOT NULL",
+      "summary": "SQL NOT NULL özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "not null",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL NOT NULL özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL NOT NULL**.\n\n \n\n## Anlatım\n\nSQL NOT NULL dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL NOT NULL konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "unique",
+      "title": "PostgreSQL UNIQUE",
+      "summary": "SQL UNIQUE özeti.",
+      "section": "PostgreSQL Sorgular",
+      "keywords": [
+        "unique",
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nSQL UNIQUE özeti.\n\n \n\nÖğrenecekleriniz: **PostgreSQL UNIQUE**.\n\n \n\n## Anlatım\n\nSQL UNIQUE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL UNIQUE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "pg-topic-1",
+      "title": "PostgreSQL Topic 1",
+      "summary": "MySQL ek 1",
+      "section": "PostgreSQL Extra",
+      "keywords": [
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nMySQL ek 1\n\n \n\nÖğrenecekleriniz: **PostgreSQL Topic 1**.\n\n \n\n## Anlatım\n\nPostgreSQL ek konu 1.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL Topic 1 konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "postgresql",
+      "slug": "pg-topic-2",
+      "title": "PostgreSQL Topic 2",
+      "summary": "MySQL ek 2",
+      "section": "PostgreSQL Extra",
+      "keywords": [
+        "postgresql"
+      ],
+      "tags": [
+        "postgresql"
+      ],
+      "bodyText": "## Giriş\n\nMySQL ek 2\n\n \n\nÖğrenecekleriniz: **PostgreSQL Topic 2**.\n\n \n\n## Anlatım\n\nPostgreSQL ek konu 2.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- PostgreSQL Topic 2 konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
     },
     {
       "track": "sql",
@@ -564,7 +3616,7 @@
         "sql",
         "aggregate"
       ],
-      "bodyText": "## Giriş\n\nGROUP BY ile tabloyu sütun değerine göre gruplayıp COUNT, SUM, AVG gibi özetler üretirsiniz.\n\n \n\nÖğrenecekleriniz: **GROUP BY**, toplu fonksiyonlar ve SELECT listesindeki kurallar.\n\n \n\n## Anlatım\n\nGROUP BY dept her departman için tek satır döndürür.\n\nSELECT’teki her sütun ya GROUP BY’da olmalı ya da bir toplu fonksiyon içinde olmalıdır.\n\nWHERE gruplamadan önce satırları filtreler; gruplu sonuçlar için HAVING kullanılır.\n\n## How to\n\n \n\nDepartman başına çalışan sayısı ve ortalama maaş.\n\n \n\n \n\nGruplamadan sonra WHERE yerine HAVING kullanın; aksi halde sözdizimi hatası alırsınız.\n\n \n\n## Özet\n\n- GROUP BY özet raporlar için temel araçtır.\n- Sonraki derste HAVING ile gruplu filtrelemeyi göreceksiniz.\n\n \n\n "
+      "bodyText": "## Giriş\n\nGROUP BY ile tabloyu sütun değerine göre gruplayıp COUNT, SUM, AVG gibi özetler üretirsiniz.\n\n \n\nÖğrenecekleriniz: **GROUP BY**, toplu fonksiyonlar ve SELECT listesindeki kurallar.\n\n \n\n## Anlatım\n\nGROUP BY dept her departman için tek satır döndürür.\n\nSELECT’teki her sütun ya GROUP BY’da olmalı ya da bir toplu fonksiyon içinde olmalıdır.\n\nWHERE gruplamadan önce satırları filtreler; gruplu sonuçlar için HAVING kullanılır.\n\n## How to\n\n \n\nDepartman başına çalışan sayısı ve ortalama maaş.\n\n \n\n \n\nGruplamadan sonra WHERE yerine HAVING kullanın; aksi halde sözdizimi hatası alırsınız.\n\n \n\n## Özet\n\n- GROUP BY özet raporlar için temel araçtır.\n- Sonraki derste HAVING ile gruplu filtrelemeyi göreceksiniz.\n\n \n\n \n"
     },
     {
       "track": "sql",
@@ -581,7 +3633,7 @@
         "sql",
         "aggregate"
       ],
-      "bodyText": "## Giriş\n\nHAVING, GROUP BY ile oluşan grupları özet değerlere göre süzer.\n\n \n\nÖğrenecekleriniz: **HAVING** ile WHERE arasındaki fark ve kullanım sırası.\n\n \n\n## Anlatım\n\nWHERE satır düzeyinde filtre uygular; HAVING grup düzeyinde uygular.\n\nSıra tipik olarak: FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.\n\nHAVING içinde toplu fonksiyon veya GROUP BY sütunları kullanılabilir.\n\n## How to\n\n \n\n`HAVING dept = 'IT'` yazabilirsiniz; fakat `HAVING salary > 50000` yazmak için SUM(salary) gibi bir özet gerekir — tek satır maaşı grupta yoktur.\n\n \n\n## Özet\n\n- HAVING özetleri eleyen WHERE’ün gruplu karşılığıdır.\n- GROUP BY ile birlikte rapor sorgularının vazgeçilmezidir.\n\n \n\n "
+      "bodyText": "## Giriş\n\nHAVING, GROUP BY ile oluşan grupları özet değerlere göre süzer.\n\n \n\nÖğrenecekleriniz: **HAVING** ile WHERE arasındaki fark ve kullanım sırası.\n\n \n\n## Anlatım\n\nWHERE satır düzeyinde filtre uygular; HAVING grup düzeyinde uygular.\n\nSıra tipik olarak: FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.\n\nHAVING içinde toplu fonksiyon veya GROUP BY sütunları kullanılabilir.\n\n## How to\n\n \n\n`HAVING dept = 'IT'` yazabilirsiniz; fakat `HAVING salary > 50000` yazmak için SUM(salary) gibi bir özet gerekir — tek satır maaşı grupta yoktur.\n\n \n\n## Özet\n\n- HAVING özetleri eleyen WHERE’ün gruplu karşılığıdır.\n- GROUP BY ile birlikte rapor sorgularının vazgeçilmezidir.\n\n \n\n \n"
     },
     {
       "track": "sql",
@@ -598,7 +3650,7 @@
       "tags": [
         "sql"
       ],
-      "bodyText": "## Giriş\n\nAlt sorgu (subquery), başka bir SELECT’in içinde çalışan SELECT ifadesidir.\n\n \n\nÖğrenecekleriniz: skaler, tablo döndüren ve `IN` / `EXISTS` alt sorguları.\n\n \n\n## Anlatım\n\nSkaler alt sorgu tek değer döndürür; karşılaştırma operatörleriyle kullanılır.\n\n`WHERE id IN (SELECT ...)` üyelik testi yapar.\n\nJOIN birçok senaryoda alt sorgunun yerine geçebilir; okunabilirlik için hangisinin daha net olduğuna bakın.\n\n## How to\n\n \n\nOrtalamanın üstündeki maaşlar için dış sorgu employees, iç sorgu AVG(salary) hesaplar.\n\n \n\n \n\nAlt sorgunun tek satır döndürmesi beklenirken çok satır dönerse hata alırsınız; IN veya JOIN tercih edin.\n\n \n\n## Özet\n\n- Alt sorgular karmaşık filtreleri modüler yazmanızı sağlar.\n- Performans için gerektiğinde JOIN ile yeniden yazmayı düşünün.\n\n \n\n "
+      "bodyText": "## Giriş\n\nAlt sorgu (subquery), başka bir SELECT’in içinde çalışan SELECT ifadesidir.\n\n \n\nÖğrenecekleriniz: skaler, tablo döndüren ve `IN` / `EXISTS` alt sorguları.\n\n \n\n## Anlatım\n\nSkaler alt sorgu tek değer döndürür; karşılaştırma operatörleriyle kullanılır.\n\n`WHERE id IN (SELECT ...)` üyelik testi yapar.\n\nJOIN birçok senaryoda alt sorgunun yerine geçebilir; okunabilirlik için hangisinin daha net olduğuna bakın.\n\n## How to\n\n \n\nOrtalamanın üstündeki maaşlar için dış sorgu employees, iç sorgu AVG(salary) hesaplar.\n\n \n\n \n\nAlt sorgunun tek satır döndürmesi beklenirken çok satır dönerse hata alırsınız; IN veya JOIN tercih edin.\n\n \n\n## Özet\n\n- Alt sorgular karmaşık filtreleri modüler yazmanızı sağlar.\n- Performans için gerektiğinde JOIN ile yeniden yazmayı düşünün.\n\n \n\n \n"
     },
     {
       "track": "sql",
@@ -615,7 +3667,7 @@
         "sql",
         "performance"
       ],
-      "bodyText": "## Giriş\n\nİndeks, sık aranan sütunlarda tam tablo taramasını azaltarak okuma hızını artırır.\n\n \n\nÖğrenecekleriniz: **CREATE INDEX**, PRIMARY KEY indeksi ve sorgu planı okumaya giriş.\n\n \n\n## Anlatım\n\nPRIMARY KEY otomatik olarak benzersiz bir indeks oluşturur.\n\nCREATE INDEX idx_emp_dept ON employees(dept) departman filtrelerini hızlandırabilir.\n\nHer ek indeks INSERT/UPDATE maliyetini biraz artırır; yalnızca ihtiyaç duyulan sütunlara ekleyin.\n\n## How to\n\n \n\nEXPLAIN QUERY PLAN indeks kullanılıp kullanılmadığına dair ipucu verir.\n\n \n\n \n\nDüşük seçicilikteki sütunlara (ör. cinsiyet bayrağı) gereksiz indeks açmak çoğu zaman fayda sağlamaz.\n\n \n\n## Özet\n\n- İndeks okuma-hızı ile yazma maliyeti arasında denge kurar.\n- Kısıtlar ve şema tasarımı ile birlikte düşünün.\n\n \n\n "
+      "bodyText": "## Giriş\n\nİndeks, sık aranan sütunlarda tam tablo taramasını azaltarak okuma hızını artırır.\n\n \n\nÖğrenecekleriniz: **CREATE INDEX**, PRIMARY KEY indeksi ve sorgu planı okumaya giriş.\n\n \n\n## Anlatım\n\nPRIMARY KEY otomatik olarak benzersiz bir indeks oluşturur.\n\nCREATE INDEX idx_emp_dept ON employees(dept) departman filtrelerini hızlandırabilir.\n\nHer ek indeks INSERT/UPDATE maliyetini biraz artırır; yalnızca ihtiyaç duyulan sütunlara ekleyin.\n\n## How to\n\n \n\nEXPLAIN QUERY PLAN indeks kullanılıp kullanılmadığına dair ipucu verir.\n\n \n\n \n\nDüşük seçicilikteki sütunlara (ör. cinsiyet bayrağı) gereksiz indeks açmak çoğu zaman fayda sağlamaz.\n\n \n\n## Özet\n\n- İndeks okuma-hızı ile yazma maliyeti arasında denge kurar.\n- Kısıtlar ve şema tasarımı ile birlikte düşünün.\n\n \n\n \n"
     },
     {
       "track": "sql",
@@ -630,7 +3682,7 @@
       "tags": [
         "sql"
       ],
-      "bodyText": "## Giriş\n\nView, temel tablolara dayanan kayıtlı bir SELECT’tir; kullanıcıya sanki tabloymuş gibi okunur.\n\n \n\nÖğrenecekleriniz: **CREATE VIEW**, basitleştirilmiş raporlama ve erişim kontrolü fikri.\n\n \n\n## Anlatım\n\nCREATE VIEW it_staff AS ... sorguyu adlandırır.\n\nSELECT * FROM it_staff her çağrıda alttaki sorguyu çalıştırır; veri ayrıca kopyalanmaz (basit view).\n\nKarmaşık JOIN’leri view arkasına alarak uygulama kodunu sadeleştirebilirsiniz.\n\n## How to\n\n \n\nView içinde WHERE’siz DELETE/UPDATE yapmaya çalışmayın; hedef tablo net değilse beklenmedik sonuçlar doğar.\n\n \n\n## Özet\n\n- View tekrar kullanılan sorguları soyutlar.\n- Temel SELECT ve JOIN bilgisi view yazmak için yeterlidir.\n\n \n\n "
+      "bodyText": "## Giriş\n\nView, temel tablolara dayanan kayıtlı bir SELECT’tir; kullanıcıya sanki tabloymuş gibi okunur.\n\n \n\nÖğrenecekleriniz: **CREATE VIEW**, basitleştirilmiş raporlama ve erişim kontrolü fikri.\n\n \n\n## Anlatım\n\nCREATE VIEW it_staff AS ... sorguyu adlandırır.\n\nSELECT * FROM it_staff her çağrıda alttaki sorguyu çalıştırır; veri ayrıca kopyalanmaz (basit view).\n\nKarmaşık JOIN’leri view arkasına alarak uygulama kodunu sadeleştirebilirsiniz.\n\n## How to\n\n \n\nView içinde WHERE’siz DELETE/UPDATE yapmaya çalışmayın; hedef tablo net değilse beklenmedik sonuçlar doğar.\n\n \n\n## Özet\n\n- View tekrar kullanılan sorguları soyutlar.\n- Temel SELECT ve JOIN bilgisi view yazmak için yeterlidir.\n\n \n\n \n"
     },
     {
       "track": "sql",
@@ -648,7 +3700,7 @@
         "sql",
         "acid"
       ],
-      "bodyText": "## Giriş\n\nTransaction, birden fazla SQL adımını tek birim olarak ya tamamen uygular ya da geri alır.\n\n \n\nÖğrenecekleriniz: **BEGIN**, **COMMIT**, **ROLLBACK** ve ACID fikrine giriş.\n\n \n\n## Anlatım\n\nBEGIN işlem bloğunu başlatır.\n\nCOMMIT kalıcı yazar; ROLLBACK tüm değişiklikleri iptal eder.\n\nHavale örneğinde iki UPDATE birlikte başarılı olmalıdır; aksi halde ROLLBACK veri bütünlüğünü korur.\n\n## How to\n\n \n\nCOMMIT atmadan bağlantı koparsa (motor ayarına göre) işlem geri alınabilir; kritik akışlarda açıkça COMMIT veya ROLLBACK kullanın.\n\n \n\n## Özet\n\n- Transaction çok adımlı güncellemelerde tutarlılık sağlar.\n- Kısıtlar ihlal edilirse motor ROLLBACK tetikleyebilir.\n\n \n\n "
+      "bodyText": "## Giriş\n\nTransaction, birden fazla SQL adımını tek birim olarak ya tamamen uygular ya da geri alır.\n\n \n\nÖğrenecekleriniz: **BEGIN**, **COMMIT**, **ROLLBACK** ve ACID fikrine giriş.\n\n \n\n## Anlatım\n\nBEGIN işlem bloğunu başlatır.\n\nCOMMIT kalıcı yazar; ROLLBACK tüm değişiklikleri iptal eder.\n\nHavale örneğinde iki UPDATE birlikte başarılı olmalıdır; aksi halde ROLLBACK veri bütünlüğünü korur.\n\n## How to\n\n \n\nCOMMIT atmadan bağlantı koparsa (motor ayarına göre) işlem geri alınabilir; kritik akışlarda açıkça COMMIT veya ROLLBACK kullanın.\n\n \n\n## Özet\n\n- Transaction çok adımlı güncellemelerde tutarlılık sağlar.\n- Kısıtlar ihlal edilirse motor ROLLBACK tetikleyebilir.\n\n \n\n \n"
     },
     {
       "track": "sql",
@@ -666,7 +3718,7 @@
         "sql",
         "schema"
       ],
-      "bodyText": "## Giriş\n\nKısıtlar (constraints) şemada hangi verinin geçerli olduğunu veritabanına zorlar.\n\n \n\nÖğrenecekleriniz: **PRIMARY KEY**, **FOREIGN KEY**, **UNIQUE**, **CHECK** ve NOT NULL.\n\n \n\n## Anlatım\n\nPRIMARY KEY satırı benzersiz tanımlar.\n\nFOREIGN KEY başka tablodaki mevcut bir anahtara bağlanır.\n\nUNIQUE tekrarlanan değeri engeller; CHECK basit doğrulama kuralları koyar (ör. `total >= 0`).\n\n## How to\n\n \n\ncustomers ↔ orders ilişkisi e-ticaret ve HR şemalarında sık görülür.\n\n \n\n \n\nOlmayan customer_id ile INSERT FOREIGN KEY ihlalinde reddedilir; önce üst kaydı ekleyin.\n\n \n\n## Özet\n\n- Kısıtlar uygulama katmanına bırakılmadan veri güvenilirliği sağlar.\n- Normalizasyon ile birlikte anlamlı anahtar seçimi önemlidir.\n\n \n\n "
+      "bodyText": "## Giriş\n\nKısıtlar (constraints) şemada hangi verinin geçerli olduğunu veritabanına zorlar.\n\n \n\nÖğrenecekleriniz: **PRIMARY KEY**, **FOREIGN KEY**, **UNIQUE**, **CHECK** ve NOT NULL.\n\n \n\n## Anlatım\n\nPRIMARY KEY satırı benzersiz tanımlar.\n\nFOREIGN KEY başka tablodaki mevcut bir anahtara bağlanır.\n\nUNIQUE tekrarlanan değeri engeller; CHECK basit doğrulama kuralları koyar (ör. `total >= 0`).\n\n## How to\n\n \n\ncustomers ↔ orders ilişkisi e-ticaret ve HR şemalarında sık görülür.\n\n \n\n \n\nOlmayan customer_id ile INSERT FOREIGN KEY ihlalinde reddedilir; önce üst kaydı ekleyin.\n\n \n\n## Özet\n\n- Kısıtlar uygulama katmanına bırakılmadan veri güvenilirliği sağlar.\n- Normalizasyon ile birlikte anlamlı anahtar seçimi önemlidir.\n\n \n\n \n"
     },
     {
       "track": "sql",
@@ -684,7 +3736,7 @@
         "sql",
         "design"
       ],
-      "bodyText": "## Giriş\n\nNormalizasyon, güncelleme anomalilerini azaltmak için veriyi mantıksal tablolara böler.\n\n \n\nÖğrenecekleriniz: 1NF, 2NF, 3NF fikirleri ve pratikte ayrı tablolar.\n\n \n\n## Anlatım\n\n1NF: atomik sütunlar; tekrarlayan gruplar ayrı satırlara taşınır.\n\n2NF: bileşik anahtarda kısmi bağımlılık kalmamalıdır.\n\n3NF: sütunlar yalnızca anahtara bağlı olmalı; başka sütuna değil (geçişli bağımlılık yok).\n\nTek tabloda hem müşteri adı hem sipariş tutarı tutmak yerine customers + orders ayrımı yapılır.\n\n## How to\n\n \n\nRaporlama için bazen kasıtlı denormalizasyon (ör. özet tablo) kullanılır; önce doğru normalize şema kurun.\n\n \n\n \n\nAynı müşteri bilgisini her sipariş satırına kopyalamak güncellemede tutarsızlık yaratır.\n\n \n\n## Özet\n\n- Normalize şema JOIN ile birleştirilerek okunur.\n- FOREIGN KEY ilişkileri bölünmüş tabloları bir arada tutar.\n\n \n\n "
+      "bodyText": "## Giriş\n\nNormalizasyon, güncelleme anomalilerini azaltmak için veriyi mantıksal tablolara böler.\n\n \n\nÖğrenecekleriniz: 1NF, 2NF, 3NF fikirleri ve pratikte ayrı tablolar.\n\n \n\n## Anlatım\n\n1NF: atomik sütunlar; tekrarlayan gruplar ayrı satırlara taşınır.\n\n2NF: bileşik anahtarda kısmi bağımlılık kalmamalıdır.\n\n3NF: sütunlar yalnızca anahtara bağlı olmalı; başka sütuna değil (geçişli bağımlılık yok).\n\nTek tabloda hem müşteri adı hem sipariş tutarı tutmak yerine customers + orders ayrımı yapılır.\n\n## How to\n\n \n\nRaporlama için bazen kasıtlı denormalizasyon (ör. özet tablo) kullanılır; önce doğru normalize şema kurun.\n\n \n\n \n\nAynı müşteri bilgisini her sipariş satırına kopyalamak güncellemede tutarsızlık yaratır.\n\n \n\n## Özet\n\n- Normalize şema JOIN ile birleştirilerek okunur.\n- FOREIGN KEY ilişkileri bölünmüş tabloları bir arada tutar.\n\n \n\n \n"
     },
     {
       "track": "sql",
@@ -702,7 +3754,343 @@
         "sql",
         "analytics"
       ],
-      "bodyText": "## Giriş\n\nPencere fonksiyonları satırları silmeden her satıra grup içi sıra veya toplam ekler.\n\n \n\nÖğrenecekleriniz: **OVER**, **PARTITION BY**, **ORDER BY** ve **ROW_NUMBER()**.\n\n \n\n## Anlatım\n\nROW_NUMBER() OVER (PARTITION BY dept ORDER BY salary DESC) departman içi maaş sıralaması verir.\n\nGROUP BY satır sayısını azaltır; pencere fonksiyonları detay satırlarını korur.\n\nRANK ve DENSE_RANK benzer ihtiyaçlarda tie (beraberlik) davranışı farklıdır.\n\n## How to\n\n \n\nGROUP BY departman ortalaması üretir; OVER ile aynı sorguda hem satır hem grup metrikleri mümkündür.\n\n \n\n \n\nOVER olmadan ROW_NUMBER() çağırmak geçersizdir; her zaman `fonksiyon() OVER (...)` biçimini kullanın.\n\n \n\n## Özet\n\n- Pencere fonksiyonları rapor ve analitik SQL’nin ileri katmanıdır.\n- SQLite ve PostgreSQL’de sözdizimi büyük ölçüde aynıdır.\n\n \n\n "
+      "bodyText": "## Giriş\n\nPencere fonksiyonları satırları silmeden her satıra grup içi sıra veya toplam ekler.\n\n \n\nÖğrenecekleriniz: **OVER**, **PARTITION BY**, **ORDER BY** ve **ROW_NUMBER()**.\n\n \n\n## Anlatım\n\nROW_NUMBER() OVER (PARTITION BY dept ORDER BY salary DESC) departman içi maaş sıralaması verir.\n\nGROUP BY satır sayısını azaltır; pencere fonksiyonları detay satırlarını korur.\n\nRANK ve DENSE_RANK benzer ihtiyaçlarda tie (beraberlik) davranışı farklıdır.\n\n## How to\n\n \n\nGROUP BY departman ortalaması üretir; OVER ile aynı sorguda hem satır hem grup metrikleri mümkündür.\n\n \n\n \n\nOVER olmadan ROW_NUMBER() çağırmak geçersizdir; her zaman `fonksiyon() OVER (...)` biçimini kullanın.\n\n \n\n## Özet\n\n- Pencere fonksiyonları rapor ve analitik SQL’nin ileri katmanıdır.\n- SQLite ve PostgreSQL’de sözdizimi büyük ölçüde aynıdır.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "select-distinct",
+      "title": "SQL SELECT DISTINCT",
+      "summary": "SQL SELECT DISTINCT özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "select distinct"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL SELECT DISTINCT özeti.\n\n \n\nÖğrenecekleriniz: **SQL SELECT DISTINCT**.\n\n \n\n## Anlatım\n\nSQL SELECT DISTINCT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL SELECT DISTINCT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "where",
+      "title": "SQL WHERE",
+      "summary": "SQL WHERE özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "where"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL WHERE özeti.\n\n \n\nÖğrenecekleriniz: **SQL WHERE**.\n\n \n\n## Anlatım\n\nSQL WHERE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL WHERE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "order-by",
+      "title": "SQL ORDER BY",
+      "summary": "SQL ORDER BY özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "order by"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL ORDER BY özeti.\n\n \n\nÖğrenecekleriniz: **SQL ORDER BY**.\n\n \n\n## Anlatım\n\nSQL ORDER BY dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL ORDER BY konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "and-or-not",
+      "title": "SQL AND OR NOT",
+      "summary": "SQL AND OR NOT özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "and or not"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL AND OR NOT özeti.\n\n \n\nÖğrenecekleriniz: **SQL AND OR NOT**.\n\n \n\n## Anlatım\n\nSQL AND OR NOT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL AND OR NOT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "null-values",
+      "title": "SQL NULL Values",
+      "summary": "SQL NULL özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "null"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL NULL özeti.\n\n \n\nÖğrenecekleriniz: **SQL NULL**.\n\n \n\n## Anlatım\n\nSQL NULL dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL NULL konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "update",
+      "title": "SQL UPDATE",
+      "summary": "SQL UPDATE özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "update"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL UPDATE özeti.\n\n \n\nÖğrenecekleriniz: **SQL UPDATE**.\n\n \n\n## Anlatım\n\nSQL UPDATE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL UPDATE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "delete",
+      "title": "SQL DELETE",
+      "summary": "SQL DELETE özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "delete"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL DELETE özeti.\n\n \n\nÖğrenecekleriniz: **SQL DELETE**.\n\n \n\n## Anlatım\n\nSQL DELETE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL DELETE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "limit",
+      "title": "SQL LIMIT",
+      "summary": "SQL LIMIT özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "limit"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL LIMIT özeti.\n\n \n\nÖğrenecekleriniz: **SQL LIMIT**.\n\n \n\n## Anlatım\n\nSQL LIMIT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL LIMIT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "min-max",
+      "title": "SQL MIN MAX",
+      "summary": "SQL MIN MAX özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "min max"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL MIN MAX özeti.\n\n \n\nÖğrenecekleriniz: **SQL MIN MAX**.\n\n \n\n## Anlatım\n\nSQL MIN MAX dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL MIN MAX konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "count-avg-sum",
+      "title": "SQL COUNT AVG SUM",
+      "summary": "SQL COUNT AVG SUM özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "count avg sum"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL COUNT AVG SUM özeti.\n\n \n\nÖğrenecekleriniz: **SQL COUNT AVG SUM**.\n\n \n\n## Anlatım\n\nSQL COUNT AVG SUM dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL COUNT AVG SUM konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "like",
+      "title": "SQL LIKE",
+      "summary": "SQL LIKE özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "like"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL LIKE özeti.\n\n \n\nÖğrenecekleriniz: **SQL LIKE**.\n\n \n\n## Anlatım\n\nSQL LIKE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL LIKE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "wildcards",
+      "title": "SQL Wildcards",
+      "summary": "SQL Wildcards özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "wildcards"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL Wildcards özeti.\n\n \n\nÖğrenecekleriniz: **SQL Wildcards**.\n\n \n\n## Anlatım\n\nSQL Wildcards dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL Wildcards konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "in",
+      "title": "SQL IN",
+      "summary": "SQL IN özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "in"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL IN özeti.\n\n \n\nÖğrenecekleriniz: **SQL IN**.\n\n \n\n## Anlatım\n\nSQL IN dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL IN konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "between",
+      "title": "SQL BETWEEN",
+      "summary": "SQL BETWEEN özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "between"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL BETWEEN özeti.\n\n \n\nÖğrenecekleriniz: **SQL BETWEEN**.\n\n \n\n## Anlatım\n\nSQL BETWEEN dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL BETWEEN konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "aliases",
+      "title": "SQL Aliases",
+      "summary": "SQL Aliases özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "aliases"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL Aliases özeti.\n\n \n\nÖğrenecekleriniz: **SQL Aliases**.\n\n \n\n## Anlatım\n\nSQL Aliases dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL Aliases konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "inner-join",
+      "title": "SQL INNER JOIN",
+      "summary": "SQL INNER JOIN özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "inner join"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL INNER JOIN özeti.\n\n \n\nÖğrenecekleriniz: **SQL INNER JOIN**.\n\n \n\n## Anlatım\n\nSQL INNER JOIN dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL INNER JOIN konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "left-join",
+      "title": "SQL LEFT JOIN",
+      "summary": "SQL LEFT JOIN özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "left join"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL LEFT JOIN özeti.\n\n \n\nÖğrenecekleriniz: **SQL LEFT JOIN**.\n\n \n\n## Anlatım\n\nSQL LEFT JOIN dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL LEFT JOIN konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "self-join",
+      "title": "SQL Self Join",
+      "summary": "SQL Self Join özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "self join"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL Self Join özeti.\n\n \n\nÖğrenecekleriniz: **SQL Self Join**.\n\n \n\n## Anlatım\n\nSQL Self Join dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL Self Join konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "union",
+      "title": "SQL UNION",
+      "summary": "SQL UNION özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "union"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL UNION özeti.\n\n \n\nÖğrenecekleriniz: **SQL UNION**.\n\n \n\n## Anlatım\n\nSQL UNION dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL UNION konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "exists",
+      "title": "SQL EXISTS",
+      "summary": "SQL EXISTS özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "exists"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL EXISTS özeti.\n\n \n\nÖğrenecekleriniz: **SQL EXISTS**.\n\n \n\n## Anlatım\n\nSQL EXISTS dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL EXISTS konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "any-all",
+      "title": "SQL ANY ALL",
+      "summary": "SQL ANY ALL özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "any all"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL ANY ALL özeti.\n\n \n\nÖğrenecekleriniz: **SQL ANY ALL**.\n\n \n\n## Anlatım\n\nSQL ANY ALL dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL ANY ALL konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "select-into",
+      "title": "SQL SELECT INTO",
+      "summary": "SQL SELECT INTO özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "select into"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL SELECT INTO özeti.\n\n \n\nÖğrenecekleriniz: **SQL SELECT INTO**.\n\n \n\n## Anlatım\n\nSQL SELECT INTO dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL SELECT INTO konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "insert-into-select",
+      "title": "SQL INSERT INTO SELECT",
+      "summary": "SQL INSERT INTO SELECT özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "insert into select"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL INSERT INTO SELECT özeti.\n\n \n\nÖğrenecekleriniz: **SQL INSERT INTO SELECT**.\n\n \n\n## Anlatım\n\nSQL INSERT INTO SELECT dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL INSERT INTO SELECT konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
+    },
+    {
+      "track": "sql",
+      "slug": "case",
+      "title": "SQL CASE",
+      "summary": "SQL CASE özeti.",
+      "section": "SQL Sorgular",
+      "keywords": [
+        "case"
+      ],
+      "tags": [
+        "sql"
+      ],
+      "bodyText": "## Giriş\n\nSQL CASE özeti.\n\n \n\nÖğrenecekleriniz: **SQL CASE**.\n\n \n\n## Anlatım\n\nSQL CASE dersi.\n\nSonucu tablo olarak inceleyin.\n\n## How to\n\n \n\nÖrneği uygulamadan önce sözdizimini kontrol edin.\n\n \n\n## Özet\n\n- SQL CASE konusunun temellerini gördünüz.\n- Try it ile pratik yapın; sonraki derse geçin.\n\n \n\n \n"
     }
   ]
 }

@@ -1,23 +1,33 @@
 ---
-title: "SQL İndeksler"
+title: SQL İndeksler
 track: sql
 slug: indexes
-order: 13
-section: "SQL İleri"
-summary: "Sorgu hızı için indeks tasarımı."
+order: 10
+section: SQL İleri
+summary: Sorgu hızı için indeks tasarımı.
 duration: 6
-tags: ["sql", "performance"]
-keywords: ["index", "create index", "primary key"]
-related: ["constraints", "select"]
+tags:
+  - sql
+  - performance
+keywords:
+  - index
+  - create index
+  - primary key
+related:
+  - constraints
+  - select
 quiz: null
 exercise: null
 tryIt:
   lang: sql
   code: |
     SELECT name FROM employees WHERE dept = 'IT';
-  seedSql: |
-    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary INTEGER);
-    INSERT INTO employees VALUES (1,'Ali','IT',95000),(2,'Ayşe','HR',72000),(3,'Can','IT',88000);
+  seedSql: >
+    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary
+    INTEGER);
+
+    INSERT INTO employees VALUES
+    (1,'Ali','IT',95000),(2,'Ayşe','HR',72000),(3,'Can','IT',88000);
 ---
 ## Giriş
 

@@ -1,0 +1,60 @@
+---
+title: PostgreSQL UPDATE DELETE
+track: postgresql
+slug: update-delete
+order: 12
+section: PostgreSQL Sorgular
+summary: SQL UPDATE DELETE özeti.
+duration: 8
+tags:
+  - postgresql
+keywords:
+  - update delete
+  - postgresql
+related: []
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    UPDATE customers SET city='Ankara' WHERE id=2;
+    SELECT * FROM customers;
+  seedSql: >
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, age
+    INTEGER);
+
+    INSERT INTO customers VALUES
+    (1,'Ali','Ankara',21),(2,'Ayşe','İzmir',28),(3,'Can','Ankara',35);
+---
+## Giriş
+
+SQL UPDATE DELETE özeti.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **PostgreSQL UPDATE DELETE**.
+
+</GreenBox>
+
+## Anlatım
+
+SQL UPDATE DELETE dersi.
+
+Sonucu tablo olarak inceleyin.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini kontrol edin.
+
+</Warning>
+
+## Özet
+
+- PostgreSQL UPDATE DELETE konusunun temellerini gördünüz.
+- Try it ile pratik yapın; sonraki derse geçin.
+
+<Quiz />
+
+<Exercise />

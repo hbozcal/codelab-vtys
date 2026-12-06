@@ -1,0 +1,65 @@
+---
+title: PostgreSQL Self Join
+track: postgresql
+slug: self-join
+order: 24
+section: PostgreSQL Sorgular
+summary: SQL Self Join özeti.
+duration: 8
+tags:
+  - postgresql
+keywords:
+  - self join
+  - postgresql
+related: []
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: >
+    SELECT a.name, b.name FROM customers a, customers b WHERE a.city=b.city AND
+    a.id<b.id;
+  seedSql: >
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, age
+    INTEGER);
+
+    INSERT INTO customers VALUES
+    (1,'Ali','Ankara',21),(2,'Ayşe','İzmir',28),(3,'Can','Ankara',35);
+
+    CREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER, total
+    REAL);
+
+    INSERT INTO orders VALUES (1,1,100),(2,1,50),(3,2,80);
+---
+## Giriş
+
+SQL Self Join özeti.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **PostgreSQL Self Join**.
+
+</GreenBox>
+
+## Anlatım
+
+SQL Self Join dersi.
+
+Sonucu tablo olarak inceleyin.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini kontrol edin.
+
+</Warning>
+
+## Özet
+
+- PostgreSQL Self Join konusunun temellerini gördünüz.
+- Try it ile pratik yapın; sonraki derse geçin.
+
+<Quiz />
+
+<Exercise />

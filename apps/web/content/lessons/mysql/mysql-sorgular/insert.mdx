@@ -1,0 +1,60 @@
+---
+title: MySQL INSERT
+track: mysql
+slug: insert
+order: 8
+section: MySQL Sorgular
+summary: SQL INSERT özeti.
+duration: 8
+tags:
+  - mysql
+keywords:
+  - insert
+  - mysql
+related: []
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    INSERT INTO customers(id,name,city,age) VALUES (4,'Ece','Bursa',22);
+    SELECT * FROM customers;
+  seedSql: >
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT, age
+    INTEGER);
+
+    INSERT INTO customers VALUES
+    (1,'Ali','Ankara',21),(2,'Ayşe','İzmir',28),(3,'Can','Ankara',35);
+---
+## Giriş
+
+SQL INSERT özeti.
+
+<GreenBox title="Bu derste">
+
+Öğrenecekleriniz: **MySQL INSERT**.
+
+</GreenBox>
+
+## Anlatım
+
+SQL INSERT dersi.
+
+Sonucu tablo olarak inceleyin.
+
+## How to
+
+<Warning title="Yaygın hata">
+
+Örneği uygulamadan önce sözdizimini kontrol edin.
+
+</Warning>
+
+## Özet
+
+- MySQL INSERT konusunun temellerini gördünüz.
+- Try it ile pratik yapın; sonraki derse geçin.
+
+<Quiz />
+
+<Exercise />

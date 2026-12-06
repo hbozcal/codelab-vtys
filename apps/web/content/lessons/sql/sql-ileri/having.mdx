@@ -1,14 +1,21 @@
 ---
-title: "SQL HAVING"
+title: SQL HAVING
 track: sql
 slug: having
-order: 11
-section: "SQL İleri"
-summary: "Gruplanmış sonuçları filtreleme."
+order: 8
+section: SQL İleri
+summary: Gruplanmış sonuçları filtreleme.
 duration: 6
-tags: ["sql", "aggregate"]
-keywords: ["having", "group by", "filter"]
-related: ["group-by", "subqueries"]
+tags:
+  - sql
+  - aggregate
+keywords:
+  - having
+  - group by
+  - filter
+related:
+  - group-by
+  - subqueries
 quiz: null
 exercise: null
 tryIt:
@@ -18,8 +25,10 @@ tryIt:
     FROM employees
     GROUP BY dept
     HAVING SUM(salary) > 150000;
-  seedSql: |
-    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary INTEGER);
+  seedSql: >
+    CREATE TABLE employees (id INTEGER PRIMARY KEY, name TEXT, dept TEXT, salary
+    INTEGER);
+
     INSERT INTO employees VALUES
       (1,'Ali','IT',95000),(2,'Ayşe','IT',88000),(3,'Can','HR',72000),(4,'Deniz','Sales',65000);
 ---

@@ -1,18 +1,20 @@
 ---
-title: "SQL Introduction"
+title: SQL Introduction
 track: sql
 slug: intro
 order: 1
-section: "SQL Giriş"
-summary: "SQL nedir?"
+section: SQL Giriş
+summary: SQL nedir?
 duration: 5
-tags: ["sql"]
-keywords: ["intro"]
+tags:
+  - sql
+keywords:
+  - intro
 related: []
 quiz: null
 exercise: null
 example:
-  title: "Basit sorgu"
+  title: Basit sorgu
   lang: sql
   code: |
     SELECT name, city FROM customers;
@@ -20,9 +22,11 @@ tryIt:
   lang: sql
   code: |
     SELECT name, city FROM customers;
-  seedSql: |
+  seedSql: >
     CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT);
-    INSERT INTO customers VALUES (1,'Ali','Ankara'),(2,'Ayşe','İzmir'),(3,'Can','Bursa');
+
+    INSERT INTO customers VALUES
+    (1,'Ali','Ankara'),(2,'Ayşe','İzmir'),(3,'Can','Bursa');
 ---
 ## Giriş
 
