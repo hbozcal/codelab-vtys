@@ -11,6 +11,7 @@ import {
   applySessionCookie,
   resolveSessionFromCookies,
 } from "@/lib/session-api";
+import { getSessionUser } from "@/lib/auth";
 import {
   listLessonProgress,
   upsertLessonProgress,
@@ -39,14 +40,16 @@ export async function GET(req: Request) {
   const cfg = getConfig();
   try {
     const session = await resolveSessionFromCookies();
+    const authUser = await getSessionUser();
+    const progressKey = authUser?.userId ?? session.sessionId;
     const guard = await guardApiRequest(req, {
       route: "/api/progress",
-      sessionId: session.sessionId,
+      sessionId: progressKey,
       maxRequests: cfg.RATE_LIMIT_MAX,
     });
     if (!guard.ok) return guard.response;
 
-    const rows = await listLessonProgress(session.sessionId);
+    const rows = await listLessonProgress(progressKey);
     const lessons = loadAllLessonRecords().map((r) => ({
       track: r.track,
       slug: r.slug,
@@ -72,9 +75,11 @@ export async function POST(req: Request) {
   const cfg = getConfig();
   try {
     const session = await resolveSessionFromCookies();
+    const authUser = await getSessionUser();
+    const progressKey = authUser?.userId ?? session.sessionId;
     const guard = await guardApiRequest(req, {
       route: "/api/progress",
-      sessionId: session.sessionId,
+      sessionId: progressKey,
       maxRequests: cfg.RATE_LIMIT_MAX,
     });
     if (!guard.ok) return guard.response;
@@ -94,7 +99,7 @@ export async function POST(req: Request) {
 
     const { track, slug, completed } = parsed.data;
     const row = await upsertLessonProgress(
-      session.sessionId,
+      progressKey,
       track,
       slug,
       completed

@@ -27,7 +27,14 @@ const securityHeaders = [
   },
 ];
 
+const signInPublicFlag =
+  process.env.NEXT_PUBLIC_FF_SIGNIN ??
+  (process.env.AUTH_SECRET?.trim() ? "true" : undefined);
+
 const nextConfig: NextConfig = {
+  ...(signInPublicFlag !== undefined
+    ? { env: { NEXT_PUBLIC_FF_SIGNIN: signInPublicFlag } }
+    : {}),
   async headers() {
     return [
       {
