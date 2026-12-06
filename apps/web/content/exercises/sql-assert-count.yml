@@ -1,0 +1,15 @@
+id: sql-assert-count
+title: Sipariş sayısı
+track: sql
+type: sql-assert
+summary: COUNT ile toplama
+setupSql: |
+  CREATE TABLE orders (id INTEGER PRIMARY KEY, customer TEXT);
+  INSERT INTO orders VALUES (1, 'A');
+  INSERT INTO orders VALUES (2, 'A');
+  INSERT INTO orders VALUES (3, 'B');
+prompt: Toplam kaç sipariş kaydı olduğunu tek satırda döndüren sorguyu yazın. Sütun adı total olsun.
+starterSql: SELECT COUNT(*) AS total FROM orders
+expectedRows:
+  - total: 3
+explanation: COUNT(*) tüm satırları sayar.

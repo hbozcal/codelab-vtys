@@ -1,0 +1,10 @@
+id: html-fill-link
+title: Köprü etiketi
+track: html
+type: fill-blank
+summary: Bağlantı oluşturan inline etiket
+prompt: "HTML'de başka bir sayfaya bağlantı için kullanılan etiket adı nedir? (Etiket adı, köşeli parantez olmadan)"
+answers:
+  - a
+  - anchor
+explanation: "<a href='...'> öğesi köprü (anchor) oluşturur."

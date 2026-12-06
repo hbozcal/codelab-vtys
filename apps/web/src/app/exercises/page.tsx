@@ -1,43 +1,54 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { tracks, getLessons } from "@/lib/lessons/data";
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import { loadAllExercises } from "@/lib/exercises/loader";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = {
-  title: "Exercises",
+  title: "Alıştırmalar",
+};
+
+const typeLabel: Record<string, string> = {
+  "multiple-choice": "Çoktan seçmeli",
+  "fill-blank": "Boşluk doldur",
+  "sql-assert": "SQL doğrula",
 };
 
 export default function ExercisesPage() {
+  const exercises = loadAllExercises();
+
   return (
     <main id="main-content" className="mx-auto max-w-[1200px] px-4 py-8">
-      <h1 className="text-3xl font-bold">Exercises</h1>
+      <h1 className="text-3xl font-bold">Alıştırmalar</h1>
       <p className="mt-2 text-[var(--md-sys-color-on-surface-variant)]">
-        Her derste Try-it ile pratik yapın. SQL için DB Lab ile kendi tablonuzu üretin.
+        HTML, JavaScript ve SQL için kısa quiz ve sorgu alıştırmaları. Her kartı açıp
+        anında geri bildirim alın.
       </p>
       <div className="mt-8 grid gap-4 md:grid-cols-2">
-        {tracks.map((t) => {
-          const list = getLessons(t.id);
-          const practice = list.find((l) => l.tryIt) ?? list[0];
-          return (
-            <Card key={t.id}>
-              <CardHeader>
-                <CardTitle>{t.title}</CardTitle>
-                <CardDescription>{list.length} ders · Try-it destekli</CardDescription>
-              </CardHeader>
-              <CardContent className="flex gap-2">
-                <Button asChild>
-                  <Link href={`/tutorials/${t.id}/${practice.slug}`}>Pratik yap »</Link>
-                </Button>
-                {t.id === "sql" ? (
-                  <Button asChild variant="outline">
-                    <Link href="/db-lab">DB Lab</Link>
-                  </Button>
-                ) : null}
-              </CardContent>
-            </Card>
-          );
-        })}
+        {exercises.map((ex) => (
+          <Card key={ex.id}>
+            <CardHeader>
+              <div className="flex flex-wrap items-center gap-2">
+                <Badge variant="outline">{ex.track}</Badge>
+                <Badge variant="secondary">{typeLabel[ex.type] ?? ex.type}</Badge>
+              </div>
+              <CardTitle className="mt-2">{ex.title}</CardTitle>
+              <CardDescription>{ex.summary ?? "Pratik soru"}</CardDescription>
+            </CardHeader>
+            <CardContent>
+              <Button asChild>
+                <Link href={`/exercises/${ex.id}`}>Başla »</Link>
+              </Button>
+            </CardContent>
+          </Card>
+        ))}
       </div>
     </main>
   );

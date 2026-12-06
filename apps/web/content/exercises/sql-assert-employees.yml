@@ -1,0 +1,20 @@
+id: sql-assert-employees
+title: Aktif çalışanları listele
+track: sql
+type: sql-assert
+summary: WHERE ile filtreleme
+setupSql: |
+  CREATE TABLE employees (
+    id INTEGER PRIMARY KEY,
+    name TEXT NOT NULL,
+    active INTEGER NOT NULL
+  );
+  INSERT INTO employees VALUES (1, 'Ali', 1);
+  INSERT INTO employees VALUES (2, 'Ayşe', 1);
+  INSERT INTO employees VALUES (3, 'Mehmet', 0);
+prompt: Aktif (active = 1) çalışanların adlarını alfabetik sırayla döndüren SELECT yazın.
+starterSql: SELECT name FROM employees
+expectedRows:
+  - name: Ali
+  - name: Ayşe
+explanation: WHERE active = 1 ve ORDER BY name kullanın.

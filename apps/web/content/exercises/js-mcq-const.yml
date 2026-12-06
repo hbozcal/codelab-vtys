@@ -1,0 +1,13 @@
+id: js-mcq-const
+title: const ile yeniden atama
+track: javascript
+type: multiple-choice
+summary: const anahtar kelimesi
+question: Aşağıdakilerden hangisi const ile bildirilen bir değişkene doğrudan yeniden atama yapıldığında TypeError üretir?
+options:
+  - const x = 1; x = 2;
+  - let x = 1; x = 2;
+  - var x = 1; x = 2;
+  - const o = {}; o.k = 1;
+correctIndex: 0
+explanation: const ile sabit bağlama yeniden atamayı engeller; nesne özelliklerini güncellemek farklıdır.

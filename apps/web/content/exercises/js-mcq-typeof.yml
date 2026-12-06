@@ -1,0 +1,13 @@
+id: js-mcq-typeof
+title: typeof operatörü
+track: javascript
+type: multiple-choice
+summary: Primitive tipleri ayırt etme
+question: typeof null ifadesinin sonucu JavaScript'te nedir?
+options:
+  - object
+  - "null"
+  - undefined
+  - number
+correctIndex: 0
+explanation: Tarihsel bir hata nedeniyle typeof null 'object' döner.

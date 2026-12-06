@@ -1,0 +1,13 @@
+id: html-mcq-heading
+title: HTML başlık hiyerarşisi
+track: html
+type: multiple-choice
+summary: h1–h6 etiketlerinden hangisi en üst düzey başlıktır?
+question: Bir sayfanın ana başlığı için hangi etiket kullanılmalıdır?
+options:
+  - "<h1>"
+  - "<h6>"
+  - "<title>"
+  - "<header>"
+correctIndex: 0
+explanation: "<h1> belgede tek ve en önemli başlık için kullanılır; <title> sekme başlığı içindir."
