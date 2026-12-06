@@ -1,0 +1,35 @@
+# Günlük sandbox TTL temizliği.
+# Repository secrets (Settings → Secrets and variables → Actions):
+#   CRON_SECRET — Bearer token; uygulama CRON_SECRET ile aynı olmalı (zorunlu).
+#   APP_URL     — Örn. https://codelab.example.com (sonunda / olmadan).
+name: Sandbox TTL cleanup
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  cleanup:
+    name: POST /api/admin/sandbox-cleanup
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Run cleanup
+        env:
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          APP_URL: ${{ secrets.APP_URL }}
+        run: |
+          set -euo pipefail
+          if [ -z "${CRON_SECRET:-}" ]; then
+            echo "::error::CRON_SECRET GitHub secret tanımlı değil."
+            exit 1
+          fi
+          if [ -z "${APP_URL:-}" ]; then
+            echo "::error::APP_URL GitHub secret tanımlı değil (ör. https://your-app.example.com)."
+            exit 1
+          fi
+          curl -fsS -X POST "${APP_URL}/api/admin/sandbox-cleanup" \
+            -H "Authorization: Bearer ${CRON_SECRET}" \
+            -H "Content-Type: application/json"
