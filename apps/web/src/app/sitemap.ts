@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { loadAllLessonRecords, tracks } from "@/lib/lessons/load-content";
 
+/** Served at `/sitemap.xml`. Crawl policy: `src/app/robots.ts` → `/robots.txt`. */
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000";
   const staticRoutes = [

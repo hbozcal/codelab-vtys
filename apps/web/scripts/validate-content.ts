@@ -3,6 +3,7 @@
  * npm run content:validate
  */
 import { loadAllLessonRecords } from "../src/lib/lessons/load-content";
+import { generateCatalog } from "./generate-catalog";
 
 const records = loadAllLessonRecords(true);
 const errors: string[] = [];
@@ -65,5 +66,4 @@ if (errors.length) {
 
 console.log(`content:validate OK (${records.length} ders)`);
 
-const { generateCatalog } = require("./generate-catalog") as typeof import("./generate-catalog");
 generateCatalog();
