@@ -6,6 +6,7 @@ import { guardApiRequest, readJsonLimited } from "@/lib/security/request-guard";
 import { captureException } from "@/lib/observability/sentry";
 import { track } from "@/lib/analytics";
 import { logAbuse } from "@/lib/security/abuse-log";
+import { apiError } from "@/lib/api/errors";
 
 const bodySchema = z.object({
   sql: z.string().min(1).max(20000),
@@ -26,7 +27,7 @@ export async function POST(req: Request) {
         route: "/api/sql/run",
         detail: parsed.error.message,
       });
-      return NextResponse.json({ error: "Geçersiz istek gövdesi." }, { status: 400 });
+      return apiError("INVALID_PAYLOAD", "Geçersiz istek gövdesi.", 400);
     }
 
     const { sql, sessionId, seedSql } = parsed.data;
@@ -79,16 +80,15 @@ export async function POST(req: Request) {
       success: false,
     });
 
-    return NextResponse.json(
-      {
-        error:
-          status === 503
-            ? "PostgreSQL bağlantısı yok. `docker compose up -d` çalıştırın veya Hızlı (SQLite) motorunu kullanın."
-            : status === 408
-              ? "Sorgu zaman aşımına uğradı (statement_timeout)."
-              : message,
-      },
-      { status }
-    );
+    const code =
+      status === 503 ? "DB_UNAVAILABLE" : status === 408 ? "SQL_TIMEOUT" : "SQL_ERROR";
+    const clientMessage =
+      status === 503
+        ? "PostgreSQL bağlantısı yok. `docker compose up -d` çalıştırın veya Hızlı (SQLite) motorunu kullanın."
+        : status === 408
+          ? "Sorgu zaman aşımına uğradı (statement_timeout)."
+          : message;
+
+    return apiError(code, clientMessage, status);
   }
 }

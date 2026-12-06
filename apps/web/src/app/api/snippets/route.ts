@@ -5,6 +5,7 @@ import { captureException } from "@/lib/observability/sentry";
 import { logAbuse } from "@/lib/security/abuse-log";
 import { saveSnippet } from "@/lib/playground/snippet-store";
 import { parseSnippetPayload } from "@/lib/playground/parse";
+import { apiError } from "@/lib/api/errors";
 
 export async function POST(req: Request) {
   const cfg = getConfig();
@@ -25,20 +26,20 @@ export async function POST(req: Request) {
         route: "/api/snippets",
         detail: parsed.error,
       });
-      return NextResponse.json({ error: parsed.error }, { status: 400 });
+      return apiError("INVALID_PAYLOAD", parsed.error, 400);
     }
 
     const stored = await saveSnippet(parsed.data);
-  return NextResponse.json(
-    {
-      id: stored.id,
-      url: `/tryit/${stored.id}`,
-      createdAt: stored.createdAt,
-    },
-    { headers: guard.headers }
-  );
+    return NextResponse.json(
+      {
+        id: stored.id,
+        url: `/tryit/${stored.id}`,
+        createdAt: stored.createdAt,
+      },
+      { headers: guard.headers }
+    );
   } catch (e) {
     captureException(e, { tags: { route: "/api/snippets" } });
-    return NextResponse.json({ error: "Kayıt başarısız." }, { status: 500 });
+    return apiError("SNIPPET_SAVE_FAILED", "Kayıt başarısız.", 500);
   }
 }

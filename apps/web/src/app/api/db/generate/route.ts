@@ -6,6 +6,7 @@ import { guardApiRequest, readJsonLimited } from "@/lib/security/request-guard";
 import { captureException } from "@/lib/observability/sentry";
 import { track } from "@/lib/analytics";
 import { logAbuse } from "@/lib/security/abuse-log";
+import { apiError } from "@/lib/api/errors";
 
 const columnSchema = z.object({
   name: z.string().min(1).max(48),
@@ -62,7 +63,7 @@ export async function POST(req: Request) {
         route: "/api/db/generate",
         detail: parsed.error.message,
       });
-      return NextResponse.json({ error: "Geçersiz istek gövdesi." }, { status: 400 });
+      return apiError("INVALID_PAYLOAD", "Geçersiz istek gövdesi.", 400);
     }
 
     const data = parsed.data;
@@ -86,6 +87,6 @@ export async function POST(req: Request) {
   } catch (e) {
     captureException(e, { tags: { route: "/api/db/generate" } });
     const message = e instanceof Error ? e.message : "Üretim hatası";
-    return NextResponse.json({ error: message }, { status: 400 });
+    return apiError("GENERATE_FAILED", message, 400);
   }
 }
