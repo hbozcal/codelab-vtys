@@ -63,8 +63,8 @@ jobs:
       - name: Unit tests
         run: npm run test
 
-      - name: DB push
-        run: npm run db:push
+      - name: DB migrate
+        run: npm run db:migrate
 
       - name: Build
         run: npm run build
