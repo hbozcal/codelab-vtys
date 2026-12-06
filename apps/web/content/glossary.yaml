@@ -1,0 +1,28 @@
+# TR terminoloji sözlüğü — MDX/içerik tutarlılığı için
+terms:
+  - id: primary-key
+    tr: birincil anahtar
+    en: primary key
+    aliases: [PK, primary key]
+  - id: foreign-key
+    tr: yabancı anahtar
+    en: foreign key
+    aliases: [FK, foreign key]
+  - id: join
+    tr: birleştirme (JOIN)
+    en: join
+  - id: transaction
+    tr: işlem (transaction)
+    en: transaction
+  - id: index
+    tr: dizin (indeks)
+    en: index
+  - id: normalization
+    tr: normalizasyon
+    en: normalization
+  - id: sandbox
+    tr: kum havuzu / izole ortam
+    en: sandbox
+  - id: schema
+    tr: şema
+    en: schema

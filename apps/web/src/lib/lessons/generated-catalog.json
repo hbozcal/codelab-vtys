@@ -335,6 +335,23 @@
       "bodyText": "## Giriş\n\nBelge modelinde ilişkili veri tek dokümanda gömülebilir veya `customer_id` ile referanslanır.\n\n \n\nÖğrenecekleriniz: gömme vs normalizasyon, `find` filtresi ve projeksiyon.\n\n \n\n## Anlatım\n\nGömülü `customer` nesnesi JOIN’siz okumayı hızlandırır; müşteri adı her yerde tekrarlanırsa tutarsızlık riski artar.\n\nReferans modeli SQL’deki FOREIGN KEY fikrine yakındır; uygulama veya `$lookup` ile birleştirilir.\n\n`find` ilk argüman filtre, ikinci argüman gösterilecek alanları seçer (`1` dahil, `0` hariç).\n\n## How to\n\n \n\nSQL’de `WHERE city = 'Ankara'` olan sorgu, MongoDB’de `find` içinde eşdeğer bir JSON filtresi kullanır — CodeLab’de motor Mongo değilse bu örnek yalnızca sözdizimi gösterir.\n\n \n\n \n\nDerin iç içe gömülü dizilerde güncelleme konumu (`arrayFilters`) karmaşıklaşır; çok fazla ilişki için ilişkisel VTYS düşünün.\n\n \n\n## Özet\n\n- Belge modeli esneklik sunar; şema tasarımı yine önemlidir.\n- SQL track’indeki customers/orders örneğini Mongo koleksiyonlarına zihinsel olarak map edin.\n\n \n\n "
     },
     {
+      "track": "mongodb",
+      "slug": "vs-sql",
+      "title": "MongoDB belge modeli vs SQL",
+      "summary": "Koleksiyon, belge ve SQL tablosu karşılaştırması.",
+      "section": "Mongo Giriş",
+      "keywords": [
+        "mongodb",
+        "document",
+        "collection"
+      ],
+      "tags": [
+        "mongodb",
+        "nosql"
+      ],
+      "bodyText": "\n## Giriş\n\nMongoDB satır/kolon yerine **belge** (JSON benzeri) ve **koleksiyon** kullanır.\n\n \n\nTablo ↔ koleksiyon, satır ↔ belge eşlemesi.\n\n \n\n## Anlatım\n\nSQL’de `JOIN` ile normalize tablolar birleşir; Mongo’da gömülü dizi/nesne veya `$lookup` tercih edilebilir.\n\nSorgular `find({ city: \"Ankara\" })` tarzındadır; SQL `WHERE` benzeri filtrelerdir.\n\nBu platformda Mongo motoru yoktur; kavramlar HTML/JSON örnekleriyle gösterilir.\n\n## How to\n\n \n\nGerçek MongoDB için ayrı bir sunucu/cluster gerekir; burada yalnızca model farkları anlatılır.\n\n \n\n## Özet\n\n- Belge modeli ≠ ilişkisel tablo\n- Doğru araç iş yüküne göre seçilir\n\n \n\n \n"
+    },
+    {
       "track": "mysql",
       "slug": "home",
       "title": "MySQL Home",
@@ -366,6 +383,23 @@
       "bodyText": "## Giriş\n\nSQL bir standarttır; MySQL o standardın bir uygulamasıdır ve kendi uzantıları vardır.\n\n \n\nÖğrenecekleriniz: LIMIT, AUTO_INCREMENT fikri ve MySQL’e özgü fonksiyonlara kısa bakış.\n\n \n\n## Anlatım\n\nLIMIT satır sayısını kısıtlar; birçok motor bunu destekler, SQL Server’da TOP benzeri alternatifler vardır.\n\nAUTO_INCREMENT (veya SERIAL benzeri) birincil anahtar üretimini otomatikleştirir.\n\nMySQL DATE fonksiyonları ve `IFNULL` gibi yardımcılar SQLite’tan farklı isimlendirme kullanabilir.\n\n## How to\n\n \n\nCodeLab Try it SQLite kullanır; öğrendiğiniz SELECT/WHERE/JOIN aynı kalır, yalnızca motor özel anahtar kelimeler değişir.\n\n \n\n \n\nStandart SQL öğrenirken MySQL’e özgü `ONLY_FULL_GROUP_BY` gibi sql_mode ayarlarını göz ardı etmeyin; GROUP BY hataları buna bağlı çıkar.\n\n \n\n## Özet\n\n- SQL temeli tüm ilişkisel motorlarda geçerlidir.\n- MySQL izleği üretimde karşılaşacağınız ayrıntılara odaklanır.\n\n \n\n "
     },
     {
+      "track": "mysql",
+      "slug": "vs-sql",
+      "title": "MySQL ve standart SQL farkları",
+      "summary": "AUTO_INCREMENT, LIMIT ve yaygın MySQL özgü noktalar.",
+      "section": "MySQL Giriş",
+      "keywords": [
+        "mysql",
+        "auto_increment",
+        "limit"
+      ],
+      "tags": [
+        "mysql",
+        "sql"
+      ],
+      "bodyText": "\n## Giriş\n\nMySQL çoğu standart SQL’i destekler; bazı sözdizimleri ve varsayılanlar farklıdır.\n\n \n\nAUTO_INCREMENT, LIMIT ve tip farklarına kısa bakış.\n\n \n\n## Anlatım\n\nKimlik kolonları için MySQL’de sıkça `AUTO_INCREMENT` kullanılır (Postgres’te `SERIAL` / `IDENTITY`).\n\nSayfalama için `LIMIT n` (ve isteğe bağlı `OFFSET`) yaygındır.\n\nString karşılaştırma varsayılanları sıralama (collation) ayarına bağlıdır.\n\n## How to\n\n \n\nPlayground’daki SQLite motoru MySQL değildir; kavramları öğrenmek için örnekler basitleştirilmiştir.\n\n \n\n## Özet\n\n- MySQL ≈ SQL + ürün özgü uzantılar\n- Üretimde hedef motorun dokümantasyonunu doğrulayın\n\n \n\n \n"
+    },
+    {
       "track": "postgresql",
       "slug": "home",
       "title": "PostgreSQL Home",
@@ -395,6 +429,23 @@
         "postgresql"
       ],
       "bodyText": "## Giriş\n\nPostgreSQL modern SQL özelliklerinin çoğunu destekler; RETURNING ve zengin tip sistemi öne çıkar.\n\n \n\nÖğrenecekleriniz: RETURNING, BOOLEAN/NUMERIC tipleri ve JSONB kavramına giriş.\n\n \n\n## Anlatım\n\nRETURNING INSERT/UPDATE sonrası yeni satırı tek sorguda geri verir; uygulama için ek SELECT azaltır.\n\nSERIAL veya IDENTITY sütunları otomatik artan anahtar üretir.\n\nJSONB, JSON veriyi ikili formatta saklar; `->` operatörü ile alan çıkarımı yapılır.\n\n## How to\n\n \n\nTry it sqlite tabanlıdır; RETURNING SQLite 3.35+ ile desteklenir. Eski sql.js sürümünde çalışmazsa aynı mantığı PostgreSQL Gerçek modda deneyin.\n\n \n\n \n\nTEXT ile VARCHAR seçimini gereksiz karmaşıklaştırmayın; PostgreSQL’de TEXT yaygın ve performanslıdır.\n\n \n\n## Özet\n\n- PostgreSQL standart SQL’i genişletir, kısıtlamaz.\n- İleri derslerde indeks, transaction ve pencere fonksiyonları aynı sözdizimiyle çalışır.\n\n \n\n "
+    },
+    {
+      "track": "postgresql",
+      "slug": "vs-sql",
+      "title": "PostgreSQL ve standart SQL farkları",
+      "summary": "RETURNING, JSONB ve tip sistemi ipuçları.",
+      "section": "PostgreSQL Giriş",
+      "keywords": [
+        "postgres",
+        "returning",
+        "jsonb"
+      ],
+      "tags": [
+        "postgresql",
+        "sql"
+      ],
+      "bodyText": "\n## Giriş\n\nPostgreSQL güçlü tip sistemi ve uzantılarıyla tanınır; CodeLab’de “Gerçek” motor budur.\n\n \n\n`RETURNING`, JSONB ve motor seçimi nedenleri.\n\n \n\n## Anlatım\n\n`INSERT ... RETURNING *` ile eklenen satırı tek turda alabilirsiniz (SQLite sınırlı destekler).\n\nJSONB ile yarı yapılandırılmış veri saklanır; ilişkisel modelin yanında esneklik sağlar.\n\nCodeLab PostgreSQL sandbox’ı şema izolasyonu ve timeout ile öğretim için sertleştirilmiştir.\n\n## How to\n\n \n\nDerslerde önce SQLite ile hızlı deneyin; Postgres özgü sözdizimi için playground’da Gerçek motoru seçin.\n\n \n\n## Özet\n\n- Postgres = standart SQL + güçlü tipler/uzantılar\n- Sandbox güvenlik kuralları (allowlist) geçerlidir\n\n \n\n \n"
     },
     {
       "track": "sql",

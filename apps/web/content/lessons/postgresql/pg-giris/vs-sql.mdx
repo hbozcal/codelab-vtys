@@ -1,0 +1,56 @@
+---
+title: "PostgreSQL ve standart SQL farkları"
+track: postgresql
+slug: vs-sql
+order: 2
+section: "PostgreSQL Giriş"
+summary: "RETURNING, JSONB ve tip sistemi ipuçları."
+duration: 8
+tags: ["postgresql", "sql"]
+keywords: ["postgres", "returning", "jsonb"]
+related: ["intro"]
+quiz: null
+exercise: null
+tryIt:
+  lang: sql
+  code: |
+    SELECT id, name FROM customers WHERE name LIKE 'A%';
+  seedSql: |
+    CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT);
+    INSERT INTO customers VALUES (1,'Ali'),(2,'Ayşe'),(3,'Can');
+---
+
+## Giriş
+
+PostgreSQL güçlü tip sistemi ve uzantılarıyla tanınır; CodeLab’de “Gerçek” motor budur.
+
+<GreenBox title="Bu derste">
+
+`RETURNING`, JSONB ve motor seçimi nedenleri.
+
+</GreenBox>
+
+## Anlatım
+
+`INSERT ... RETURNING *` ile eklenen satırı tek turda alabilirsiniz (SQLite sınırlı destekler).
+
+JSONB ile yarı yapılandırılmış veri saklanır; ilişkisel modelin yanında esneklik sağlar.
+
+CodeLab PostgreSQL sandbox’ı şema izolasyonu ve timeout ile öğretim için sertleştirilmiştir.
+
+## How to
+
+<Note title="Motor seçimi">
+
+Derslerde önce SQLite ile hızlı deneyin; Postgres özgü sözdizimi için playground’da Gerçek motoru seçin.
+
+</Note>
+
+## Özet
+
+- Postgres = standart SQL + güçlü tipler/uzantılar
+- Sandbox güvenlik kuralları (allowlist) geçerlidir
+
+<Quiz />
+
+<Exercise />

@@ -1,0 +1,57 @@
+---
+title: "MongoDB belge modeli vs SQL"
+track: mongodb
+slug: vs-sql
+order: 2
+section: "Mongo Giriş"
+summary: "Koleksiyon, belge ve SQL tablosu karşılaştırması."
+duration: 8
+tags: ["mongodb", "nosql"]
+keywords: ["mongodb", "document", "collection"]
+related: ["intro"]
+quiz: null
+exercise: null
+tryIt:
+  lang: html
+  code: |
+    <pre id="out"></pre>
+    <script>
+    const doc = { _id: 1, name: "Ali", city: "Ankara", tags: ["vip"] };
+    document.getElementById('out').textContent = JSON.stringify(doc, null, 2);
+    </script>
+---
+
+## Giriş
+
+MongoDB satır/kolon yerine **belge** (JSON benzeri) ve **koleksiyon** kullanır.
+
+<GreenBox title="Bu derste">
+
+Tablo ↔ koleksiyon, satır ↔ belge eşlemesi.
+
+</GreenBox>
+
+## Anlatım
+
+SQL’de `JOIN` ile normalize tablolar birleşir; Mongo’da gömülü dizi/nesne veya `$lookup` tercih edilebilir.
+
+Sorgular `find({ city: "Ankara" })` tarzındadır; SQL `WHERE` benzeri filtrelerdir.
+
+Bu platformda Mongo motoru yoktur; kavramlar HTML/JSON örnekleriyle gösterilir.
+
+## How to
+
+<Warning title="Kapsam">
+
+Gerçek MongoDB için ayrı bir sunucu/cluster gerekir; burada yalnızca model farkları anlatılır.
+
+</Warning>
+
+## Özet
+
+- Belge modeli ≠ ilişkisel tablo
+- Doğru araç iş yüküne göre seçilir
+
+<Quiz />
+
+<Exercise />
