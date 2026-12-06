@@ -1,18 +1,23 @@
 import { NextResponse } from "next/server";
 import { cleanupExpiredSandboxes } from "@/lib/db/sandbox";
 import { captureException } from "@/lib/observability/sentry";
+import { getConfig } from "@/lib/config";
+import { assertCronAuthorized } from "@/lib/security/cron-auth";
 
 /**
  * TTL temizlik ucu.
- * Varsayım: cron/GitHub Actions bu endpoint'i CRON_SECRET ile çağırır.
+ * CRON_SECRET zorunlu (prod) veya ALLOW_INSECURE_CRON=true (yalnızca local/test).
  */
 export async function POST(req: Request) {
-  const secret = process.env.CRON_SECRET;
-  if (secret) {
-    const auth = req.headers.get("authorization");
-    if (auth !== `Bearer ${secret}`) {
-      return NextResponse.json({ error: "Yetkisiz" }, { status: 401 });
-    }
+  const cfg = getConfig();
+  const auth = assertCronAuthorized({
+    authorizationHeader: req.headers.get("authorization"),
+    cronSecret: process.env.CRON_SECRET,
+    nodeEnv: cfg.NODE_ENV,
+    allowInsecureCron: process.env.ALLOW_INSECURE_CRON === "true",
+  });
+  if (!auth.ok) {
+    return NextResponse.json({ error: auth.error }, { status: auth.status });
   }
 
   try {
