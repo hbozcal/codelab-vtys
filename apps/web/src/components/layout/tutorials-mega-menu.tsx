@@ -3,11 +3,13 @@
 import { useEffect, useId, useRef, useState } from "react";
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { megaMenuCategories } from "@/lib/catalog/navigation";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 
 export function TutorialsMegaMenu() {
+  const t = useTranslations("nav");
   const [open, setOpen] = useState(false);
   const btnId = useId();
   const panelId = useId();
@@ -44,7 +46,7 @@ export function TutorialsMegaMenu() {
         aria-controls={panelId}
         onClick={() => setOpen((v) => !v)}
       >
-        Tutorials
+        {t("tutorials")}
         <ChevronDown className="h-3.5 w-3.5" aria-hidden />
       </button>
       {open ? (
@@ -73,7 +75,7 @@ export function TutorialsMegaMenu() {
                         <span>{topic.label}</span>
                         {!topic.available ? (
                           <Badge variant="secondary" className="text-[10px]">
-                            Yakında
+                            {t("comingSoon")}
                           </Badge>
                         ) : null}
                       </Link>

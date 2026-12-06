@@ -1,0 +1,81 @@
+{
+  "nav": {
+    "brand": "CodeLab VTYS",
+    "brandAria": "CodeLab VTYS ana sayfa",
+    "mainAria": "Ana menü",
+    "tutorials": "Dersler",
+    "references": "Referanslar",
+    "exercises": "Alıştırmalar",
+    "certificates": "Sertifikalar",
+    "spaces": "Spaces",
+    "dbLab": "DB Lab",
+    "signIn": "Giriş yap",
+    "signUp": "Kayıt ol",
+    "upgrade": "Upgrade",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "mobileMenu": "Mobil menü",
+    "comingSoon": "Yakında"
+  },
+  "footer": {
+    "tagline": "W3Schools benzeri öğrenme + VTYS otomatik veritabanı laboratuvarı.",
+    "learn": "Öğren",
+    "platform": "Platform",
+    "policies": "Politikalar",
+    "privacy": "Gizlilik",
+    "terms": "Kullanım şartları",
+    "cookies": "Çerezler",
+    "language": "Dil",
+    "languageAria": "Dil seçici",
+    "localeTr": "Türkçe",
+    "localeEn": "English"
+  },
+  "theme": {
+    "toLight": "Açık temaya geç",
+    "toDark": "Koyu temaya geç"
+  },
+  "home": {
+    "eyebrow": "CodeLab VTYS",
+    "title": "Kodlamayı öğren",
+    "subtitle": "Ücretsiz tutorial'lar, örnekler ve referanslar.",
+    "subtitleBold": "Kayıt zorunlu değil, hemen öğrenmeye başla.",
+    "feature1": "Konu anlatımı (HTML, CSS, JS, SQL)",
+    "feature2": "Örnek kod blokları",
+    "feature3": "Try-it: tarayıcıda anında test",
+    "feature4": "SQL Hızlı (SQLite) + Gerçek (PostgreSQL)",
+    "feature5": "DB Lab: alan adedinden otomatik şema",
+    "feature6": "WCAG 2.2 AA odaklı arayüz",
+    "ctaSql": "SQL öğrenmeye başla »",
+    "ctaDbLab": "DB Lab aç",
+    "progressAside": "Öğrenme durumu özeti",
+    "activeTracks": "Aktif track'ler",
+    "openTrack": "Aç »",
+    "ctaExercises": "Alıştırmalara git",
+    "whyTitle": "Neden CodeLab?",
+    "whyBody": "W3Schools benzeri navigasyon ve pedagoji; VTYS dersleri için hibrit SQL motoru ve otomatik veritabanı üretimi ile birleştirildi. Material 3 token'ları ve WCAG odak halkaları arayüzde uygulanır."
+  },
+  "common": {
+    "run": "Çalıştır",
+    "save": "Kaydet",
+    "continue": "Devam",
+    "home": "Ana sayfa",
+    "next": "Sonraki",
+    "previous": "Önceki"
+  },
+  "aiTutor": {
+    "open": "AI öğretmen",
+    "close": "Paneli kapat",
+    "title": "AI öğretmen",
+    "placeholder": "Kod veya ders hakkında sor…",
+    "send": "Gönder",
+    "hint": "Yalnızca ders ve kod konularında yardımcı olur.",
+    "thinking": "Yanıt hazırlanıyor…"
+  },
+  "certificates": {
+    "title": "Sertifikalar",
+    "description": "Track sınavını geçerek doğrulanabilir sertifika alın.",
+    "takeExam": "Sınava gir",
+    "verify": "Doğrula",
+    "passScore": "Geçmek için en az %80 gerekir."
+  }
+}

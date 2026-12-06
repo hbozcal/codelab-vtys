@@ -1,0 +1,81 @@
+{
+  "nav": {
+    "brand": "CodeLab VTYS",
+    "brandAria": "CodeLab VTYS home",
+    "mainAria": "Main menu",
+    "tutorials": "Tutorials",
+    "references": "References",
+    "exercises": "Exercises",
+    "certificates": "Certificates",
+    "spaces": "Spaces",
+    "dbLab": "DB Lab",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "upgrade": "Upgrade",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mobileMenu": "Mobile menu",
+    "comingSoon": "Soon"
+  },
+  "footer": {
+    "tagline": "W3Schools-style learning + automated database lab for DBMS courses.",
+    "learn": "Learn",
+    "platform": "Platform",
+    "policies": "Policies",
+    "privacy": "Privacy",
+    "terms": "Terms of use",
+    "cookies": "Cookies",
+    "language": "Language",
+    "languageAria": "Language selector",
+    "localeTr": "Türkçe",
+    "localeEn": "English"
+  },
+  "theme": {
+    "toLight": "Switch to light theme",
+    "toDark": "Switch to dark theme"
+  },
+  "home": {
+    "eyebrow": "CodeLab VTYS",
+    "title": "Learn to Code",
+    "subtitle": "Free tutorials, examples, and references.",
+    "subtitleBold": "No sign-up required — start learning now.",
+    "feature1": "Lessons (HTML, CSS, JS, SQL)",
+    "feature2": "Example code blocks",
+    "feature3": "Try-it: run instantly in the browser",
+    "feature4": "SQL Quick (SQLite) + Live (PostgreSQL)",
+    "feature5": "DB Lab: schema from field counts",
+    "feature6": "WCAG 2.2 AA focused UI",
+    "ctaSql": "Start learning SQL »",
+    "ctaDbLab": "Open DB Lab",
+    "progressAside": "Learning progress summary",
+    "activeTracks": "Active tracks",
+    "openTrack": "Open »",
+    "ctaExercises": "Go to exercises",
+    "whyTitle": "Why CodeLab?",
+    "whyBody": "W3Schools-like navigation and pedagogy, combined with a hybrid SQL engine and automated database generation for database courses. Material 3 tokens and WCAG focus rings are built into the UI."
+  },
+  "common": {
+    "run": "Run",
+    "save": "Save",
+    "continue": "Continue",
+    "home": "Home",
+    "next": "Next",
+    "previous": "Previous"
+  },
+  "aiTutor": {
+    "open": "AI tutor",
+    "close": "Close panel",
+    "title": "AI tutor",
+    "placeholder": "Ask about code or this lesson…",
+    "send": "Send",
+    "hint": "Helps only with lessons and coding.",
+    "thinking": "Preparing reply…"
+  },
+  "certificates": {
+    "title": "Certificates",
+    "description": "Pass a track exam to earn a verifiable certificate.",
+    "takeExam": "Take exam",
+    "verify": "Verify",
+    "passScore": "You need at least 80% to pass."
+  }
+}

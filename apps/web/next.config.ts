@@ -1,4 +1,7 @@
 import type { NextConfig } from "next";
+import createNextIntlPlugin from "next-intl/plugin";
+
+const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
 const contentSecurityPolicy = [
   "default-src 'self'",
@@ -31,10 +34,26 @@ const signInPublicFlag =
   process.env.NEXT_PUBLIC_FF_SIGNIN ??
   (process.env.AUTH_SECRET?.trim() ? "true" : undefined);
 
+const publicEnv: Record<string, string> = {};
+if (signInPublicFlag !== undefined) {
+  publicEnv.NEXT_PUBLIC_FF_SIGNIN = signInPublicFlag;
+}
+if (process.env.NODE_ENV === "development") {
+  if (process.env.NEXT_PUBLIC_FF_AI_TUTOR === undefined) {
+    publicEnv.NEXT_PUBLIC_FF_AI_TUTOR = "true";
+  }
+  if (process.env.NEXT_PUBLIC_FF_CERTIFICATES === undefined) {
+    publicEnv.NEXT_PUBLIC_FF_CERTIFICATES = "true";
+  }
+}
+
 const nextConfig: NextConfig = {
-  ...(signInPublicFlag !== undefined
-    ? { env: { NEXT_PUBLIC_FF_SIGNIN: signInPublicFlag } }
-    : {}),
+  transpilePackages: [
+    "@codelab/db",
+    "@codelab/content-utils",
+    "@codelab/ui-tokens",
+  ],
+  ...(Object.keys(publicEnv).length > 0 ? { env: publicEnv } : {}),
   async headers() {
     return [
       {
@@ -57,4 +76,4 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+export default withNextIntl(nextConfig);

@@ -1,41 +1,46 @@
 import Link from "next/link";
+import { getTranslations } from "next-intl/server";
+import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { featureFlags } from "@/lib/feature-flags";
 
-const platformLinks = [
-  { href: "/exercises", label: "Exercises" },
-  { href: "/references", label: "References" },
-  ...(featureFlags.certificates
-    ? [{ href: "/certificates", label: "Certificates" as const }]
-    : []),
-  ...(featureFlags.spaces ? [{ href: "/spaces", label: "Spaces" as const }] : []),
-];
+export async function SiteFooter() {
+  const t = await getTranslations("footer");
+  const tNav = await getTranslations("nav");
 
-const cols = [
-  {
-    title: "Öğren",
-    links: [
-      { href: "/tutorials/html", label: "HTML" },
-      { href: "/tutorials/css", label: "CSS" },
-      { href: "/tutorials/javascript", label: "JavaScript" },
-      { href: "/tutorials/sql", label: "SQL" },
-      { href: "/db-lab", label: "DB Lab" },
-    ],
-  },
-  {
-    title: "Platform",
-    links: platformLinks,
-  },
-  {
-    title: "Politikalar",
-    links: [
-      { href: "/legal/privacy", label: "Gizlilik" },
-      { href: "/legal/terms", label: "Kullanım şartları" },
-      { href: "/legal/cookies", label: "Çerezler" },
-    ],
-  },
-];
+  const platformLinks = [
+    { href: "/exercises", label: tNav("exercises") },
+    { href: "/references", label: tNav("references") },
+    ...(featureFlags.certificates
+      ? [{ href: "/certificates", label: tNav("certificates") as string }]
+      : []),
+    ...(featureFlags.spaces ? [{ href: "/spaces", label: tNav("spaces") as string }] : []),
+  ];
 
-export function SiteFooter() {
+  const cols = [
+    {
+      title: t("learn"),
+      links: [
+        { href: "/tutorials/html", label: "HTML" },
+        { href: "/tutorials/css", label: "CSS" },
+        { href: "/tutorials/javascript", label: "JavaScript" },
+        { href: "/tutorials/sql", label: "SQL" },
+        { href: "/db-lab", label: tNav("dbLab") },
+      ],
+    },
+    {
+      title: t("platform"),
+      links: platformLinks,
+    },
+    {
+      title: t("policies"),
+      links: [
+        { href: "/legal/privacy", label: t("privacy") },
+        { href: "/legal/terms", label: t("terms") },
+        { href: "/legal/cookies", label: t("cookies") },
+      ],
+    },
+  ];
+
   return (
     <footer
       data-testid="site-footer"
@@ -43,9 +48,9 @@ export function SiteFooter() {
     >
       <div className="mx-auto grid max-w-[1600px] gap-8 px-4 py-10 sm:grid-cols-2 lg:grid-cols-4">
         <div>
-          <p className="text-lg font-bold text-[var(--md-sys-color-primary)]">CodeLab VTYS</p>
+          <p className="text-lg font-bold text-[var(--md-sys-color-primary)]">{tNav("brand")}</p>
           <p className="mt-2 text-sm text-[var(--md-sys-color-on-surface-variant)]">
-            W3Schools benzeri öğrenme + VTYS otomatik veritabanı laboratuvarı.
+            {t("tagline")}
           </p>
           <div className="mt-4 flex flex-wrap gap-3 text-sm">
             <a
@@ -89,18 +94,7 @@ export function SiteFooter() {
       <div className="border-t border-[var(--md-sys-color-outline)] px-4 py-4">
         <div className="mx-auto flex max-w-[1600px] flex-wrap items-center justify-between gap-3 text-xs text-[var(--md-sys-color-on-surface-variant)]">
           <p>© {new Date().getFullYear()} CodeLab VTYS</p>
-          <label className="inline-flex items-center gap-2">
-            <span>Dil</span>
-            <select
-              className="rounded border border-[var(--md-sys-color-outline)] bg-[var(--md-sys-color-surface-container)] px-2 py-1 text-[var(--md-sys-color-on-surface)]"
-              defaultValue="tr"
-              aria-label="Dil seçici"
-              disabled
-            >
-              <option value="tr">Türkçe</option>
-              <option value="en">English (yakında)</option>
-            </select>
-          </label>
+          <LanguageSwitcher />
         </div>
       </div>
     </footer>
