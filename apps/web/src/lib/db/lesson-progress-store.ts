@@ -1,6 +1,6 @@
 import { and, desc, eq } from "drizzle-orm";
 import { db } from "./client";
-import { lessonProgress } from "./schema-lesson-progress";
+import { lessonProgress } from "@codelab/db";
 
 export type ProgressRow = {
   track: string;

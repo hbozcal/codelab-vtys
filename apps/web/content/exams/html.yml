@@ -1,0 +1,43 @@
+title: HTML Sertifika Sınavı
+passPercent: 80
+questions:
+  - id: h1
+    prompt: HTML belgesinin kök elemanı hangisidir?
+    options:
+      - { id: a, text: "<html>" }
+      - { id: b, text: "<body>" }
+      - { id: c, text: "<head>" }
+      - { id: d, text: "<root>" }
+    correct: a
+  - id: h2
+    prompt: Başlık seviyesi 1 için hangi etiket kullanılır?
+    options:
+      - { id: a, text: "<h1>" }
+      - { id: b, text: "<title>" }
+      - { id: c, text: "<header>" }
+      - { id: d, text: "<p>" }
+    correct: a
+  - id: h3
+    prompt: Köprü (hyperlink) oluşturmak için hangi etiket kullanılır?
+    options:
+      - { id: a, text: "<link>" }
+      - { id: b, text: "<a>" }
+      - { id: c, text: "<href>" }
+      - { id: d, text: "<url>" }
+    correct: b
+  - id: h4
+    prompt: Görsel eklemek için doğru etiket hangisidir?
+    options:
+      - { id: a, text: "<picture>" }
+      - { id: b, text: "<img>" }
+      - { id: c, text: "<image>" }
+      - { id: d, text: "<svg-only>" }
+    correct: b
+  - id: h5
+    prompt: Meta charset genelde nerede tanımlanır?
+    options:
+      - { id: a, text: "<body> içinde" }
+      - { id: b, text: "<footer> içinde" }
+      - { id: c, text: "<head> içinde" }
+      - { id: d, text: "<main> içinde" }
+    correct: c

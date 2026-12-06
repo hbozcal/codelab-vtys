@@ -1,0 +1,43 @@
+title: SQL Sertifika Sınavı
+passPercent: 80
+questions:
+  - id: s1
+    prompt: Tablodan veri okumak için hangi komut kullanılır?
+    options:
+      - { id: a, text: INSERT }
+      - { id: b, text: SELECT }
+      - { id: c, text: DELETE }
+      - { id: d, text: ALTER }
+    correct: b
+  - id: s2
+    prompt: WHERE ifadesinin amacı nedir?
+    options:
+      - { id: a, text: Sütun eklemek }
+      - { id: b, text: Satırları filtrelemek }
+      - { id: c, text: Tabloyu yeniden adlandırmak }
+      - { id: d, text: İndeks oluşturmak }
+    correct: b
+  - id: s3
+    prompt: PRIMARY KEY ne sağlar?
+    options:
+      - { id: a, text: Otomatik artan her zaman float değer }
+      - { id: b, text: Satırı benzersiz tanımlayan anahtar }
+      - { id: c, text: Yalnızca görünüm oluşturur }
+      - { id: d, text: JOIN zorunluluğu }
+    correct: b
+  - id: s4
+    prompt: İki tabloyu birleştirmek için hangi anahtar kelime kullanılır?
+    options:
+      - { id: a, text: UNION }
+      - { id: b, text: JOIN }
+      - { id: c, text: GROUP }
+      - { id: d, text: MERGE }
+    correct: b
+  - id: s5
+    prompt: COUNT(*) ne döndürür?
+    options:
+      - { id: a, text: Sütun adlarının listesi }
+      - { id: b, text: Satır sayısı }
+      - { id: c, text: Tablo adı }
+      - { id: d, text: Şema dosyası }
+    correct: b

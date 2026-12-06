@@ -1,0 +1,43 @@
+title: CSS Sertifika Sınavı
+passPercent: 80
+questions:
+  - id: c1
+    prompt: Bir öğenin metin rengini değiştirmek için hangi özellik kullanılır?
+    options:
+      - { id: a, text: "background-color" }
+      - { id: b, text: "color" }
+      - { id: c, text: "font-style" }
+      - { id: d, text: "border-color" }
+    correct: b
+  - id: c2
+    prompt: Flex düzeninde ana eksen hizalaması hangi özellikle yapılır?
+    options:
+      - { id: a, text: "align-items" }
+      - { id: b, text: "justify-content" }
+      - { id: c, text: "flex-wrap" }
+      - { id: d, text: "order" }
+    correct: b
+  - id: c3
+    prompt: "display: none;" ne yapar?
+    options:
+      - { id: a, text: Öğeyi şeffaf yapar }
+      - { id: b, text: Öğeyi akıştan tamamen kaldırır }
+      - { id: c, text: Yalnızca yazı tipini gizler }
+      - { id: d, text: Kenarlık ekler }
+    correct: b
+  - id: c4
+    prompt: Sınıf seçicisi nasıl yazılır?
+    options:
+      - { id: a, text: "#sinif" }
+      - { id: b, text: ".sinif" }
+      - { id: c, text: "*sinif" }
+      - { id: d, text: "@sinif" }
+    correct: b
+  - id: c5
+    prompt: Kutunun toplam genişliğine padding dahil edilsin istenirse hangi box-sizing kullanılır?
+    options:
+      - { id: a, text: content-box }
+      - { id: b, text: border-box }
+      - { id: c, text: padding-box }
+      - { id: d, text: margin-box }
+    correct: b

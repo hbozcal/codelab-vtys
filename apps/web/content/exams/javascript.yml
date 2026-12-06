@@ -1,0 +1,43 @@
+title: JavaScript Sertifika Sınavı
+passPercent: 80
+questions:
+  - id: j1
+    prompt: Değişkeni yeniden atanamayan şekilde tanımlamak için hangi anahtar kelime kullanılır?
+    options:
+      - { id: a, text: var }
+      - { id: b, text: let }
+      - { id: c, text: const }
+      - { id: d, text: static }
+    correct: c
+  - id: j2
+    prompt: "typeof [] ifadesinin sonucu nedir?"
+    options:
+      - { id: a, text: "'array'" }
+      - { id: b, text: "'object'" }
+      - { id: c, text: "'list'" }
+      - { id: d, text: "'undefined'" }
+    correct: b
+  - id: j3
+    prompt: Ok fonksiyonu sözdizimi hangisidir?
+    options:
+      - { id: a, text: "function => {}" }
+      - { id: b, text: "() -> {}" }
+      - { id: c, text: "() => {}" }
+      - { id: d, text: "=> () {}" }
+    correct: c
+  - id: j4
+    prompt: Dizi sonuna eleman eklemek için hangi yöntem kullanılır?
+    options:
+      - { id: a, text: push() }
+      - { id: b, text: pop() }
+      - { id: c, text: shift() }
+      - { id: d, text: slice() }
+    correct: a
+  - id: j5
+    prompt: Kesin eşitlik operatörü hangisidir?
+    options:
+      - { id: a, text: "==" }
+      - { id: b, text: "===" }
+      - { id: c, text: "=" }
+      - { id: d, text: "<=>" }
+    correct: b
