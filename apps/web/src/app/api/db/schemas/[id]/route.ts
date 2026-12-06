@@ -10,7 +10,7 @@ export async function GET(
   if (!/^[0-9a-f-]{36}$/i.test(id)) {
     return NextResponse.json({ error: "Geçersiz şema id." }, { status: 400 });
   }
-  const stored = loadSchema(id);
+  const stored = await loadSchema(id);
   if (!stored) {
     return NextResponse.json({ error: "Şema bulunamadı." }, { status: 404 });
   }

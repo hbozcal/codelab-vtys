@@ -8,14 +8,14 @@ type Props = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
-  const stored = isValidSnippetId(id) ? loadSnippet(id) : null;
+  const stored = isValidSnippetId(id) ? await loadSnippet(id) : null;
   return { title: stored?.title ?? `Snippet ${id}` };
 }
 
 export default async function TryItSnippetPage({ params }: Props) {
   const { id } = await params;
   if (!isValidSnippetId(id)) notFound();
-  const stored = loadSnippet(id);
+  const stored = await loadSnippet(id);
   if (!stored) notFound();
 
   const sources = { html: stored.html, css: stored.css, js: stored.js };

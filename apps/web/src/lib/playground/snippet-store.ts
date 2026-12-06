@@ -1,40 +1,82 @@
 /**
- * Paylaşılabilir kod parçacığı — dosya tabanlı (.data/snippets).
+ * Paylaşılabilir kod parçacığı — Postgres (Drizzle); development'ta DB yoksa bellek Map.
  */
-import fs from "node:fs";
-import path from "node:path";
 import { randomBytes } from "node:crypto";
+import { eq } from "drizzle-orm";
+import { db } from "@/lib/db/client";
+import { snippets } from "@/lib/db/schema";
+import { shouldUsePostgresStore } from "@/lib/db/postgres-availability";
 import type { StoredSnippet } from "./types";
 import { isValidSnippetId } from "./snippet-id";
 
-const ROOT = path.join(process.cwd(), ".data", "snippets");
+const memory = new Map<string, StoredSnippet>();
 
-function ensureDir() {
-  fs.mkdirSync(ROOT, { recursive: true });
+function rowToStored(row: typeof snippets.$inferSelect): StoredSnippet {
+  return {
+    id: row.id,
+    title: row.title ?? undefined,
+    html: row.html,
+    css: row.css,
+    js: row.js,
+    readOnly: row.readOnly ?? undefined,
+    createdAt: row.createdAt.toISOString(),
+  };
 }
 
-export function generateShortSnippetId(): string {
+async function snippetIdTaken(id: string): Promise<boolean> {
+  if (await shouldUsePostgresStore()) {
+    const [row] = await db
+      .select({ id: snippets.id })
+      .from(snippets)
+      .where(eq(snippets.id, id))
+      .limit(1);
+    return Boolean(row);
+  }
+  return memory.has(id);
+}
+
+export async function generateShortSnippetId(): Promise<string> {
   for (let i = 0; i < 8; i++) {
-    const id = randomBytes(5).toString("base64url").replace(/[^a-zA-Z0-9]/g, "");
-    const candidate = (id + "codelab").slice(0, 10);
-    if (isValidSnippetId(candidate) && !fs.existsSync(path.join(ROOT, `${candidate}.json`))) {
+    const raw = randomBytes(5).toString("base64url").replace(/[^a-zA-Z0-9]/g, "");
+    const candidate = (raw + "codelab").slice(0, 10);
+    if (isValidSnippetId(candidate) && !(await snippetIdTaken(candidate))) {
       return candidate;
     }
   }
-  const fallback = randomBytes(6).toString("hex").slice(0, 10);
-  return fallback;
+  return randomBytes(6).toString("hex").slice(0, 10);
 }
 
-export function saveSnippet(input: {
+export async function saveSnippet(input: {
   title?: string;
   html: string;
   css: string;
   js: string;
   readOnly?: boolean;
   id?: string;
-}): StoredSnippet {
-  ensureDir();
-  const id = input.id && isValidSnippetId(input.id) ? input.id : generateShortSnippetId();
+}): Promise<StoredSnippet> {
+  const id =
+    input.id && isValidSnippetId(input.id)
+      ? input.id
+      : await generateShortSnippetId();
+  const now = new Date();
+
+  if (await shouldUsePostgresStore()) {
+    const [row] = await db
+      .insert(snippets)
+      .values({
+        id,
+        title: input.title,
+        html: input.html,
+        css: input.css,
+        js: input.js,
+        readOnly: input.readOnly,
+        createdAt: now,
+        updatedAt: now,
+      })
+      .returning();
+    return rowToStored(row);
+  }
+
   const record: StoredSnippet = {
     id,
     title: input.title,
@@ -42,15 +84,22 @@ export function saveSnippet(input: {
     css: input.css,
     js: input.js,
     readOnly: input.readOnly,
-    createdAt: new Date().toISOString(),
+    createdAt: now.toISOString(),
   };
-  fs.writeFileSync(path.join(ROOT, `${id}.json`), JSON.stringify(record, null, 2), "utf8");
+  memory.set(id, record);
   return record;
 }
 
-export function loadSnippet(id: string): StoredSnippet | null {
+export async function loadSnippet(id: string): Promise<StoredSnippet | null> {
   if (!isValidSnippetId(id)) return null;
-  const file = path.join(ROOT, `${id}.json`);
-  if (!fs.existsSync(file)) return null;
-  return JSON.parse(fs.readFileSync(file, "utf8")) as StoredSnippet;
+
+  if (await shouldUsePostgresStore()) {
+    const [row] = await db
+      .select()
+      .from(snippets)
+      .where(eq(snippets.id, id))
+      .limit(1);
+    return row ? rowToStored(row) : null;
+  }
+  return memory.get(id) ?? null;
 }

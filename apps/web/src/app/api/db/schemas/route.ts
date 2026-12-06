@@ -36,7 +36,7 @@ export async function POST(req: Request) {
     }
 
     const graph = graphFromSql(parsed.data.script);
-    const stored = saveSchema({
+    const stored = await saveSchema({
       title: parsed.data.title,
       script: parsed.data.script,
       tables: graph.tables,

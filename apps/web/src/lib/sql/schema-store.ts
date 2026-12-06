@@ -1,9 +1,11 @@
 /**
- * Paylaşılabilir şema depolama — dosya tabanlı (Postgres zorunlu değil).
+ * Paylaşılabilir şema depolama — Postgres (Drizzle); development'ta DB yoksa bellek Map.
  */
-import fs from "node:fs";
-import path from "node:path";
 import { randomUUID } from "node:crypto";
+import { eq } from "drizzle-orm";
+import { db } from "@/lib/db/client";
+import { generatedSchemas } from "@/lib/db/schema";
+import { shouldUsePostgresStore } from "@/lib/db/postgres-availability";
 import type { SchemaTable } from "./schema-graph";
 
 export type StoredSchema = {
@@ -15,35 +17,64 @@ export type StoredSchema = {
   createdAt: string;
 };
 
-const ROOT = path.join(process.cwd(), ".data", "schemas");
+const memory = new Map<string, StoredSchema>();
 
-function ensureDir() {
-  fs.mkdirSync(ROOT, { recursive: true });
+function rowToStored(row: typeof generatedSchemas.$inferSelect): StoredSchema {
+  return {
+    id: row.id,
+    title: row.title,
+    script: row.script,
+    tables: row.tables,
+    preview: row.preview ?? undefined,
+    createdAt: row.createdAt.toISOString(),
+  };
 }
 
-export function saveSchema(input: {
+export async function saveSchema(input: {
   title: string;
   script: string;
   tables: SchemaTable[];
   preview?: Record<string, unknown>[];
   id?: string;
-}): StoredSchema {
-  ensureDir();
+}): Promise<StoredSchema> {
   const id = input.id ?? randomUUID();
+  const createdAt = new Date();
+
+  if (await shouldUsePostgresStore()) {
+    const [row] = await db
+      .insert(generatedSchemas)
+      .values({
+        id,
+        title: input.title,
+        script: input.script,
+        tables: input.tables,
+        preview: input.preview,
+        createdAt,
+      })
+      .returning();
+    return rowToStored(row);
+  }
+
   const record: StoredSchema = {
     id,
     title: input.title,
     script: input.script,
     tables: input.tables,
     preview: input.preview,
-    createdAt: new Date().toISOString(),
+    createdAt: createdAt.toISOString(),
   };
-  fs.writeFileSync(path.join(ROOT, `${id}.json`), JSON.stringify(record, null, 2), "utf8");
+  memory.set(id, record);
   return record;
 }
 
-export function loadSchema(id: string): StoredSchema | null {
-  const file = path.join(ROOT, `${id}.json`);
-  if (!fs.existsSync(file)) return null;
-  return JSON.parse(fs.readFileSync(file, "utf8")) as StoredSchema;
+export async function loadSchema(id: string): Promise<StoredSchema | null> {
+  if (await shouldUsePostgresStore()) {
+    const [row] = await db
+      .select()
+      .from(generatedSchemas)
+      .where(eq(generatedSchemas.id, id))
+      .limit(1);
+    return row ? rowToStored(row) : null;
+  }
+  return memory.get(id) ?? null;
 }

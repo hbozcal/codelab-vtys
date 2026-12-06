@@ -28,7 +28,7 @@ export default async function TryItPage({
   let title: string | undefined;
 
   if (sp.s) {
-    const stored = loadSnippet(sp.s);
+    const stored = await loadSnippet(sp.s);
     if (stored) {
       initial = { html: stored.html, css: stored.css, js: stored.js };
       baseline = initial;

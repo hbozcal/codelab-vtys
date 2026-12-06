@@ -10,7 +10,7 @@ export async function GET(
   if (!isValidSnippetId(id)) {
     return NextResponse.json({ error: "Geçersiz snippet id." }, { status: 400 });
   }
-  const stored = loadSnippet(id);
+  const stored = await loadSnippet(id);
   if (!stored) {
     return NextResponse.json({ error: "Snippet bulunamadı." }, { status: 404 });
   }

@@ -28,7 +28,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: parsed.error }, { status: 400 });
     }
 
-    const stored = saveSnippet(parsed.data);
+    const stored = await saveSnippet(parsed.data);
   return NextResponse.json(
     {
       id: stored.id,
