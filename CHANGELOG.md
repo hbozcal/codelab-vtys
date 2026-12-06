@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased] — Senior maturity (feat/senior-maturity)
+
+### Security / Ops
+- CRON_SECRET zorunlu (fail-open kapatıldı); Redis/Upstash rate limit; CSP başlıkları; SQL keyword allowlist
+- Docker standalone imaj + compose `web`; `/api/health` + `/api/ready`; sandbox cleanup cron workflow
+
+### Architecture / Product
+- Snippet/şema Postgres kalıcılığı + Drizzle migration; Sentry opsiyonel; feature flags ile stub nav gizleme
+- Lesson progress + continue UI; Exercises motoru (6 quiz); error boundaries; coverage + axe E2E
+
 ## [0.6.0] — Faz 3 — Gelişmiş Try it Yourself editörü
 
 ### Added
