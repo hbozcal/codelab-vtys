@@ -1,7 +1,19 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useCallback, useEffect, useRef, useState } from "react";
-import Editor from "@monaco-editor/react";
+
+const Editor = dynamic(
+  () => import("@monaco-editor/react").then((m) => m.default),
+  {
+    ssr: false,
+    loading: () => (
+      <div className="flex min-h-[12rem] items-center justify-center text-sm text-[var(--md-sys-color-on-surface-variant)]">
+        Editör yükleniyor…
+      </div>
+    ),
+  }
+);
 import type { Database } from "sql.js";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
