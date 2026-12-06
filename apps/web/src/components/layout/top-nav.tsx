@@ -4,14 +4,8 @@ import { TutorialsMegaMenu } from "@/components/layout/tutorials-mega-menu";
 import { MobileNav } from "@/components/layout/mobile-nav";
 import { GlobalSearch } from "@/components/search/global-search";
 import { ThemeToggle } from "@/components/theme/theme-toggle";
-
-const desktopLinks = [
-  { href: "/references", label: "References" },
-  { href: "/exercises", label: "Exercises" },
-  { href: "/certificates", label: "Certificates" },
-  { href: "/spaces", label: "Spaces" },
-  { href: "/db-lab", label: "DB Lab" },
-];
+import { headerDesktopNavLinks } from "@/lib/catalog/navigation";
+import { featureFlags } from "@/lib/feature-flags";
 
 export function TopNav() {
   return (
@@ -32,7 +26,7 @@ export function TopNav() {
 
         <nav aria-label="Ana menü" className="hidden items-center gap-0.5 md:flex">
           <TutorialsMegaMenu />
-          {desktopLinks.map((l) => (
+          {headerDesktopNavLinks.map((l) => (
             <Link
               key={l.href}
               href={l.href}
@@ -51,12 +45,16 @@ export function TopNav() {
             <GlobalSearch compact />
           </div>
           <ThemeToggle />
-          <Button asChild size="sm" variant="secondary" className="hidden lg:inline-flex">
-            <Link href="/upgrade">Upgrade</Link>
-          </Button>
-          <Button asChild size="sm" variant="outline" className="hidden sm:inline-flex">
-            <Link href="/signin">Sign In</Link>
-          </Button>
+          {featureFlags.upgrade ? (
+            <Button asChild size="sm" variant="secondary" className="hidden lg:inline-flex">
+              <Link href="/upgrade">Upgrade</Link>
+            </Button>
+          ) : null}
+          {featureFlags.signin ? (
+            <Button asChild size="sm" variant="outline" className="hidden sm:inline-flex">
+              <Link href="/signin">Sign In</Link>
+            </Button>
+          ) : null}
           <Button asChild size="sm" className="hidden sm:inline-flex">
             <Link href="/signup">Sign Up</Link>
           </Button>

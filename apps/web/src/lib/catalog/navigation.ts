@@ -3,6 +3,8 @@
  * available:false → "Yakında" rozeti, link /coming-soon/[id]
  */
 
+import { featureFlags } from "@/lib/feature-flags";
+
 export type NavTopic = {
   id: string;
   label: string;
@@ -93,7 +95,7 @@ export const topicBarItems: NavTopic[] = [
   { id: "git", label: "GIT", href: "/coming-soon/git", available: false },
 ];
 
-export const mainNavLinks = [
+const allMainNavLinks = [
   { id: "tutorials", label: "Tutorials", href: "/tutorials/html", mega: true },
   { id: "references", label: "References", href: "/references" },
   { id: "exercises", label: "Exercises", href: "/exercises" },
@@ -101,3 +103,14 @@ export const mainNavLinks = [
   { id: "spaces", label: "Spaces", href: "/spaces", placeholder: true },
   { id: "db-lab", label: "DB Lab", href: "/db-lab" },
 ] as const;
+
+/** Mega menü dışı üst çubuk / mobil ana linkler — feature flag ile filtrelenir. */
+export const mainNavLinks = allMainNavLinks.filter((link) => {
+  if (link.id === "certificates") return featureFlags.certificates;
+  if (link.id === "spaces") return featureFlags.spaces;
+  return true;
+});
+
+export const headerDesktopNavLinks = mainNavLinks.filter(
+  (link) => !("mega" in link && link.mega)
+);

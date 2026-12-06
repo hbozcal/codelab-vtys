@@ -1,4 +1,14 @@
 import Link from "next/link";
+import { featureFlags } from "@/lib/feature-flags";
+
+const platformLinks = [
+  { href: "/exercises", label: "Exercises" },
+  { href: "/references", label: "References" },
+  ...(featureFlags.certificates
+    ? [{ href: "/certificates", label: "Certificates" as const }]
+    : []),
+  ...(featureFlags.spaces ? [{ href: "/spaces", label: "Spaces" as const }] : []),
+];
 
 const cols = [
   {
@@ -13,12 +23,7 @@ const cols = [
   },
   {
     title: "Platform",
-    links: [
-      { href: "/exercises", label: "Exercises" },
-      { href: "/references", label: "References" },
-      { href: "/certificates", label: "Certificates" },
-      { href: "/spaces", label: "Spaces" },
-    ],
+    links: platformLinks,
   },
   {
     title: "Politikalar",

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
+import { featureFlags } from "@/lib/feature-flags";
 
 export function RightRail({
   trackLabel,
@@ -11,18 +12,20 @@ export function RightRail({
   return (
     <aside className="hidden space-y-4 p-4 lg:block" aria-label="İlgili içerik">
       <div className="sticky top-[7.5rem] space-y-4">
-        <div
-          data-testid="cert-cta"
-          className="rounded-xl border border-[var(--md-sys-color-outline)] bg-[var(--md-sys-color-surface-container)] p-4 text-sm"
-        >
-          <p className="font-semibold">Get Certified</p>
-          <p className="mt-2 text-[var(--md-sys-color-on-surface-variant)]">
-            {trackLabel} sertifikası yakında. Şimdilik müfredatı tamamlayın.
-          </p>
-          <Button asChild size="sm" className="mt-3 w-full">
-            <Link href="/certificates">Sertifikalar</Link>
-          </Button>
-        </div>
+        {featureFlags.certificates ? (
+          <div
+            data-testid="cert-cta"
+            className="rounded-xl border border-[var(--md-sys-color-outline)] bg-[var(--md-sys-color-surface-container)] p-4 text-sm"
+          >
+            <p className="font-semibold">Get Certified</p>
+            <p className="mt-2 text-[var(--md-sys-color-on-surface-variant)]">
+              {trackLabel} sertifikası yakında. Şimdilik müfredatı tamamlayın.
+            </p>
+            <Button asChild size="sm" className="mt-3 w-full">
+              <Link href="/certificates">Sertifikalar</Link>
+            </Button>
+          </div>
+        ) : null}
 
         <div className="rounded-xl border border-[var(--md-sys-color-outline)] bg-[var(--md-sys-color-surface-container)] p-4 text-sm">
           <p className="font-semibold">Önerilen</p>
@@ -37,11 +40,13 @@ export function RightRail({
                 Exercises
               </Link>
             </li>
-            <li>
-              <Link href="/spaces" className="hover:underline">
-                Spaces (yakında)
-              </Link>
-            </li>
+            {featureFlags.spaces ? (
+              <li>
+                <Link href="/spaces" className="hover:underline">
+                  Spaces (yakında)
+                </Link>
+              </li>
+            ) : null}
           </ul>
           {showDbLab ? (
             <Button asChild size="sm" variant="outline" className="mt-3 w-full">

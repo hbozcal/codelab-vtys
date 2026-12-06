@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { mainNavLinks, megaMenuCategories } from "@/lib/catalog/navigation";
+import { featureFlags } from "@/lib/feature-flags";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
@@ -100,9 +101,11 @@ export function MobileNav() {
               <Button asChild className="w-full" onClick={() => setOpen(false)}>
                 <Link href="/signup">Sign Up</Link>
               </Button>
-              <Button asChild variant="outline" className="w-full" onClick={() => setOpen(false)}>
-                <Link href="/signin">Sign In</Link>
-              </Button>
+              {featureFlags.signin ? (
+                <Button asChild variant="outline" className="w-full" onClick={() => setOpen(false)}>
+                  <Link href="/signin">Sign In</Link>
+                </Button>
+              ) : null}
             </div>
           </nav>
         </div>
