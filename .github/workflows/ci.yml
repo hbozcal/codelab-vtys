@@ -10,8 +10,54 @@ defaults:
     working-directory: apps/web
 
 jobs:
-  quality:
-    name: Lint · Typecheck · Unit · Build · E2E
+  lint:
+    name: Lint · Typecheck
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+
+      - name: Install
+        run: npm ci --legacy-peer-deps
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Typecheck app
+        run: npm run typecheck
+
+      - name: Typecheck scripts
+        run: npm run typecheck:scripts
+
+  unit:
+    name: Unit · Coverage
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+
+      - name: Install
+        run: npm ci --legacy-peer-deps
+
+      - name: Unit tests with coverage
+        run: npm run test:coverage
+        env:
+          NODE_ENV: test
+
+  e2e:
+    name: Build · E2E (Postgres)
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -54,15 +100,6 @@ jobs:
       - name: Install
         run: npm ci --legacy-peer-deps
 
-      - name: Lint
-        run: npm run lint
-
-      - name: Typecheck
-        run: npm run typecheck
-
-      - name: Unit tests
-        run: npm run test
-
       - name: DB migrate
         run: npm run db:migrate
 
@@ -75,7 +112,6 @@ jobs:
       - name: E2E
         run: npm run test:e2e
         env:
-          RATE_LIMIT_MAX: "5"
           PLAYWRIGHT_BASE_URL: ""
 
       - name: Upload Playwright report
