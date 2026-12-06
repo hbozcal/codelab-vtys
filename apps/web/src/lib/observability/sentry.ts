@@ -1,8 +1,9 @@
 /**
- * Sentry uyumlu hook — DSN yoksa no-op.
- * Varsayım: @sentry/nextjs kurulumu Faz 10'da tam entegre edilebilir;
- * şimdilik arayüz + console fallback.
+ * Uygulama geneli Sentry erişimi — DSN yoksa no-op (SDK yüklenmez).
+ * SDK başlatma: sentry.client.config.ts / sentry.server.config.ts + instrumentation.ts
  */
+
+import { getSentryDsn } from "./sentry-dsn";
 
 type Severity = "fatal" | "error" | "warning" | "info" | "debug";
 
@@ -16,6 +17,14 @@ type SentryLike = {
   captureException: (error: unknown, ctx?: CaptureContext) => void;
   captureMessage: (message: string, ctx?: CaptureContext) => void;
 };
+
+function toScope(ctx?: CaptureContext) {
+  return {
+    level: ctx?.level,
+    tags: ctx?.tags,
+    extra: ctx?.extra,
+  };
+}
 
 function createNoop(): SentryLike {
   return {
@@ -34,20 +43,29 @@ function createNoop(): SentryLike {
 
 let client: SentryLike | null = null;
 
+function loadSentryModule(): typeof import("@sentry/nextjs") | null {
+  if (!getSentryDsn()) return null;
+  try {
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    return require("@sentry/nextjs") as typeof import("@sentry/nextjs");
+  } catch {
+    return null;
+  }
+}
+
 export function getSentry(): SentryLike {
   if (client) return client;
-  const dsn = process.env.SENTRY_DSN;
-  if (!dsn) {
+  const Sentry = loadSentryModule();
+  if (!Sentry) {
     client = createNoop();
     return client;
   }
-  // DSN var ama SDK yoksa yine noop + log (SDK sonradan eklenir)
   client = {
     captureException(error, ctx) {
-      console.error("[sentry]", { dsn: "set", error, ...ctx });
+      Sentry.captureException(error, toScope(ctx));
     },
     captureMessage(message, ctx) {
-      console.warn("[sentry]", { dsn: "set", message, ...ctx });
+      Sentry.captureMessage(message, toScope(ctx));
     },
   };
   return client;
