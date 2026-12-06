@@ -6,6 +6,7 @@ import { LessonSidebar } from "@/components/layout/lesson-sidebar";
 import { RightRail } from "@/components/layout/right-rail";
 import { Breadcrumb } from "@/components/layout/breadcrumb";
 import { Button } from "@/components/ui/button";
+import { ContinueLearning } from "@/components/progress/continue-learning";
 import type { TrackId } from "@/lib/lessons/types";
 
 type Props = { params: Promise<{ track: string }> };
@@ -62,6 +63,7 @@ export default async function TrackHomePage({ params }: Props) {
             </Button>
           ) : null}
         </div>
+        <ContinueLearning className="mb-6" />
         <h1 className="text-3xl font-bold sm:text-4xl">{meta.title}</h1>
         <div
           className="mt-6 rounded-xl border border-[var(--md-sys-color-outline)] p-6"

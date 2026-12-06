@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { tracks } from "@/lib/lessons/data";
+import { ContinueLearning } from "@/components/progress/continue-learning";
 
 const features = [
   "Konu anlatımı (HTML, CSS, JS, SQL)",
@@ -63,6 +64,7 @@ export default function HomePage() {
             className="rounded-2xl border border-[var(--md-sys-color-outline)] bg-[var(--md-sys-color-surface-container)] p-6 shadow-xl"
             aria-label="Öğrenme durumu özeti"
           >
+            <ContinueLearning className="mb-6 rounded-xl border border-[var(--md-sys-color-outline)] bg-[var(--md-sys-color-surface-container-high)] p-4" />
             <p className="text-sm text-[var(--md-sys-color-on-surface-variant)]">Aktif track’ler</p>
             <p className="mt-1 text-4xl font-bold text-[var(--md-sys-color-primary)]">
               {tracks.length}

@@ -1,7 +1,8 @@
 import { cookies } from "next/headers";
 import { randomUUID } from "crypto";
+import { SESSION_COOKIE } from "./session-constants";
 
-export const SESSION_COOKIE = "codelab_session";
+export { SESSION_COOKIE } from "./session-constants";
 
 export async function getOrCreateSessionId(): Promise<string> {
   const jar = await cookies();

@@ -16,6 +16,7 @@ import { TryIt } from "@/components/playground/try-it";
 import { LessonMdx } from "@/components/mdx/lesson-mdx";
 import { CodeBlock } from "@/components/mdx/code-block";
 import { Button } from "@/components/ui/button";
+import { MarkComplete } from "@/components/progress/mark-complete";
 import type { TrackId } from "@/lib/lessons/types";
 
 type Props = { params: Promise<{ track: string; slug: string }> };
@@ -127,6 +128,8 @@ export default async function LessonPage({ params }: Props) {
             <TryIt config={record.tryIt} track={track} slug={slug} />
           </section>
         ) : null}
+
+        <MarkComplete track={track} slug={slug} />
 
         {next ? (
           <p className="mt-10 print:hidden">
