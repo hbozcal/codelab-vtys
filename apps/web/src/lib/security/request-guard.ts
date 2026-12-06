@@ -43,7 +43,7 @@ export async function guardApiRequest(
   }
 
   const key = `${opts.route}:${ip}:${opts.sessionId ?? "anon"}`;
-  const rl = checkRateLimit(key, opts.maxRequests);
+  const rl = await checkRateLimit(key, opts.maxRequests);
 
   if (!rl.ok) {
     logAbuse({
