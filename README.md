@@ -51,9 +51,9 @@ copy .env.example apps\web\.env   # Windows
 # (İsteğe bağlı) Postgres
 docker compose up -d
 
-cd apps/web
+# Monorepo kökünden (npm workspaces)
 npm install --legacy-peer-deps
-npm run db:push                   # Postgres ayaktaysa şema
+npm run db:push -w web            # Postgres ayaktaysa şema
 npm run dev
 ```
 
@@ -65,21 +65,37 @@ Docker yoksa da **Hızlı (SQLite)** motoru, dersler, Try it ve DB Lab üreticis
 
 ## Komutlar
 
-```bash
-cd apps/web
+Kök dizinde `dev` · `build` · `test` · `lint` komutları `apps/web`’e yönlendirilir. Diğer script’ler için `-w web` kullanın.
 
+```bash
 npm run dev              # geliştirme sunucusu
 npm run build            # üretim derlemesi (önce content:validate)
 npm run lint
-npm run typecheck
+npm run typecheck -w web
 npm run test             # Vitest
-npm run test:e2e         # Playwright (önce: npx playwright install chromium)
+npm run test:e2e -w web  # Playwright (önce: npx playwright install chromium)
 
-npm run content:validate # MDX doğrulama + arama kataloğu
-npm run new:lesson -- --track sql --slug ornek --title "Örnek" --section "SQL" --order 20
+npm run content:validate -w web
+npm run new:lesson -w web -- --track sql --slug ornek --title "Örnek" --section "SQL" --order 20
 ```
 
 ---
+
+## Monorepo (npm workspaces)
+
+| Paket | Amaç |
+|-------|------|
+| `apps/web` | Next.js uygulaması |
+| `@codelab/db` | Drizzle şema tabloları (`packages/db`) |
+| `@codelab/content-utils` | `TrackId`, feature-flag env anahtarları, `sanitizeIdent` |
+| `@codelab/ui-tokens` | Tasarım renk sabitleri + `tokens.css` import yolu |
+| `@codelab/tsconfig` | Paylaşılan `base.json` |
+
+**Sıradaki adım (isteğe bağlı):** `apps/web/src/lib/db/*` içindeki client/sandbox mantığını `@codelab/db` veya ayrı bir `@codelab/db-runtime` paketine taşımak; şu an yalnızca şema dosyaları paylaşılıyor, web’deki `schema.ts` ince re-export katmanı olarak kalıyor.
+
+Workspace paketleri kaynak `.ts` olarak export edilir; Next `transpilePackages` ile derler. Ortak Drizzle tipleri (`SchemaTable` JSON alanları) `@codelab/db` içinde tutulur — uygulama tarafındaki `schema-graph` ile şekil uyumludur.
+
+Kök `package.json` içindeki `postgres` bağımlılığı, `drizzle-orm` köke hoist edildiğinde peer çözümlemesi için eklendi (`apps/web` hâlâ kendi `postgres` satırını taşır).
 
 ## Proje yapısı
 
@@ -90,9 +106,15 @@ npm run new:lesson -- --track sql --slug ornek --title "Örnek" --section "SQL" 
 │   ├── src/components/       # UI, playground, DB Lab, MDX
 │   ├── src/lib/              # ders loader, SQL, güvenlik, config
 │   └── e2e/                  # Playwright
-├── design/                   # tasarım token’ları
+├── packages/
+│   ├── db/                   # @codelab/db — Drizzle schema
+│   ├── content-utils/        # track / içerik yardımcıları
+│   ├── ui-tokens/            # tasarım token sabitleri
+│   └── tsconfig/             # paylaşılan TS ayarları
+├── design/                   # kanonik tasarım token CSS
 ├── docs/                     # faz kabul raporları
 ├── docker-compose.yml        # Postgres 16
+├── package.json              # workspaces kökü
 └── .github/workflows/        # CI
 ```
 

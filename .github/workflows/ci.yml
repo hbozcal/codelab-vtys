@@ -5,10 +5,6 @@ on:
     branches: [main, master]
   pull_request:
 
-defaults:
-  run:
-    working-directory: apps/web
-
 jobs:
   lint:
     name: Lint · Typecheck
@@ -21,19 +17,19 @@ jobs:
         with:
           node-version: "22"
           cache: npm
-          cache-dependency-path: apps/web/package-lock.json
+          cache-dependency-path: package-lock.json
 
       - name: Install
         run: npm ci --legacy-peer-deps
 
       - name: Lint
-        run: npm run lint
+        run: npm run lint -w web
 
       - name: Typecheck app
-        run: npm run typecheck
+        run: npm run typecheck -w web
 
       - name: Typecheck scripts
-        run: npm run typecheck:scripts
+        run: npm run typecheck:scripts -w web
 
   unit:
     name: Unit · Coverage
@@ -46,13 +42,13 @@ jobs:
         with:
           node-version: "22"
           cache: npm
-          cache-dependency-path: apps/web/package-lock.json
+          cache-dependency-path: package-lock.json
 
       - name: Install
         run: npm ci --legacy-peer-deps
 
       - name: Unit tests with coverage
-        run: npm run test:coverage
+        run: npm run test:coverage -w web
         env:
           NODE_ENV: test
 
@@ -95,22 +91,23 @@ jobs:
         with:
           node-version: "22"
           cache: npm
-          cache-dependency-path: apps/web/package-lock.json
+          cache-dependency-path: package-lock.json
 
       - name: Install
         run: npm ci --legacy-peer-deps
 
       - name: DB migrate
-        run: npm run db:migrate
+        run: npm run db:migrate -w web
 
       - name: Build
-        run: npm run build
+        run: npm run build -w web
 
       - name: Install Playwright Chromium
+        working-directory: apps/web
         run: npx playwright install chromium --with-deps
 
       - name: E2E
-        run: npm run test:e2e
+        run: npm run test:e2e -w web
         env:
           PLAYWRIGHT_BASE_URL: ""
 

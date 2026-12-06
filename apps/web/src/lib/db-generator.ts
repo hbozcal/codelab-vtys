@@ -1,4 +1,7 @@
+import { sanitizeIdent } from "@codelab/content-utils";
 import { graphFromTables, type SchemaTable } from "./sql/schema-graph";
+
+export { sanitizeIdent };
 
 export type SqlColumnType = "INTEGER" | "TEXT" | "REAL" | "BOOLEAN" | "DATE";
 
@@ -49,12 +52,6 @@ const TEXT_SAMPLES = [
   "Omega",
   "Nova",
 ];
-
-export function sanitizeIdent(name: string): string {
-  const cleaned = name.trim().toLowerCase().replace(/[^a-z0-9_]/g, "_");
-  const withPrefix = /^[a-z_]/.test(cleaned) ? cleaned : `t_${cleaned}`;
-  return withPrefix.slice(0, 48) || "sample_table";
-}
 
 /** Deterministic pseudo-random for stable demos */
 export function sampleInt(seed: number, min: number, max: number): number {
