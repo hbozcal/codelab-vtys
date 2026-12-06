@@ -16,8 +16,16 @@ function signInFeatureEnabled(): boolean {
   return Boolean(process.env.AUTH_SECRET?.trim());
 }
 
+function flagWithDevDefault(name: string, devDefault: boolean): boolean {
+  const v = process.env[name];
+  if (v !== undefined && v !== "") return envFlag(name);
+  if (devDefault && process.env.NODE_ENV === "development") return true;
+  return false;
+}
+
 export const featureFlags = {
-  certificates: envFlag("NEXT_PUBLIC_FF_CERTIFICATES"),
+  certificates: flagWithDevDefault("NEXT_PUBLIC_FF_CERTIFICATES", true),
+  aiTutor: flagWithDevDefault("NEXT_PUBLIC_FF_AI_TUTOR", true),
   spaces: envFlag("NEXT_PUBLIC_FF_SPACES"),
   upgrade: envFlag("NEXT_PUBLIC_FF_UPGRADE"),
   signin: signInFeatureEnabled(),

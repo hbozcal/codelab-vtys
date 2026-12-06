@@ -17,6 +17,8 @@ import { LessonMdx } from "@/components/mdx/lesson-mdx";
 import { CodeBlock } from "@/components/mdx/code-block";
 import { Button } from "@/components/ui/button";
 import { MarkComplete } from "@/components/progress/mark-complete";
+import { TutorPanel } from "@/components/ai/tutor-panel";
+import { featureFlags } from "@/lib/feature-flags";
 import type { TrackId } from "@/lib/lessons/types";
 
 type Props = { params: Promise<{ track: string; slug: string }> };
@@ -149,6 +151,13 @@ export default async function LessonPage({ params }: Props) {
         </div>
         <RightRail trackLabel={meta.label} showDbLab={track === "sql"} />
       </div>
+
+      <TutorPanel
+        track={track}
+        slug={slug}
+        lessonTitle={record.title}
+        enabled={featureFlags.aiTutor}
+      />
     </div>
   );
 }
