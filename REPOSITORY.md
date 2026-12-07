@@ -15,11 +15,18 @@
 - Mobile (Expo) package: [`apps/mobile`](./apps/mobile)
 - Mobile maturity notes: [`apps/mobile/MATURITY.md`](./apps/mobile/MATURITY.md)
 
-## Local folder
+## Local folder (Windows desktop)
 
-This monorepo lives on the developer desktop as:
+| Öğe | Yol |
+|-----|-----|
+| Temiz kopya | `Desktop\CodeLab-VTYS` |
+| Çalışma kopyası | `Desktop\VTYS-proje-1` |
+| Başlatıcı | `Desktop\CodeLab Mobil.lnk` |
 
-- Working copy: `Desktop\VTYS-proje-1` (or `Desktop\CodeLab-VTYS`)
-- Launcher: `Desktop\CodeLab Mobil.lnk`
+After clone or copy, create env files:
 
-After clone, copy `.env.example` → `apps/web/.env` and `apps/mobile/.env`.
+```bash
+copy .env.example apps\web\.env
+copy .env.example apps\mobile\.env
+npm install --legacy-peer-deps
+```
