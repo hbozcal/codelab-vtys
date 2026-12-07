@@ -1,31 +1,46 @@
 # CodeLab VTYS
 
-Türkçe, dark-first bir öğrenme platformu: W3Schools tarzı dersler, canlı Try-it editörü ve VTYS odaklı **DB Lab** (otomatik şema + örnek veri).
+[![CI](https://github.com/hbozcal/codelab-vtys/actions/workflows/ci.yml/badge.svg)](https://github.com/hbozcal/codelab-vtys/actions)
+[![License](https://img.shields.io/badge/license-Academic-blue.svg)](./LICENSE)
 
-> HTML · CSS · JavaScript · SQL (+ MySQL / PostgreSQL / MongoDB giriş)  
-> Hibrit SQL: tarayıcıda `sql.js` · sunucuda izole PostgreSQL sandbox
+**Türkçe, dark-first kod öğrenme platformu** — W3Schools tarzı dersler, canlı Try-it, VTYS odaklı DB Lab ve **Expo mobil istemci**.
+
+> **Depo:** [https://github.com/hbozcal/codelab-vtys](https://github.com/hbozcal/codelab-vtys)  
+> Ayrıntılı git bilgisi: [`REPOSITORY.md`](./REPOSITORY.md)
+
+HTML · CSS · JavaScript · SQL · MySQL · PostgreSQL · MongoDB  
+Web: Next.js 15 · Mobil: Expo Router · Monorepo: npm workspaces
 
 ---
 
 ## Özellikler
 
-| Alan | Ne var? |
-|------|---------|
-| **Dersler** | MDX içerik pipeline, 7 track, ön/sonraki ders, TOC, arama |
-| **Try it** | Gömülü panel + tam sayfa `/tryit` (HTML/CSS/JS, konsol, paylaşım) |
-| **SQL Lab** | SQLite veya PostgreSQL; örnek Shop/HR DB; sorgu geçmişi; CSV/JSON |
-| **DB Lab** | Alan adedi veya FK’li çoklu tablo üretimi, ER diyagramı, paylaşılabilir şema |
-| **Referans** | SQL fonksiyon sözlüğü (motor farkları notlarıyla) |
-| **Kalite** | Vitest, Playwright, GitHub Actions, rate limit, sandbox kotaları |
+| Alan | Web (`apps/web`) | Mobil (`apps/mobile`) |
+|------|------------------|------------------------|
+| **Dersler** | 7 track × ~40 MDX ders, TOC, arama | Katalog + özet markdown + tam ders WebView; `tryIt` starter native |
+| **Try it** | Monaco, snippet paylaşımı | Native HTML/CSS/JS playground + `/api/snippets` |
+| **SQL / DB Lab** | sql.js + Postgres sandbox, ER, şema paylaşımı | SqlRunner, örnek DB, şema kaydet/yükle, offline SQLite yedek |
+| **Alıştırmalar** | Yerel sql.js grading | `GET /api/exercises` + sunucu `.../grade` (cevap anahtarı yok) |
+| **Sertifikalar** | Sınav + PDF + doğrulama | Aynı API; public exam; offline okuma cache |
+| **AI tutor** | Ders paneli | TutorSheet → `/api/ai/tutor` |
+| **Auth** | Auth.js (demo) | `POST /api/auth/mobile` (+ register) Bearer oturum |
+| **i18n** | next-intl TR/EN | i18next TR/EN + API hata çevirisi |
 
 ---
 
-## Teknoloji
+## Depo bağlantısı
 
-- **Frontend / app:** Next.js 15 (App Router), TypeScript, Tailwind CSS, shadcn/ui, Monaco
-- **İçerik:** MDX (`next-mdx-remote`), gray-matter, remark-gfm
-- **Veri:** Drizzle ORM, PostgreSQL 16 (Docker), istemci `sql.js`
-- **Test / CI:** Vitest, Playwright, GitHub Actions
+```bash
+git clone https://github.com/hbozcal/codelab-vtys.git
+cd codelab-vtys
+```
+
+| | URL |
+|---|-----|
+| GitHub | https://github.com/hbozcal/codelab-vtys |
+| Clone (HTTPS) | `https://github.com/hbozcal/codelab-vtys.git` |
+| Issues | https://github.com/hbozcal/codelab-vtys/issues |
+| CI | https://github.com/hbozcal/codelab-vtys/actions |
 
 ---
 
@@ -33,145 +48,134 @@ Türkçe, dark-first bir öğrenme platformu: W3Schools tarzı dersler, canlı T
 
 ### Gereksinimler
 
-- Node.js 20+
-- npm
-- (İsteğe bağlı) Docker — gerçek PostgreSQL motoru için
+- Node.js **20+**
+- npm 10+
+- (İsteğe bağlı) Docker — PostgreSQL sandbox için
 
 ### Kurulum
 
 ```bash
-# Depoyu klonlayın
 git clone https://github.com/hbozcal/codelab-vtys.git
 cd codelab-vtys
 
-# Ortam dosyası
-copy .env.example apps\web\.env   # Windows
-# cp .env.example apps/web/.env   # macOS / Linux
+# Ortam
+copy .env.example apps\web\.env       # Windows
+copy .env.example apps\mobile\.env
+# cp .env.example apps/web/.env && cp .env.example apps/mobile/.env   # macOS/Linux
+
+# Bağımlılıklar (monorepo kökü)
+npm install --legacy-peer-deps
 
 # (İsteğe bağlı) Postgres
 docker compose up -d
-
-# Monorepo kökünden (npm workspaces)
-npm install --legacy-peer-deps
-npm run db:push -w web            # Postgres ayaktaysa şema
-npm run dev
+npm run db:push -w web
 ```
 
-Uygulama: [http://localhost:3000](http://localhost:3000)
+### Çalıştırma
 
-Docker yoksa da **Hızlı (SQLite)** motoru, dersler, Try it ve DB Lab üreticisi çalışır. PostgreSQL yalnızca “Gerçek” SQL motoru ve sandbox oturumları içindir.
+```bash
+# Web + API  →  http://localhost:3000
+npm run dev
+
+# Mobil (Expo) — ayrı terminal; API için web ayakta olmalı
+npm run content:sync -w mobile   # katalog / public exercises-exams
+npm run dev:mobile               # Metro / Expo Go / --web
+```
+
+| Uygulama | Adres |
+|----------|--------|
+| Web | http://localhost:3000 |
+| Expo Metro | http://localhost:8081 |
+| Deep link şeması | `codelab://…` |
+
+Demo giriş (web + mobil token): `demo@codelab.local` / sunucudaki `AUTH_DEMO_PASSWORD` (ör. `demo1234`).  
+`AUTH_SECRET` web `.env` içinde zorunlu (mobil Bearer için).
+
+---
+
+## Monorepo yapısı
+
+```text
+codelab-vtys/
+├── apps/
+│   ├── web/                 # Next.js 15 App Router
+│   └── mobile/              # Expo Router istemci
+├── packages/
+│   ├── content-utils/       # TrackId, grader, public exam/exercise
+│   ├── db/                  # Drizzle şema
+│   ├── ui-tokens/
+│   └── tsconfig/
+├── design/                  # Tasarım token CSS
+├── docs/                    # Faz / ADR / runbook
+├── docker-compose.yml
+├── REPOSITORY.md            # Git bağlantıları
+└── README.md
+```
+
+| Paket | Rol |
+|-------|-----|
+| `apps/web` | Öğrenme sitesi + tüm REST API |
+| `apps/mobile` | Expo istemci — bkz. [`apps/mobile/README.md`](./apps/mobile/README.md), [`MATURITY.md`](./apps/mobile/MATURITY.md) |
+| `@codelab/content-utils` | Paylaşılan grading / public tipler |
+| `@codelab/db` | Ortak Drizzle tabloları |
+
+---
+
+## Önemli API’ler
+
+| Endpoint | Açıklama |
+|----------|----------|
+| `POST /api/sql/run` | Postgres sandbox |
+| `POST /api/db/generate` · `/api/db/schemas` | Şema üret / kaydet |
+| `GET/POST /api/progress` | İlerleme (cookie veya Bearer) |
+| `POST /api/auth/mobile` · `/register` | Mobil oturum jetonu |
+| `GET /api/certificates/exam/[track]` | Public sınav (cevap yok) |
+| `POST /api/certificates` · `GET .../[code]` | Notlandırma / doğrulama |
+| `GET /api/exercises` · `POST .../[id]/grade` | Public alıştırma + sunucu notu |
+| `POST /api/ai/tutor` | AI öğretmen |
+| `POST/GET /api/snippets` | Try-it paylaşımı |
 
 ---
 
 ## Komutlar
 
-Kök dizinde `dev` · `build` · `test` · `lint` komutları `apps/web`’e yönlendirilir. Diğer script’ler için `-w web` kullanın.
-
 ```bash
-npm run dev              # geliştirme sunucusu
-npm run build            # üretim derlemesi (önce content:validate)
-npm run lint
+npm run dev                 # web
+npm run build               # web production
+npm run test                # web Vitest
 npm run typecheck -w web
-npm run test             # Vitest
-npm run test:e2e -w web  # Playwright (önce: npx playwright install chromium)
-
+npm run typecheck -w mobile
+npm run test -w mobile
 npm run content:validate -w web
-npm run new:lesson -w web -- --track sql --slug ornek --title "Örnek" --section "SQL" --order 20
+npm run content:sync -w mobile
+npm run test:e2e -w web
 ```
 
 ---
 
-## Monorepo (npm workspaces)
+## Yol haritası (özet)
 
-| Paket | Amaç |
-|-------|------|
-| `apps/web` | Next.js uygulaması |
-| `@codelab/db` | Drizzle şema tabloları (`packages/db`) |
-| `@codelab/content-utils` | `TrackId`, feature-flag env anahtarları, `sanitizeIdent` |
-| `@codelab/ui-tokens` | Tasarım renk sabitleri + `tokens.css` import yolu |
-| `@codelab/tsconfig` | Paylaşılan `base.json` |
+| Alan | Durum |
+|------|--------|
+| MDX ders pipeline, Try-it, DB Lab, CI | Tamam |
+| Sertifika / alıştırma (sunucu notlandırma) | Tamam |
+| next-intl + mobil i18n | Tamam |
+| Expo mobil companion | Tamam (bkz. maturity gaps) |
+| OAuth / Spaces ürünü | Planlı / placeholder |
 
-**Sıradaki adım (isteğe bağlı):** `apps/web/src/lib/db/*` içindeki client/sandbox mantığını `@codelab/db` veya ayrı bir `@codelab/db-runtime` paketine taşımak; şu an yalnızca şema dosyaları paylaşılıyor, web’deki `schema.ts` ince re-export katmanı olarak kalıyor.
-
-Workspace paketleri kaynak `.ts` olarak export edilir; Next `transpilePackages` ile derler. Ortak Drizzle tipleri (`SchemaTable` JSON alanları) `@codelab/db` içinde tutulur — uygulama tarafındaki `schema-graph` ile şekil uyumludur.
-
-Kök `package.json` içindeki `postgres` bağımlılığı, `drizzle-orm` köke hoist edildiğinde peer çözümlemesi için eklendi (`apps/web` hâlâ kendi `postgres` satırını taşır).
-
-## Proje yapısı
-
-```text
-├── apps/web/                 # Next.js uygulaması
-│   ├── content/lessons/      # MDX dersler (tek kaynak)
-│   ├── src/app/              # App Router sayfaları & API
-│   ├── src/components/       # UI, playground, DB Lab, MDX
-│   ├── src/lib/              # ders loader, SQL, güvenlik, config
-│   └── e2e/                  # Playwright
-├── packages/
-│   ├── db/                   # @codelab/db — Drizzle schema
-│   ├── content-utils/        # track / içerik yardımcıları
-│   ├── ui-tokens/            # tasarım token sabitleri
-│   └── tsconfig/             # paylaşılan TS ayarları
-├── design/                   # kanonik tasarım token CSS
-├── docs/                     # faz kabul raporları
-├── docker-compose.yml        # Postgres 16
-├── package.json              # workspaces kökü
-└── .github/workflows/        # CI
-```
-
----
-
-## Önemli rotalar
-
-| Yol | Açıklama |
-|-----|----------|
-| `/` | Ana sayfa |
-| `/tutorials/[track]/[slug]` | Ders + Try-it |
-| `/tryit` · `/tryit/[id]` | Tam ekran editör · paylaşılan snippet |
-| `/db-lab` | Şema sihirbazı · örnek DB · ER · paylaşım |
-| `/references/sql` | SQL fonksiyon referansı |
-| `/api/sql/run` | PostgreSQL sandbox |
-| `/api/db/generate` · `/api/db/schemas` | Üretim · şema kaydı |
-| `/api/snippets` | Try it paylaşımı |
-
----
-
-## Yol haritası
-
-| Faz | Konu | Durum |
-|-----|------|--------|
-| 0 | Altyapı, CI, güvenlik, telemetri | Tamam |
-| 1 | Navigasyon / site kabuğu | Tamam |
-| 2 | MDX içerik pipeline | Tamam |
-| 6 | SQL / VTYS derinleştirme | Tamam |
-| 3 | Try it editörü | Tamam |
-| 4 | Exercises / Quiz / Sınav | Bekliyor |
-| 5 | Hesap ve gamification | Bekliyor |
-| 7–10 | İçerik genişleme, Spaces, i18n… | Bekliyor |
-
-Kabul raporları: [`docs/`](./docs/) · Değişiklik günlüğü: [`CHANGELOG.md`](./CHANGELOG.md)
-
----
-
-## İçerik katkısı
-
-Yeni ders = tek MDX dosyası. Ayrıntılar: [`apps/web/CONTRIBUTING-CONTENT.md`](./apps/web/CONTRIBUTING-CONTENT.md)
-
-```bash
-cd apps/web
-npm run new:lesson -- --track html --slug forms --title "HTML Forms" --section "HTML Forms" --order 10
-npm run content:validate
-```
+Değişiklik günlüğü: [`CHANGELOG.md`](./CHANGELOG.md) · Dokümanlar: [`docs/`](./docs/)
 
 ---
 
 ## Standartlar
 
-- **Erişilebilirlik:** WCAG 2.2 AA — [`ACCESSIBILITY.md`](./ACCESSIBILITY.md)
-- **Tasarım:** Material Design 3 token’ları — [`design/tokens.css`](./design/tokens.css)
-- **Kullanılabilirlik:** ISO 9241-210 ilkeleri
+- Erişilebilirlik: WCAG 2.2 AA — [`ACCESSIBILITY.md`](./ACCESSIBILITY.md)
+- Tasarım: Material Design 3 — [`design/tokens.css`](./design/tokens.css)
+- İçerik katkısı: [`apps/web/CONTRIBUTING-CONTENT.md`](./apps/web/CONTRIBUTING-CONTENT.md)
 
 ---
 
 ## Lisans
 
-Bu depo akademik / ders projesi amaçlıdır. Ticari kullanım için ayrıca izin gerekir.
+Akademik / ders projesi. Ticari kullanım için ayrıca izin gerekir.  
+Lisans dosyası: [`LICENSE`](./LICENSE)

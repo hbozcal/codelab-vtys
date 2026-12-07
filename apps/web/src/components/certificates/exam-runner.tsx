@@ -3,10 +3,10 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
-import type { TrackExam } from "@/lib/certificates/types";
+import type { PublicTrackExam } from "@/lib/certificates/types";
 
 type Props = {
-  exam: TrackExam;
+  exam: PublicTrackExam;
 };
 
 export function ExamRunner({ exam }: Props) {

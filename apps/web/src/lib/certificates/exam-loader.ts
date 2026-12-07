@@ -1,8 +1,8 @@
 import { readFileSync, existsSync } from "node:fs";
 import path from "node:path";
 import { parse as parseYaml } from "yaml";
+import { EXAM_TRACKS, type ExamTrackId } from "@codelab/content-utils";
 import type { TrackExam } from "./types";
-import { EXAM_TRACKS, type ExamTrackId } from "./types";
 
 const contentRoot = path.join(process.cwd(), "content", "exams");
 

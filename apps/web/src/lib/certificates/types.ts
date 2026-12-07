@@ -1,19 +1,20 @@
-export type ExamOption = {
-  id: string;
-  text: string;
-};
+import type { PublicExamQuestion, PublicTrackExam } from "@codelab/content-utils";
 
-export type ExamQuestion = {
-  id: string;
-  prompt: string;
-  options: ExamOption[];
+export type {
+  ExamOption,
+  PublicExamQuestion,
+  PublicTrackExam,
+  EXAM_TRACKS,
+  ExamTrackId,
+} from "@codelab/content-utils";
+
+/** Server-side question including the correct option id. */
+export type ExamQuestion = PublicExamQuestion & {
   correct: string;
 };
 
-export type TrackExam = {
-  track: string;
-  title: string;
-  passPercent: number;
+/** Full exam for grading on the server only. */
+export type TrackExam = Omit<PublicTrackExam, "questions"> & {
   questions: ExamQuestion[];
 };
 
@@ -27,6 +28,3 @@ export type StoredCertificate = {
 };
 
 export const CERTIFICATE_PASS_PERCENT = 80;
-
-export const EXAM_TRACKS = ["html", "css", "javascript", "sql"] as const;
-export type ExamTrackId = (typeof EXAM_TRACKS)[number];

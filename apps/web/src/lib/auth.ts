@@ -4,20 +4,16 @@
  */
 import NextAuth from "next-auth";
 import Credentials from "next-auth/providers/credentials";
-import bcrypt from "bcryptjs";
 import { apiError } from "@/lib/api/errors";
 import type { NextResponse } from "next/server";
-
-const DEMO_EMAIL_DEFAULT = "demo@codelab.local";
-const DEMO_PASSWORD_DEFAULT = "demo1234";
-
-function demoEmail(): string {
-  return (process.env.AUTH_DEMO_EMAIL ?? DEMO_EMAIL_DEFAULT).trim().toLowerCase();
-}
-
-function demoPasswordPlain(): string {
-  return process.env.AUTH_DEMO_PASSWORD ?? DEMO_PASSWORD_DEFAULT;
-}
+import {
+  validateDemoCredentials,
+  demoEmail,
+} from "@/lib/auth/demo-credentials";
+import {
+  extractMobileSessionToken,
+  verifyMobileSessionToken,
+} from "@/lib/auth/mobile-session";
 
 /** Build / dev fallback — gerçek oturum yalnızca AUTH_SECRET varken etkindir. */
 function authSecret(): string {
@@ -26,15 +22,6 @@ function authSecret(): string {
 
 export function isAuthConfigured(): boolean {
   return Boolean(process.env.AUTH_SECRET?.trim());
-}
-
-let demoPasswordHash: string | undefined;
-
-function demoPasswordHashForCompare(): string {
-  if (!demoPasswordHash) {
-    demoPasswordHash = bcrypt.hashSync(demoPasswordPlain(), 10);
-  }
-  return demoPasswordHash;
 }
 
 export const { handlers, auth, signIn, signOut } = NextAuth({
@@ -61,17 +48,8 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
         const password =
           typeof credentials?.password === "string" ? credentials.password : "";
 
-        if (!email || !password) return null;
-        if (email !== demoEmail()) return null;
-
-        const ok = await bcrypt.compare(password, demoPasswordHashForCompare());
-        if (!ok) return null;
-
-        return {
-          id: email,
-          email,
-          name: "Demo kullanıcı",
-        };
+        const user = await validateDemoCredentials(email, password);
+        return user;
       },
     }),
   ],
@@ -114,6 +92,32 @@ export async function getSessionUser(): Promise<SessionUser | null> {
     return null;
   }
 }
+
+/** NextAuth çerezi veya mobil HMAC oturum jetonu (Bearer / x-codelab-session). */
+export async function getSessionUserFromRequest(
+  req: Request
+): Promise<SessionUser | null> {
+  const fromCookie = await getSessionUser();
+  if (fromCookie) return fromCookie;
+
+  const token = extractMobileSessionToken(req);
+  if (!token) return null;
+
+  const payload = verifyMobileSessionToken(token);
+  if (!payload) return null;
+
+  const headerUser = req.headers.get("x-codelab-user")?.trim().toLowerCase();
+  if (headerUser && headerUser !== payload.email && headerUser !== payload.sub) {
+    return null;
+  }
+
+  return {
+    userId: payload.sub,
+    email: payload.email,
+  };
+}
+
+export { demoEmail };
 
 export async function requireAuth(): Promise<
   { ok: true; user: SessionUser } | { ok: false; response: NextResponse }

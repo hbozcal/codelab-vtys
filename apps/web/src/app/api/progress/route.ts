@@ -11,7 +11,7 @@ import {
   applySessionCookie,
   resolveSessionFromCookies,
 } from "@/lib/session-api";
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUserFromRequest } from "@/lib/auth";
 import {
   listLessonProgress,
   upsertLessonProgress,
@@ -40,7 +40,7 @@ export async function GET(req: Request) {
   const cfg = getConfig();
   try {
     const session = await resolveSessionFromCookies();
-    const authUser = await getSessionUser();
+    const authUser = await getSessionUserFromRequest(req);
     const progressKey = authUser?.userId ?? session.sessionId;
     const guard = await guardApiRequest(req, {
       route: "/api/progress",
@@ -75,7 +75,7 @@ export async function POST(req: Request) {
   const cfg = getConfig();
   try {
     const session = await resolveSessionFromCookies();
-    const authUser = await getSessionUser();
+    const authUser = await getSessionUserFromRequest(req);
     const progressKey = authUser?.userId ?? session.sessionId;
     const guard = await guardApiRequest(req, {
       route: "/api/progress",

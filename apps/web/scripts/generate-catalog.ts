@@ -23,6 +23,15 @@ export function generateCatalog() {
       keywords: r.keywords,
       tags: r.tags,
       bodyText: r.rawContent.replace(/<[^>]+>/g, " ").slice(0, 2000),
+      ...(r.tryIt
+        ? {
+            tryIt: {
+              lang: r.tryIt.lang,
+              code: r.tryIt.code,
+              ...(r.tryIt.seedSql ? { seedSql: r.tryIt.seedSql } : {}),
+            },
+          }
+        : {}),
     })),
   };
 

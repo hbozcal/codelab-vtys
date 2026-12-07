@@ -1,0 +1,78 @@
+[
+  {
+    "id": "html-fill-link",
+    "title": "Köprü etiketi",
+    "track": "html",
+    "summary": "Bağlantı oluşturan inline etiket",
+    "type": "fill-blank",
+    "prompt": "HTML'de başka bir sayfaya bağlantı için kullanılan etiket adı nedir? (Etiket adı, köşeli parantez olmadan)",
+    "explanation": "<a href='...'> öğesi köprü (anchor) oluşturur."
+  },
+  {
+    "id": "html-mcq-heading",
+    "title": "HTML başlık hiyerarşisi",
+    "track": "html",
+    "summary": "h1–h6 etiketlerinden hangisi en üst düzey başlıktır?",
+    "type": "multiple-choice",
+    "question": "Bir sayfanın ana başlığı için hangi etiket kullanılmalıdır?",
+    "options": [
+      "<h1>",
+      "<h6>",
+      "<title>",
+      "<header>"
+    ],
+    "explanation": "<h1> belgede tek ve en önemli başlık için kullanılır; <title> sekme başlığı içindir."
+  },
+  {
+    "id": "js-mcq-const",
+    "title": "const ile yeniden atama",
+    "track": "javascript",
+    "summary": "const anahtar kelimesi",
+    "type": "multiple-choice",
+    "question": "Aşağıdakilerden hangisi const ile bildirilen bir değişkene doğrudan yeniden atama yapıldığında TypeError üretir?",
+    "options": [
+      "const x = 1; x = 2;",
+      "let x = 1; x = 2;",
+      "var x = 1; x = 2;",
+      "const o = {}; o.k = 1;"
+    ],
+    "explanation": "const ile sabit bağlama yeniden atamayı engeller; nesne özelliklerini güncellemek farklıdır."
+  },
+  {
+    "id": "js-mcq-typeof",
+    "title": "typeof operatörü",
+    "track": "javascript",
+    "summary": "Primitive tipleri ayırt etme",
+    "type": "multiple-choice",
+    "question": "typeof null ifadesinin sonucu JavaScript'te nedir?",
+    "options": [
+      "object",
+      "null",
+      "undefined",
+      "number"
+    ],
+    "explanation": "Tarihsel bir hata nedeniyle typeof null 'object' döner."
+  },
+  {
+    "id": "sql-assert-count",
+    "title": "Sipariş sayısı",
+    "track": "sql",
+    "summary": "COUNT ile toplama",
+    "type": "sql-assert",
+    "setupSql": "CREATE TABLE orders (id INTEGER PRIMARY KEY, customer TEXT);\nINSERT INTO orders VALUES (1, 'A');\nINSERT INTO orders VALUES (2, 'A');\nINSERT INTO orders VALUES (3, 'B');\n",
+    "prompt": "Toplam kaç sipariş kaydı olduğunu tek satırda döndüren sorguyu yazın. Sütun adı total olsun.",
+    "starterSql": "SELECT COUNT(*) AS total FROM orders",
+    "explanation": "COUNT(*) tüm satırları sayar."
+  },
+  {
+    "id": "sql-assert-employees",
+    "title": "Aktif çalışanları listele",
+    "track": "sql",
+    "summary": "WHERE ile filtreleme",
+    "type": "sql-assert",
+    "setupSql": "CREATE TABLE employees (\n  id INTEGER PRIMARY KEY,\n  name TEXT NOT NULL,\n  active INTEGER NOT NULL\n);\nINSERT INTO employees VALUES (1, 'Ali', 1);\nINSERT INTO employees VALUES (2, 'Ayşe', 1);\nINSERT INTO employees VALUES (3, 'Mehmet', 0);\n",
+    "prompt": "Aktif (active = 1) çalışanların adlarını alfabetik sırayla döndüren SELECT yazın.",
+    "starterSql": "SELECT name FROM employees",
+    "explanation": "WHERE active = 1 ve ORDER BY name kullanın."
+  }
+]

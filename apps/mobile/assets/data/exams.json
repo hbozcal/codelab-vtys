@@ -1,0 +1,470 @@
+{
+  "html": {
+    "title": "HTML Sertifika Sınavı",
+    "passPercent": 80,
+    "track": "html",
+    "questions": [
+      {
+        "id": "h1",
+        "prompt": "HTML belgesinin kök elemanı hangisidir?",
+        "options": [
+          {
+            "id": "a",
+            "text": "<html>"
+          },
+          {
+            "id": "b",
+            "text": "<body>"
+          },
+          {
+            "id": "c",
+            "text": "<head>"
+          },
+          {
+            "id": "d",
+            "text": "<root>"
+          }
+        ]
+      },
+      {
+        "id": "h2",
+        "prompt": "Başlık seviyesi 1 için hangi etiket kullanılır?",
+        "options": [
+          {
+            "id": "a",
+            "text": "<h1>"
+          },
+          {
+            "id": "b",
+            "text": "<title>"
+          },
+          {
+            "id": "c",
+            "text": "<header>"
+          },
+          {
+            "id": "d",
+            "text": "<p>"
+          }
+        ]
+      },
+      {
+        "id": "h3",
+        "prompt": "Köprü (hyperlink) oluşturmak için hangi etiket kullanılır?",
+        "options": [
+          {
+            "id": "a",
+            "text": "<link>"
+          },
+          {
+            "id": "b",
+            "text": "<a>"
+          },
+          {
+            "id": "c",
+            "text": "<href>"
+          },
+          {
+            "id": "d",
+            "text": "<url>"
+          }
+        ]
+      },
+      {
+        "id": "h4",
+        "prompt": "Görsel eklemek için doğru etiket hangisidir?",
+        "options": [
+          {
+            "id": "a",
+            "text": "<picture>"
+          },
+          {
+            "id": "b",
+            "text": "<img>"
+          },
+          {
+            "id": "c",
+            "text": "<image>"
+          },
+          {
+            "id": "d",
+            "text": "<svg-only>"
+          }
+        ]
+      },
+      {
+        "id": "h5",
+        "prompt": "Meta charset genelde nerede tanımlanır?",
+        "options": [
+          {
+            "id": "a",
+            "text": "<body> içinde"
+          },
+          {
+            "id": "b",
+            "text": "<footer> içinde"
+          },
+          {
+            "id": "c",
+            "text": "<head> içinde"
+          },
+          {
+            "id": "d",
+            "text": "<main> içinde"
+          }
+        ]
+      }
+    ]
+  },
+  "css": {
+    "title": "CSS Sertifika Sınavı",
+    "passPercent": 80,
+    "track": "css",
+    "questions": [
+      {
+        "id": "c1",
+        "prompt": "Bir öğenin metin rengini değiştirmek için hangi özellik kullanılır?",
+        "options": [
+          {
+            "id": "a",
+            "text": "background-color"
+          },
+          {
+            "id": "b",
+            "text": "color"
+          },
+          {
+            "id": "c",
+            "text": "font-style"
+          },
+          {
+            "id": "d",
+            "text": "border-color"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "prompt": "Flex düzeninde ana eksen hizalaması hangi özellikle yapılır?",
+        "options": [
+          {
+            "id": "a",
+            "text": "align-items"
+          },
+          {
+            "id": "b",
+            "text": "justify-content"
+          },
+          {
+            "id": "c",
+            "text": "flex-wrap"
+          },
+          {
+            "id": "d",
+            "text": "order"
+          }
+        ]
+      },
+      {
+        "id": "c3",
+        "prompt": "\"display: none;\" ne yapar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Öğeyi şeffaf yapar"
+          },
+          {
+            "id": "b",
+            "text": "Öğeyi akıştan tamamen kaldırır"
+          },
+          {
+            "id": "c",
+            "text": "Yalnızca yazı tipini gizler"
+          },
+          {
+            "id": "d",
+            "text": "Kenarlık ekler"
+          }
+        ]
+      },
+      {
+        "id": "c4",
+        "prompt": "Sınıf seçicisi nasıl yazılır?",
+        "options": [
+          {
+            "id": "a",
+            "text": "#sinif"
+          },
+          {
+            "id": "b",
+            "text": ".sinif"
+          },
+          {
+            "id": "c",
+            "text": "*sinif"
+          },
+          {
+            "id": "d",
+            "text": "@sinif"
+          }
+        ]
+      },
+      {
+        "id": "c5",
+        "prompt": "Kutunun toplam genişliğine padding dahil edilsin istenirse hangi box-sizing kullanılır?",
+        "options": [
+          {
+            "id": "a",
+            "text": "content-box"
+          },
+          {
+            "id": "b",
+            "text": "border-box"
+          },
+          {
+            "id": "c",
+            "text": "padding-box"
+          },
+          {
+            "id": "d",
+            "text": "margin-box"
+          }
+        ]
+      }
+    ]
+  },
+  "javascript": {
+    "title": "JavaScript Sertifika Sınavı",
+    "passPercent": 80,
+    "track": "javascript",
+    "questions": [
+      {
+        "id": "j1",
+        "prompt": "Değişkeni yeniden atanamayan şekilde tanımlamak için hangi anahtar kelime kullanılır?",
+        "options": [
+          {
+            "id": "a",
+            "text": "var"
+          },
+          {
+            "id": "b",
+            "text": "let"
+          },
+          {
+            "id": "c",
+            "text": "const"
+          },
+          {
+            "id": "d",
+            "text": "static"
+          }
+        ]
+      },
+      {
+        "id": "j2",
+        "prompt": "typeof [] ifadesinin sonucu nedir?",
+        "options": [
+          {
+            "id": "a",
+            "text": "'array'"
+          },
+          {
+            "id": "b",
+            "text": "'object'"
+          },
+          {
+            "id": "c",
+            "text": "'list'"
+          },
+          {
+            "id": "d",
+            "text": "'undefined'"
+          }
+        ]
+      },
+      {
+        "id": "j3",
+        "prompt": "Ok fonksiyonu sözdizimi hangisidir?",
+        "options": [
+          {
+            "id": "a",
+            "text": "function => {}"
+          },
+          {
+            "id": "b",
+            "text": "() -> {}"
+          },
+          {
+            "id": "c",
+            "text": "() => {}"
+          },
+          {
+            "id": "d",
+            "text": "=> () {}"
+          }
+        ]
+      },
+      {
+        "id": "j4",
+        "prompt": "Dizi sonuna eleman eklemek için hangi yöntem kullanılır?",
+        "options": [
+          {
+            "id": "a",
+            "text": "push()"
+          },
+          {
+            "id": "b",
+            "text": "pop()"
+          },
+          {
+            "id": "c",
+            "text": "shift()"
+          },
+          {
+            "id": "d",
+            "text": "slice()"
+          }
+        ]
+      },
+      {
+        "id": "j5",
+        "prompt": "Kesin eşitlik operatörü hangisidir?",
+        "options": [
+          {
+            "id": "a",
+            "text": "=="
+          },
+          {
+            "id": "b",
+            "text": "==="
+          },
+          {
+            "id": "c",
+            "text": "="
+          },
+          {
+            "id": "d",
+            "text": "<=>"
+          }
+        ]
+      }
+    ]
+  },
+  "sql": {
+    "title": "SQL Sertifika Sınavı",
+    "passPercent": 80,
+    "track": "sql",
+    "questions": [
+      {
+        "id": "s1",
+        "prompt": "Tablodan veri okumak için hangi komut kullanılır?",
+        "options": [
+          {
+            "id": "a",
+            "text": "INSERT"
+          },
+          {
+            "id": "b",
+            "text": "SELECT"
+          },
+          {
+            "id": "c",
+            "text": "DELETE"
+          },
+          {
+            "id": "d",
+            "text": "ALTER"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "prompt": "WHERE ifadesinin amacı nedir?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sütun eklemek"
+          },
+          {
+            "id": "b",
+            "text": "Satırları filtrelemek"
+          },
+          {
+            "id": "c",
+            "text": "Tabloyu yeniden adlandırmak"
+          },
+          {
+            "id": "d",
+            "text": "İndeks oluşturmak"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "prompt": "PRIMARY KEY ne sağlar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Otomatik artan her zaman float değer"
+          },
+          {
+            "id": "b",
+            "text": "Satırı benzersiz tanımlayan anahtar"
+          },
+          {
+            "id": "c",
+            "text": "Yalnızca görünüm oluşturur"
+          },
+          {
+            "id": "d",
+            "text": "JOIN zorunluluğu"
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "prompt": "İki tabloyu birleştirmek için hangi anahtar kelime kullanılır?",
+        "options": [
+          {
+            "id": "a",
+            "text": "UNION"
+          },
+          {
+            "id": "b",
+            "text": "JOIN"
+          },
+          {
+            "id": "c",
+            "text": "GROUP"
+          },
+          {
+            "id": "d",
+            "text": "MERGE"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "prompt": "COUNT(*) ne döndürür?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sütun adlarının listesi"
+          },
+          {
+            "id": "b",
+            "text": "Satır sayısı"
+          },
+          {
+            "id": "c",
+            "text": "Tablo adı"
+          },
+          {
+            "id": "d",
+            "text": "Şema dosyası"
+          }
+        ]
+      }
+    ]
+  }
+}

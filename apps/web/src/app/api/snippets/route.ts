@@ -7,7 +7,7 @@ import { saveSnippet } from "@/lib/playground/snippet-store";
 import { parseSnippetPayload } from "@/lib/playground/parse";
 import { apiError } from "@/lib/api/errors";
 import { resolveSessionFromCookies, applySessionCookie } from "@/lib/session-api";
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUserFromRequest } from "@/lib/auth";
 import { checkPersistenceSaveQuota } from "@/lib/persistence/policy";
 import { rateLimitHeaders } from "@/lib/security/rate-limit";
 
@@ -15,7 +15,7 @@ export async function POST(req: Request) {
   const cfg = getConfig();
   try {
     const session = await resolveSessionFromCookies();
-    const authUser = await getSessionUser();
+    const authUser = await getSessionUserFromRequest(req);
     const guard = await guardApiRequest(req, {
       route: "/api/snippets",
       sessionId: session.sessionId,

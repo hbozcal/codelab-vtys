@@ -18,7 +18,7 @@ questions:
       - { id: d, text: "order" }
     correct: b
   - id: c3
-    prompt: "display: none;" ne yapar?
+    prompt: '"display: none;" ne yapar?'
     options:
       - { id: a, text: Öğeyi şeffaf yapar }
       - { id: b, text: Öğeyi akıştan tamamen kaldırır }
