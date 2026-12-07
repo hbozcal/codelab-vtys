@@ -54,7 +54,7 @@
     "next-intl": "^4.16.3",
     "next-mdx-remote": "^6.0.0",
     "postgres": "^4.2.0",
-    "react": "19.1.0",
+    "react": "19.3.1",
     "react-dom": "19.1.0",
     "remark-gfm": "^4.0.1",
     "sql.js": "^1.17.0",
